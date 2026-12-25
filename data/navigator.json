@@ -1,0 +1,994 @@
+{
+  "roles": [
+    {
+      "id": "ops",
+      "label": "Foundation / Ops",
+      "questions": [
+        {
+          "id": "stalled-delivery",
+          "label": "Where do approved proposals stall between decision and delivery?",
+          "lenses": ["C5 — Contract", "C1 — Calendar"],
+          "summary": "Track where approved budgets pause, delay, or lose milestone visibility between vote enactment and verified delivery.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "Legacy STIP, STIP Bridge, and LTIPP programs accounted for 100% of the initial 32 validated Watchdog misuse cases (90 reports processed, 49 valid, 532,041 ARB recovered, 3 unresponsive grantees banned via Snapshot); AGV entered structured wind-down returning 129.18M ARB + 7M USDC, while historical ArbitrumDAO % in milestone-gated escrow is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "dashboard.arbitrum-opco.com/watchdog",
+              "source_url": "https://dashboard.arbitrum-opco.com/watchdog",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "After dissolving the Milestones & Metrics Council, Grants Council, and DAB in July 2026 and pausing Retro Funding in Jan 2026, Optimism has no active public milestone-delivery tracker and post-Jul 2026 median approval-to-payment days remain Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/governance-update-12/10697",
+              "source_url": "https://gov.optimism.io/t/governance-update-12/10697",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "(Sep 2025 bounty audit): 6 of 20 bounties flagged Non-Compliant (30%) and 3 Partial, leading to Ref #1791 Marketing Bounty closure after ~$1.73M Blast + ~$472K curator pay. Separately (2026 milestone slippage, snapshot 2026-12-07): 10,000 DOT validator self-stake slipped >3 months to ~Jun 30, 2026 and DAP Phase 2 slipped past Q2–Q3 ETA.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755",
+              "source_url": "https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Sundae Contracts 1 (45 projects, ₳263.9M) shows ~60-day median delay to first milestone unlock, 12 paused projects (32 paused milestones, ₳14.2M paused), 4 overdue (max 315d on Flowdesk), and 73 missing-evidence items; Contracts 2 shows 4 overdue and 8 paused items (₳4.2M Dec 2; live ₳5.7M), while Catalyst Fund15 paused >10 months.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
+              "source_url": "https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "ops-structure",
+          "label": "How are peer ecosystems structuring paid ops vs. volunteer governance?",
+          "lenses": ["C9 — Compensate", "C7 — Collaborate"],
+          "summary": "Compare how paid operational entities, delegates, and unpaid reviewers share administrative work across ecosystems.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "OpCo runs RAD ($248,500 settled Nov 2025–Oct 2026 + $26,000 Nov 2026; 2027 4.18M ARB reserve), Watchdog (~268K ARB paid), and CoC alongside Entropy (39M ARB) and Arbitrum Foundation (230M ARB); delegates <200K ARB (28 former DIP delegates) and forum reviewers remain unpaid [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+              "source_url": "https://forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "Security Council S10–11 base budget is 5,040,000 OP/yr (5,220,000 OP/yr with 1.5x Lead supplement) and govNERDs S8/S9 = 65K OP/season, while 4 councils dissolved in 2026, general Token House delegates are unpaid [F], and Foundation/OP Labs internal pay is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/optimism-security-council-operating-budget-for-seasons-10-and-11/10749",
+              "source_url": "https://gov.optimism.io/t/optimism-security-council-operating-budget-for-seasons-10-and-11/10749",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "63%–75% of cumulative Technical Fellowship salaries (Mar 7, 2024–Oct 7, 2026; $200K/yr Rank VI–IX cap; Cycle 31 cut to ~29.17K HOLLAR) went to Parity-affiliated members; W3F wound down Decentralized Voices/Nodes in Dec 2025, and general OpenGov voters are unpaid [F].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/t/fellowship-salaries/19034",
+              "source_url": "https://forum.polkadot.network/t/fellowship-salaries/19034",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Intersect MBO handles admin/escrow coordination (15.75M ADA in 2025 + 25.4M ADA in 2026 + 3% admin fee on ADA contracts), IOG/CF/EMURGO manage staff outside on-chain TreasuryWithdrawals, and general DReps plus voting SPOs receive no protocol-level compensation [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "cardanofoundation.org/blog/2025-activity-financial-report",
+              "source_url": "https://cardanofoundation.org/blog/2025-activity-financial-report",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "blind-spots",
+          "label": "Where are the biggest accountability and transparency blind spots?",
+          "lenses": ["C8 — Communication", "C5 — Contract"],
+          "summary": "Surface missing consolidated financial ledgers, route errors, and undisclosed institutional conflicts of interest.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[G]",
+              "finding": "Combined live USD treasury balance across unallocated ArbitrumDAO ARB contracts and ATMC ($94.87M non-ARB AUM) is Not established [G] after legacy Dune deprecation; OpCo also observed temp-check votes often pass unchanged, ending temp-check RAD pay from Jan 2027 [O].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/portfolio-overview",
+              "source_url": "https://arbdata.com/portfolio-overview",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "vote.optimism.io/info returns a route error, no unified live USD treasury dashboard or post-dissolution grant tracker exists [G], Base exited taking >70% of 2025 Superchain revshare, and OP Enterprise revenues sit outside the 2026 OP buyback pool [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[G]",
+              "finding": "Zero ecosystem-wide quarterly treasury reports were located under forum.polkadot.network/tag/treasury as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G]; formal COI enforcement across OpenGov proposers/curators is Not established [G].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/tag/treasury",
+              "source_url": "https://forum.polkadot.network/tag/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[G]",
+              "finding": "No single unified approval-to-delivery ledger exists (~174M ADA sits outside Sundae, 73 C1 evidence items are missing, Cardanoscan/Cexplorer returned HTTP 403) [G], and Intersect's triple role (filer, 3% administrator, recipient) lacks standardized per-action COI disclosures [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
+              "source_url": "https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "ops-treasury",
+          "label": "How do ecosystems track approved treasury funding through to verified delivery?",
+          "lenses": ["C5 — Contract", "C3 — Compete"],
+          "summary": "Inspect escrow smart contracts, clawback programs, and where approved spend lacks public delivery tracking.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "ATMC ($94.87M non-ARB AUM) and Watchdog operate via Safe multisigs with IPS/KYC guardrails; Watchdog recovered 532,041 ARB, AGV returned 129.18M ARB + 7M USDC, and D.A.O. S3 returned ~$1.5M USDC, though total historical % in milestone-gated escrow is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "dashboard.arbitrum-opco.com/watchdog",
+              "source_url": "https://dashboard.arbitrum-opco.com/watchdog",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "Prior to July 2026 dissolution, M&M Council used a 5-of-7 Safe (<3 working-day SLA) [F]; post-dissolution milestone-gated escrow coverage and public delivery verification % are Not established [G], while Base forfeited its unvested ~118M OP grant on Feb 18, 2026 [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Supports 90.0-day claimable treasury.spend and Parent/Child Bounties (plus Ref #1416 PCF fiat child bounties), but upfront parent funding dominates and 2026 delivery verification % is Not established [G]; Ref #1975 (Deciding) proposes recovering up to 2M dotUSD / 2.09M DOT.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/referenda/1975",
+              "source_url": "https://polkadot.subsquare.io/referenda/1975",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Sundae smart-contract escrows paused ₳14.2M (C1: 12 projects, 32 milestones) and cancelled Amaru 920.4K, Catalyst FC 21M, and IO 4.90M ADA, yet C1 flags 73 missing-evidence items, ~174M ADA sits outside Sundae, and total returned ADA is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets",
+              "source_url": "https://treasury.sundae.fi/budgets",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "label": "Community / User",
+      "questions": [
+        {
+          "id": "community-roles",
+          "label": "What roles can a community member or user play in this ecosystem?",
+          "lenses": ["C2 — Community", "C6 — Consensus"],
+          "summary": "See where everyday token holders, users, builders, and delegates participate—and where voting or formal roles are gated or paused.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "300,567 delegator wallets exist across 10B ARB, though ~97% is non-delegated (299.71M ARB / 2.997% delegated across 207,171 addresses; 343 >10K ARB); holders delegate or vote on Tally/Snapshot, join bi-weekly Open Discussion & GRC calls, or qualify for RAD (>=200K ARB), while regional/ambassador hubs are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/governance",
+              "source_url": "https://arbdata.com/governance",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "Across 4.295B OP supply, only 56.80M OP (1.32%) is delegated in the unicameral Token House; end-users, apps, and chains lost direct Citizens' House voting representation when it paused Jun 3, 2026, supNERDs/numbaNERDs deprecated Jan 8, 2026, and grassroots ambassador hubs are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "vote.optimism.io/delegates",
+              "source_url": "https://vote.optimism.io/delegates",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "11.96M active accounts (53,000+ nominators, 230+ nomination pools) and 319.45M DOT (~19% of ~1.68B issuance) locked in permissionless OpenGov (0.1x–6x conviction voting); W3F wound down Decentralized Voices/Nodes in Dec 2025, leaving OpenGov direct voting, Fellowship (Ranks 0–IX), and bounty roles.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/",
+              "source_url": "https://polkadot.subsquare.io/",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "ADA holders delegate to 1,046 registered DReps (4.686B ADA delegated; 256 active / 790 [75.5%] Inactive), register as a DRep (500 ADA deposit), participate via SPOs (Hard Forks/Security), file actions (100K ADA deposit), or apply to Catalyst (Fund15 paused; Pilot 2026 12/117 teams).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.tools/drep_directory",
+              "source_url": "https://gov.tools/drep_directory",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "work-compensation",
+          "label": "Where can I contribute, find work, or get compensated in governance?",
+          "lenses": ["C9 — Compensate", "C7 — Collaborate"],
+          "summary": "Distinguish treasury-funded contributor programs and bounties from unpaid delegate, voter, and forum-review roles.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "Active RAD delegates (>=200K ARB, 30 eligible) settled $248,500 (Nov 2025–Oct 2026) + $26,000 (Nov 2026); Watchdog pays $200/$1,000/$2,000 + 15% recovery bounties (~268K ARB paid); DRIP (100M ARB, Prop #93) funds builders, while <200K ARB delegates and forum reviewers are unpaid [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "dashboard.arbitrum-opco.com/rad",
+              "source_url": "https://dashboard.arbitrum-opco.com/rad",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "Paid roles cover Security Council (5,040,000 OP/yr base; 5,220,000 OP/yr w/ Lead), govNERDs (65K OP/season, 4 seats), and Immunefi bug bounties ($2.9M paid; max $2M USDC); Retro Funding paused >=12m, Grants Council dissolved (Jul 2026), and general Token House delegates + OSO contributors are unpaid [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "optimism.io/blog/season-9-from-experiment-to-organization",
+              "source_url": "https://optimism.io/blog/season-9-from-experiment-to-organization",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Work pathways span permissionless OpenGov treasury proposals, 10 active bounties (curators e.g. Events ~$84K–$86K/qtr, PAL ~$3K/mo; Marketing closed Ref #1791), Technical Fellowship (~29.17K HOLLAR Cycle 31 across 16 members; 63%–75% Parity-affiliated), and JAM Prize (10M DOT); OpenGov voters are unpaid [F].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/treasury/bounties",
+              "source_url": "https://polkadot.subsquare.io/treasury/bounties",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[F]",
+              "finding": "Contributors engage via Intersect MBO committees, Sundae-escrowed builder teams (C1 45 projects, C2), and Catalyst (Funds 1–13 2,221 funded; Fund15 paused; Pilot 2026 2M ADA for 12 teams), while general DReps, voting SPOs, and community reviewers receive zero protocol compensation [F].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "projectcatalyst.io/funds",
+              "source_url": "https://projectcatalyst.io/funds",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "follow-decisions",
+          "label": "Where do discussions happen and how do I follow decisions without getting lost?",
+          "lenses": ["C8 — Communication", "C1 — Calendar"],
+          "summary": "Locate the official forums, voting portals, and fixed epoch or cycle clocks without falling into fragmented secondary threads.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[F]",
+              "finding": "Follow forum.arbitrum.foundation (7d Phase 0 optional), Snapshot (7d temp check), Tally (14d on-chain vote after 3d notice; >=42d Constitutional / >=27d Non-Constitutional), arbdata.com, and dashboard.arbitrum-opco.com (weekly vote roundups & bi-weekly Open Discussion calls); RAD requires 5d vote rationales [O].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "docs.arbitrum.foundation/gentle-intro-dao-governance",
+              "source_url": "https://docs.arbitrum.foundation/gentle-intro-dao-governance",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "Track uninterrupted 2-week Voting Cycles (Thu 19:00 GMT to Wed 19:00 GMT: 1w review + 1w voting/veto on vote.optimism.io & gov.optimism.io; 1w veto fast-tracks for Upgrades) governed by OPerating-manual v2.1.0; vote.optimism.io/info returns a route error and feedback-closure rates are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "vote.optimism.io/",
+              "source_url": "https://vote.optimism.io/",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[F]",
+              "finding": "Discussions happen on forum.polkadot.network and referenda execute on polkadot.subsquare.io across 18 tracks (28d Decision on major tracks; 24-day treasury spendLocal period; 10m/3h maintenance/emergency confirms); note zero ecosystem-wide 2026 quarterly treasury reports sit under /tag/treasury [G].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/",
+              "source_url": "https://polkadot.subsquare.io/",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[F]",
+              "finding": "Follow deterministic 5-day epochs (73/yr) and 6-epoch (~30d) voting windows on gov.tools (votes & DRep/CC rationales), treasury.sundae.fi (milestones), committees.docs.intersectmbo.org, and forum.cardano.org; note 0-day advance notice and Cardanoscan/Cexplorer HTTP 403 [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.tools/governance_actions",
+              "source_url": "https://gov.tools/governance_actions",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "community-treasury",
+          "label": "How big is the treasury and how is ecosystem funding actually spent?",
+          "lenses": ["C9 — Compensate", "C5 — Contract"],
+          "summary": "See verified reserve balances, where funds flow across programs and vendors, and what balance totals remain Not established [G].",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "ATMC manages $94.87M active non-ARB AUM ($4.87M cumulative interest, 3.64% 30D MA APY) as of Dec 2, 2026 alongside Prop #93 (100M ARB DRIP) and RAD ($248,500 Nov 2025–Oct 2026 + $26,000 Nov 2026); combined ARB + non-ARB USD treasury total is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/portfolio-overview",
+              "source_url": "https://arbdata.com/portfolio-overview",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "2.618B OP total committed (61.0% of 4.295B), split between 1.455B OP Genesis/Private Allocations (Investors + Early Core) and 1.163B OP DAO & Ecosystem Commitments, plus 1.677B OP uncommitted/preserved (777.6M OP Retro preserved, 546.9M OP SEF, 105.4M OP Gov Fund) as of Aug 6, 2026; Year 4 committed ~150M OP (down from 229.92M Year 3), plus ~19.3K ETH sequencer treasury and 755.265 ETH OP buybacks.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Live Subsquare (Dec 7, 2026) shows $20,903,682 (~$20.90M USD: 24,468,168 DOT [~$12.75M] + $8,153,320 stablecoins), down from $57.84M end-2025; 2025 spend fell -51.3% on OpenGov.Watch basis ($145.09M -> $70.60M) alongside 2.1B DOT cap (-54.2% issuance) and ~$5.32M 2026 YTD direct spends.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/treasury",
+              "source_url": "https://polkadot.subsquare.io/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Epoch 670 Treasury holds 1,433,845,939 ADA vs ~256.9M ADA/yr gross inflow; 2026 enacted spend rose +31.8% YoY to 457.40M ADA (55.99% repeat 2025 lines; 91.26% Top-5 vendors in C1; ~200.5M ADA/yr deficit = ~7.2 yrs net-of-inflow runway (~3.1 yrs gross static)), while Catalyst micro-grants fell from 81.46M to 0 ADA.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.tools/api/network/metrics",
+              "source_url": "https://gov.tools/api/network/metrics",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delegate",
+      "label": "Delegate / DRep",
+      "questions": [
+        {
+          "id": "pre-vote-check",
+          "label": "What verified facts and evidence gaps should I check before voting?",
+          "lenses": ["C6 — Consensus", "C5 — Contract"],
+          "summary": "Check statutory voting rules, hidden abstentions, written COI disclosures, and delivery gaps prior to casting a vote.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[F]",
+              "finding": "Verify CoC mandatory written COI disclosure prior to voting, confirm 5-day RAD rationale window (-10% late trim) and 7-phase AIP notice, and check whether legacy recipients remain compliant under Watchdog (3 unresponsive grantees banned Sep 17, 2026).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792",
+              "source_url": "https://forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "Confirm [Draft] approval by 4 Top-100 delegates, check whether 1-week veto fast-track or 51%/76% approval applies under Operating Manual v2.1.0, and flag absent post-dissolution milestone-delivery tracking [G] on spending votes.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "OPerating-manual (manual.md)",
+              "source_url": "https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[F]",
+              "finding": "Check OpenGov track Support floor (0.5%–1% on Spenders/Treasurer post-WFC #1701), verify bounty compliance status (#14755), and check whether 2026 quarterly treasury data is still absent [G] alongside pre-vote rationale availability (Not established [G]).",
+              "snapshot_date": "2026-12-07",
+              "source_label": "developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins",
+              "source_url": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[F]",
+              "finding": "Inspect Abstain votes excluded from GovTool Yes/No % (e.g., 2.39B ADA Abstain on 2026 Dev Survey), check whether spending routes through Sundae escrow or ~174M ADA outside, and remember CIP-1694 InfoActions always transition to Expired by design (verify Yes threshold prior to expiry).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "docs.cardano.org/about-cardano/governance-overview",
+              "source_url": "https://docs.cardano.org/about-cardano/governance-overview",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "power-quorum",
+          "label": "How do voting power, quorum, and participation behave across ecosystems?",
+          "lenses": ["C6 — Consensus", "C2 — Community"],
+          "summary": "Measure delegated voting-power concentration, active vs. inactive coalitions, and quorum vulnerability.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "Only 299.71M ARB (2.997% of 10B) is delegated; Constitutional quorum sits at the 150M ARB floor (Non-Constitutional 119.88M ARB), so 11 top delegates suffice for Constitutional quorum and 8 for Non-Constitutional; Nov 2026 RAD saw 72.67% aggregate participation (22/30 paid).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/governance/delegates",
+              "source_url": "https://arbdata.com/governance/delegates",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "56.80M OP (1.32% of 4.295B) is delegated; 30% of active votable supply (~55.13M OP) cuts quorum 43.1% to 16,540,389 OP. Top 10 hold 32.86M OP (57.85% delegated; 198.7% of quorum), 3 active delegates (17.04M OP) exceed quorum, and 7.85M OP in Top 10 sits at 0–10% activity (2 SC quorum failures) [I].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "vote.optimism.io/delegates",
+              "source_url": "https://vote.optimism.io/delegates",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "319.45M DOT (~19% of ~1.68B issuance) is locked in OpenGov; low Support floors allowed PCF Ref #1954 to pass with 97.3% Aye (9.65M DOT, 61 votes) and 0.13% Support (2.16M DOT). In 2025, 227/470 referenda (48%) passed; Subsquare Top-10 delegate % is Not established [G].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/referenda/1954",
+              "source_url": "https://polkadot.subsquare.io/referenda/1954",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "4.686B ADA is delegated across 1,046 DReps, but 790 (75.5%) are Inactive (incl. #3 Blockdaemon at 356.12M ADA). Top 5 hold 1.755B ADA (37.45%) and Top 10 hold 2.733B ADA (58.31%), enabling 8–12 top active DReps to swing 67% Treasury Withdrawals.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.tools/api/network/metrics",
+              "source_url": "https://gov.tools/api/network/metrics",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "accountability-questions",
+          "label": "What questions should I ask proposers before voting Yes?",
+          "lenses": ["C5 — Contract", "C3 — Compete"],
+          "summary": "Targeted pre-vote scrutiny questions anchored in documented historical failures and missing evidence across each chain.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "Ask: Does disbursement route through milestone-gated escrow with Watchdog/KYC compliance rather than upfront STIP-style drops (100% of initial 32 misuse cases), and are USD tiers protected by multi-month average token pricing?",
+              "snapshot_date": "2026-12-02",
+              "source_label": "dashboard.arbitrum-opco.com/watchdog",
+              "source_url": "https://dashboard.arbitrum-opco.com/watchdog",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "Ask: Which accountable operator verifies milestones now that Grants Council, DAB, and M&M Council are dissolved (Not established [G]), and do resulting revenues flow into the Token House OP buyback pool or sit outside like OP Enterprise?",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/governance-update-12/10697",
+              "source_url": "https://gov.optimism.io/t/governance-update-12/10697",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Ask: Why fund upfront instead of milestone-claimable payouts (after 6/20 bounties failed Sept 2025 compliance), how does the budget reconcile without 2026 quarterly reports [G], and does it duplicate active bounties (#59/#63)?",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755",
+              "source_url": "https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Ask: Is delivery gated in Sundae escrow (or part of ~174M ADA outside Sundae), how does it justify repeat allocation (55.99% of 2026 repeats 2025 lines; 91.26% Top 5 in C1), and how does it respect the ~200.5M ADA/yr fiscal deficit?",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets",
+              "source_url": "https://treasury.sundae.fi/budgets",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "delegate-treasury",
+          "label": "What are the verified treasury sizes and spending oversight gaps ([G]) before I vote?",
+          "lenses": ["C5 — Contract", "C4 — Compare"],
+          "summary": "Check verified treasury balances alongside token-price swings, missing quarterly reports, and unassigned spend gaps prior to voting.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[O]",
+              "finding": "ATMC IPS marks ARB to zero ($94.87M non-ARB AUM vs OpCo Nov 11 $97.47M), unified live ArbitrumDAO USD treasury total and annual USD/ARB burn are Not established [G], and USD-denominated RAD tiers inflated ARB payout burn 2–3x during a -63.3% ARB drop before switching to 3m avg pricing.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559",
+              "source_url": "https://forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "2.618B OP total committed (1.455B OP Genesis/Private + 1.163B OP DAO & Ecosystem Commitments) + 1.677B OP uncommitted/preserved alongside ~19.3K ETH, yet unified live USD treasury total and post-Jul 2026 milestone delivery % are Not established [G]; Superchain headlines (54 chains, $22.2B TVS) mask exited Base and OP Enterprise revenues outside buybacks [I].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[G]",
+              "finding": "Live Subsquare (Dec 7, 2026) shows ~$20.90M USD (24.47M DOT + $8.15M stablecoins), down from $57.84M end-2025; zero ecosystem-wide 2026 quarterly reports under forum.polkadot.network/tag/treasury [G] leaves 2026 accrual liabilities and delivery verification % Not established [G].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/tag/treasury",
+              "source_url": "https://forum.polkadot.network/tag/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[G]",
+              "finding": "1.434B ADA Treasury faces a ~200.5M ADA/yr deficit (~7.2 yrs net-of-inflow runway (~3.1 yrs gross static)); Sundae Contracts 2 displays a $205.5M mixed headline with no on-screen ADA/USD rate [G], 256.37M ADA (56% of 2026 spend) lacks calendar-quarter assignment [G], and total returned ADA is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e",
+              "source_url": "https://treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "builder",
+      "label": "Builder / Provider",
+      "questions": [
+        {
+          "id": "timelines",
+          "label": "How do governance calendars and approval timelines actually work?",
+          "lenses": ["C1 — Calendar", "C6 — Consensus"],
+          "summary": "Map statutory notice windows, voting durations, timelocks, and expected first-unlock waiting times.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[F]",
+              "finding": "7-phase AIP clock spans optional 7d forum + 7d Snapshot, mandatory 3d notice, 14d on-chain vote (+2d auto-extend), 3d/8d timelock, challenge period, and 3d L1 wait (>=42d Constitutional / >=27d Non-Constitutional); 9-of-12 SC handles fast-track emergencies.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "docs.arbitrum.foundation/dao-constitution",
+              "source_url": "https://docs.arbitrum.foundation/dao-constitution",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "Seasons ended Jun 3, 2026 in favor of uninterrupted 2-week Voting Cycles (Thu 19:00 GMT to Wed 19:00 GMT: 1w review + 1w voting/veto; Agora Cycle #62 ending Dec 10); Maintenance and Protocol Upgrades bypass the 1w review into 1w veto.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "OPerating-manual (manual.md)",
+              "source_url": "https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[F]",
+              "finding": "18 OpenGov tracks enforce 28d Decision (7d Tipper/Canceller) + 2–7d Spender/Treasurer confirm; Treasury spendLocal runs every 24 days with 90.0-day claim windows; runtimes#1236 added 10m/3h Technical Maintenance and Prosperity Emergency tracks.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "developers.polkadot.com/wiki/learn/learn-polkadot-opengov-treasury",
+              "source_url": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-treasury/",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "5-day epochs (73/yr), fixed 6-epoch (~30d) governance action lifetime, 0-day advance notice, and no emergency fast-track bypass; enacted Sundae withdrawals see first milestone unlock a median ~2 months (~60 days) after enactment (~9-month runtimes).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets",
+              "source_url": "https://treasury.sundae.fi/budgets",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "contracts-milestones",
+          "label": "What contract, milestone, and renewal realities exist across ecosystems?",
+          "lenses": ["C5 — Contract", "C3 — Compete"],
+          "summary": "Check entry bonds, open vs. paused grant programs, fiat/stablecoin options, and active compliance clawbacks.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[F]",
+              "finding": "Proposals need >=500K VT (temp check) or >=1M DVP (on-chain). STIP/LTIPP, AGV (Jul 2, 2026), and D.A.O. S3 (Oct 2026) closed, shifting builder funding toward OpCo-coordinated 100M ARB DRIP (Prop #93) with Safe/KYC/Watchdog compliance enforcement.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+              "source_url": "https://forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "Token House proposals require 4 Top-100 delegate approvals; Retro Funding is paused >=12 months (Jan 8, 2026) and Grants Council/DAB/M&M were dissolved (Jul 2026), leaving Foundation-run OP Enterprise SLAs and the 546.9M OP Strategic Ecosystem Fund.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "optimism.io/blog/op-enterprise-2026-customers-milestones",
+              "source_url": "https://optimism.io/blog/op-enterprise-2026-customers-milestones",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[F]",
+              "finding": "OpenGov requires 10 DOT submission + track Decision Deposit (25K DOT Treasurer / 5K Big Spender; capped at 15 concurrent spends post-WFC #1701); W3F Futures & Marketing Bounty closed, 10 bounties remain active, JAM Prize (10M DOT) is active, and Ref #1416 allows PCF fiat child bounties.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/treasury/bounties",
+              "source_url": "https://polkadot.subsquare.io/treasury/bounties",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "On-chain filing requires a 100K ADA refundable deposit + Intersect 3% admin fee on ADA contracts; Fund15 paused dropping micro-grants from 81.46M to 0 ADA, leaving Catalyst Pilot 2026 (2M ADA, 12/117 teams, 40/40/20% adoption-gated) and Sundae Contracts 2 (ADA + $30.8M USDM/USDCx).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026",
+              "source_url": "https://projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "governance-friction",
+          "label": "Where do builders lose time or face friction in governance?",
+          "lenses": ["C3 — Compete", "C8 — Communication"],
+          "summary": "Anticipate incumbent concentration, multi-portal coordination overhead, and procedural delays before submitting.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "RAD's 200K ARB floor excluded 28 former DIP delegates while Entropy holds an exclusive Y2–Y3 mandate; non-aligned portal delegate units, USD/ARB payout reflexivity (-63.3% ARB drop), and temp-check votes duplicated unchanged on-chain [O] added friction.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "forum.arbitrum.foundation/t/rad-update-3-march-2026/30736",
+              "source_url": "https://forum.arbitrum.foundation/t/rad-update-3-march-2026/30736",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[O]",
+              "finding": "Dissolving Grants Council/DAB/M&M and pausing Retro Funding closed standard open grant routes, while inactive Top-10 delegates (7.85M OP at 0–10%) contributed to repeat quorum failures and vote.optimism.io/info route errors remain unresolved [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/proposed-security-council-changes-members-proposed-by-lead-and-subject-to-token-house-veto/10921",
+              "source_url": "https://gov.optimism.io/t/proposed-security-council-changes-members-proposed-by-lead-and-subject-to-token-house-veto/10921",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "WFC #1701 raised Treasurer deposits 25x (25,000 DOT) and cut concurrent spends (160 -> 15); records fragment across 5 portals, duplicated dev-grant bounties (#59 vs #63) and PCF #1954 controversy (#18990) added uncertainty, and non-Western validators noted era-point bias (#10921) [P].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/t/on-the-pcf-situation/18990",
+              "source_url": "https://forum.polkadot.network/t/on-the-pcf-situation/18990",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Top 5 vendor groups took 91.26% of Contracts 1 (IO 49.53%), 55.99% of 2026 repeats 2025 lines, 100K ADA deposits block small teams during Fund15's >10m pause, and Q4 DReps rejected 4 withdrawals (incl. Copper 22M, OpenZeppelin 11.79M).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "projectcatalyst.io/blog/update-from-the-catalyst-team",
+              "source_url": "https://projectcatalyst.io/blog/update-from-the-catalyst-team",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "builder-treasury",
+          "label": "How do treasury funding pools, grant cycles, and milestone payouts work?",
+          "lenses": ["C5 — Contract", "C1 — Calendar"],
+          "summary": "Compare live treasury pools, quarterly/epoch payout cadences, and milestone-unlock timelines before submitting.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "Active liquidity sits across ATMC ($94.87M non-ARB AUM) and Prop #93 (100M ARB DRIP), while RAD ($248,500 Nov 2025–Oct 2026; 2027 4.18M ARB reserve) runs monthly/quarterly USD-tiered payouts on 3m avg ARB pricing under Safe/KYC/Watchdog rules (historical escrow % Not established [G]).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/portfolio-overview",
+              "source_url": "https://arbdata.com/portfolio-overview",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "As of Aug 6, 2026, uncommitted pools include 546.9M OP Strategic Ecosystem Fund, 777.6M OP preserved Retro Funding (paused >=12m), and 105.4M OP Gov Fund (10M Year 5 forecast); after Grants Council/M&M Council dissolution (Jul 2026), public milestone tracker is Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Live Subsquare (Dec 7, 2026) holds ~$20.90M USD (24.47M DOT + $8.15M stablecoins); treasury.spendLocal executes on a 24-day cycle with 90.0-day payout claim windows, alongside 10 active bounties and Ref #1416 PCF fiat child bounties (15 concurrent cap across 4 spending tracks).",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/treasury",
+              "source_url": "https://polkadot.subsquare.io/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "457.40M ADA enacted in 2026 against a 500M NCL (1.434B ADA Treasury); Sundae Contracts 1 & 2 disburse in ADA, USDM ($4.8M), and USDCx ($26M) with a median ~60-day unlock post-enactment (~9m runtimes), while Catalyst Pilot 2026 (2M ADA) uses 40/40/20% adoption-gated tranches.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets",
+              "source_url": "https://treasury.sundae.fi/budgets",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "researcher",
+      "label": "Researcher",
+      "questions": [
+        {
+          "id": "methodology",
+          "label": "How do the 10C lenses, 7-rung ladder, and [F]/[M]/[G] codes work?",
+          "lenses": ["C4 — Compare", "C10 — Change"],
+          "summary": "Review how locked 10C rules prevent false equivalence, separate hard data from [G] gaps, and enforce chain-specific denominators.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[O]",
+              "finding": "10C C4 separates incompatible delegate definitions (207,171 total vs 343 >10K ARB on arbdata.com vs 30 >=200K RAD) and normalizes RAD's Nov 2025–Oct 2026 settled payouts ($248,500) separately from the Nov 2026 $26,000 settlement and ARB-price reflexivity [M].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/governance",
+              "source_url": "https://arbdata.com/governance",
+              "page_url": "/framework"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[I]",
+              "finding": "Uses the 8-code taxonomy strictly: quorum shrinkage (29.05M -> 16.54M OP, 30% of ~55.13M active votable supply) and 7.85M inactive Top-10 OP are tagged [M], whereas linking inactivity to 2 SC quorum failures is explicitly tagged [I] Interpretation (not [M]).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "vote.optimism.io/delegates",
+              "source_url": "https://vote.optimism.io/delegates",
+              "page_url": "/framework"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Standardizes on OpenGov.Watch Quarterly Reports as the unified spend series ($145.09M -> $70.60M, -51.3% YoY) while isolating Parity EOYR ($128.83M -> $81.03M, -37.1%) in C4, and computes staking directly (825.94M / ~1.68B = 49.2% vs EOYR 51%).",
+              "snapshot_date": "2026-12-07",
+              "source_label": "data.parity.io/eoyr2025",
+              "source_url": "https://data.parity.io/eoyr2025",
+              "page_url": "/framework"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[F]",
+              "finding": "Applies CIP-1694 ledger rule [F] (InfoActions always end Expired at epoch close by design, so Yes thresholds prior to expiry govern ratification) and follows the 7-rung ladder (separating 457.40M enacted withdrawals from Sundae delivery & missing evidence [G]).",
+              "snapshot_date": "2026-12-02",
+              "source_label": "docs.cardano.org/about-cardano/governance-overview",
+              "source_url": "https://docs.cardano.org/about-cardano/governance-overview",
+              "page_url": "/framework"
+            }
+          ]
+        },
+        {
+          "id": "research-gaps",
+          "label": "Where are the biggest cross-chain evidence gaps ([G]) needing primary research?",
+          "lenses": ["C5 — Contract", "C4 — Compare"],
+          "summary": "Identify exact unestablished metrics across the 4 baselines where new primary-source fieldwork is required.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 2, 2026): combined live USD treasury total (unallocated ARB + ATMC), ecosystem-wide annual USD/ARB burn rate, historical % of grants in milestone-gated escrow, median payment-delay days, and grassroots/regional metrics.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "dashboard.arbitrum-opco.com/atmc",
+              "source_url": "https://dashboard.arbitrum-opco.com/atmc",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 2, 2026): unified live USD treasury dashboard, post-Jul 2026 grant delivery verification % & escrow coverage, median payment-delay days, total Agora delegate count, proposal feedback-closure %, and Q4 2025–Q3 2026 historical quorum series.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "vote.optimism.io/",
+              "source_url": "https://vote.optimism.io/",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 7, 2026): zero ecosystem-wide 2026 quarterly treasury reports under forum.polkadot.network/tag/treasury, 2026 accrual liabilities & delivery verification %, Subsquare Top-10 delegate voting share, and remaining 83 of 470 2025 referenda statuses.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "forum.polkadot.network/tag/treasury",
+              "source_url": "https://forum.polkadot.network/tag/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 2, 2026): 256.37M ADA (56% of 2026 spend) without isolated calendar-quarter assignment, Sundae Contracts 2 on-screen ADA/USD conversion rate, total returned ADA from cancelled contracts, and Intersect per-action COI disclosures.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "treasury.sundae.fi/budgets",
+              "source_url": "https://treasury.sundae.fi/budgets",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "dataset-access",
+          "label": "How do I access the raw structured dataset and primary source trail?",
+          "lenses": ["C8 — Communication", "C4 — Compare"],
+          "summary": "Access machine-readable JSON (/data/protocols.json), /llms.txt usage rules, and all 96 primary sources.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[F]",
+              "finding": "All 20 verified Arbitrum primary sources (Constitution, arbdata.com, dashboard.arbitrum-opco.com, and Arbitrum Forum threads as of 2026-12-02) plus time-series & bottlenecks are structured in /data/protocols.json and /chains/arbitrum.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "10cresearch.vercel.app/data/protocols.json",
+              "source_url": "https://10cresearch.vercel.app/data/protocols.json",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[F]",
+              "finding": "All 26 verified Optimism primary sources (OPerating-manual, vote.optimism.io, gov.optimism.io, and Optimism Blog as of 2026-12-02) plus historical 5-year timeline & C1–C10 tables are structured in /data/protocols.json and /chains/optimism.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "10cresearch.vercel.app/data/protocols.json",
+              "source_url": "https://10cresearch.vercel.app/data/protocols.json",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[F]",
+              "finding": "All 31 verified Polkadot primary sources (Subsquare, Polkadot Forum, Wiki, polkadot-fellows, and data.parity.io as of 2026-12-07) plus OpenGov.Watch vs. EOYR basis notes are structured in /data/protocols.json and /chains/polkadot.",
+              "snapshot_date": "2026-12-07",
+              "source_label": "10cresearch.vercel.app/data/protocols.json",
+              "source_url": "https://10cresearch.vercel.app/data/protocols.json",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[F]",
+              "finding": "All 19 verified Cardano primary sources (docs.cardano.org, gov.tools/api, treasury.sundae.fi, projectcatalyst.io, and CF Reeve as of 2026-12-02) plus CIP-1694 safeguards are documented in /data/protocols.json, /llms.txt, and /chains/cardano.",
+              "snapshot_date": "2026-12-02",
+              "source_label": "10cresearch.vercel.app/llms.txt",
+              "source_url": "https://10cresearch.vercel.app/llms.txt",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        },
+        {
+          "id": "researcher-treasury",
+          "label": "What are the verified treasury balances ([M]), spending mechanics ([F]), and reporting gaps ([G])?",
+          "lenses": ["C5 — Contract", "C4 — Compare"],
+          "summary": "Cross-check primary-source treasury balances, accounting denominators, and unestablished fiscal metrics side by side.",
+          "items": [
+            {
+              "chain": "Arbitrum",
+              "chain_slug": "arbitrum",
+              "evidence_code": "[M]",
+              "finding": "ATMC holds $94.87M active non-ARB AUM ($4.87M cumulative interest, 3.64% 30D MA APY; IPS marks ARB to zero vs OpCo Nov 11 $97.47M); RAD settled $248,500 (Nov 2025–Oct 2026) + $26,000 (Nov 2026), while combined ArbitrumDAO ARB + non-ARB USD total and burn are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "arbdata.com/portfolio-overview",
+              "source_url": "https://arbdata.com/portfolio-overview",
+              "page_url": "/chains/arbitrum"
+            },
+            {
+              "chain": "Optimism",
+              "chain_slug": "optimism",
+              "evidence_code": "[M]",
+              "finding": "2.618B OP total committed (61.0% of 4.295B: 1.455B OP Genesis/Private + 1.163B OP DAO & Ecosystem Commitments) + 1.677B OP uncommitted/preserved as of Aug 6, 2026 (Year 4 ~150M OP vs Year 3 229.92M OP), ~19.3K ETH sequencer treasury, and 755.265 ETH bought back 14.39M OP; unified live USD treasury dashboard and post-Jul 2026 escrow % are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "source_url": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796",
+              "page_url": "/chains/optimism"
+            },
+            {
+              "chain": "Polkadot",
+              "chain_slug": "polkadot",
+              "evidence_code": "[M]",
+              "finding": "Live Subsquare (Dec 7, 2026) = $20,903,682 (~$20.90M USD: 24,468,168 DOT [~$12.75M at ~$0.5211/DOT] + $8,153,320 stablecoins), down from $57.84M end-2025; OpenGov.Watch 2025 spend fell -51.3% ($145.09M -> $70.60M), 2026 YTD direct spends = ~$5.32M, and zero 2026 quarterly reports exist under /tag/treasury [G].",
+              "snapshot_date": "2026-12-07",
+              "source_label": "polkadot.subsquare.io/treasury",
+              "source_url": "https://polkadot.subsquare.io/treasury",
+              "page_url": "/chains/polkadot"
+            },
+            {
+              "chain": "Cardano",
+              "chain_slug": "cardano",
+              "evidence_code": "[M]",
+              "finding": "Epoch 670 Treasury = 1,433,845,939 ADA vs ~256.9M ADA/yr inflow (>98% reserves + ~3.4M fees); 2026 spend = 457.40M ADA (+31.8% YoY vs 347.03M 2025; ~200.5M ADA/yr deficit = ~7.2 yrs net-of-inflow runway (~3.1 yrs gross static)); Contracts 2 on-screen ADA/USD rate, 256.37M ADA quarterly split, and returned ADA are Not established [G].",
+              "snapshot_date": "2026-12-02",
+              "source_label": "gov.tools/api/network/metrics",
+              "source_url": "https://gov.tools/api/network/metrics",
+              "page_url": "/chains/cardano"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

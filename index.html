@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="8TwPAhsbAp7ylw0GQItAkATzxF-9bU85Ez9eVcnEKMo" />
+  <title>DAO Governance, Treasury &amp; Quorum Diagnostics (Arbitrum, Optimism, Polkadot, Cardano, Aave) | 10C Research</title>
+  <meta name="description" content="Independent public-evidence DAO diagnostics across Arbitrum, Optimism, Polkadot, Cardano, and Aave—tracing treasury spend, DRep/delegate concentration, quorum risk, and [G] Evidence Gaps." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="DAO Governance, Treasury &amp; Quorum Diagnostics | 10C Research" />
+  <meta property="og:description" content="Independent public-evidence DAO diagnostics across Arbitrum, Optimism, Polkadot, Cardano, and Aave—tracing treasury spend, DRep/delegate concentration, quorum risk, and [G] Evidence Gaps." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="DAO Governance, Treasury &amp; Quorum Diagnostics | 10C Research" />
+  <meta name="twitter:description" content="Independent public-evidence DAO diagnostics across Arbitrum, Optimism, Polkadot, Cardano, and Aave—tracing treasury spend, DRep/delegate concentration, quorum risk, and [G] Evidence Gaps." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "10C Research",
+    "url": "https://10cresearch.vercel.app/",
+    "description": "Independent public-evidence DAO diagnostics across Arbitrum, Optimism, Polkadot, Cardano, and Aave—tracing treasury spend, DRep/delegate concentration, quorum risk, and [G] Evidence Gaps.",
+    "author": {
+      "@type": "Person",
+      "name": "Vaibhav Solanki",
+      "jobTitle": "Independent Governance Researcher & Systems Architect",
+      "url": "https://x.com/silversoul8668",
+      "sameAs": [
+        "https://x.com/silversoul8668",
+        "https://paragraph.com/@statecraftandcode",
+        "https://substack.com/@silversoulvaibhav"
+      ]
+    },
+    "mainEntity": {
+      "@type": "Dataset",
+      "name": "10C Cross-Chain Governance Diagnostics Dataset",
+      "description": "Verified, primary-source cross-chain blockchain governance diagnostics across Arbitrum, Optimism, Polkadot, Cardano, and Aave using the chain-agnostic 10C Research Framework, 7-Rung Shared Ladder, and [F]/[M]/[G] evidence taxonomy.",
+      "url": "https://10cresearch.vercel.app/data/protocols.json",
+      "encodingFormat": "application/json",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@type": "Person",
+        "name": "Vaibhav Solanki",
+        "url": "https://10cresearch.vercel.app/trust"
+      },
+      "dateModified": "2026-12-24"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <nav class="top-tabs" role="tablist" aria-label="Primary Views">
+          <button
+            id="tab-btn-overview"
+            class="tab-btn active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="tab-overview"
+            data-tab="overview"
+            type="button"
+          >
+            Why 10C &amp; Who It Serves
+          </button>
+          <button
+            id="tab-btn-framework"
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-framework"
+            data-tab="framework"
+            type="button"
+          >
+            The 10C Framework
+          </button>
+          <button
+            id="tab-btn-diagnostics"
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-diagnostics"
+            data-tab="diagnostics"
+            type="button"
+          >
+            Chain Diagnostics &amp; Timelines
+          </button>
+          <button
+            id="tab-btn-applied"
+            class="tab-btn hidden"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-applied"
+            aria-hidden="true"
+            data-tab="applied"
+            type="button"
+            hidden
+          >
+            Applied Work &amp; Frameworks
+          </button>
+        </nav>
+
+        <a class="nav-pill" href="/sandbox/citadel-game/" title="Play CITADEL OF 10C — Applied Governance Mechanism Game">Citadel Game</a>
+        <a class="nav-pill" href="/trust" title="Method, Independence &amp; Corrections">Method &amp; Trust</a>
+
+        <button
+          id="theme-toggle-btn"
+          class="theme-toggle-btn"
+          type="button"
+          aria-label="Toggle Light/Dark Mode"
+          title="Toggle Light / Dark Mode"
+        >
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="data-error-banner" class="alert-banner hidden" role="alert"></div>
+
+    <!-- TAB 1 (DEFAULT LANDING): WHY 10C & WHO IT SERVES -->
+    <section
+      id="tab-overview"
+      class="tab-panel active"
+      role="tabpanel"
+      aria-labelledby="tab-btn-overview"
+    >
+      <!-- Hero Section (5-Second Value First, Chain-Agnostic) -->
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <span class="meta-pill">Chain-Agnostic Research Architecture · Version 2</span>
+          <h1 class="hero-title">See how a blockchain ecosystem really works—beyond code and price.</h1>
+          <p class="hero-lead">
+            Independent, public-evidence diagnostics across 10 dimensions—mapping who gets to participate, how funding and competition work, how teams collaborate, where treasuries deliver, and what records are missing, with zero arbitrary scores.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/chains/cardano">
+              Read a Sample Diagnostic
+            </a>
+            <a class="btn-secondary" href="/framework">
+              Read the 10C Framework &rarr;
+            </a>
+            <a id="hero-method-btn" class="btn-link-tertiary" href="#framework-map">
+              Explore Interactive Map &rarr;
+            </a>
+          </div>
+          <div class="ten-seconds-strip" aria-label="In 10 Seconds">
+            <div class="ten-sec-item">
+              <span class="ten-sec-label">What this is</span>
+              <p class="ten-sec-text">Independent, public-evidence reports across major blockchain ecosystems.</p>
+            </div>
+            <div class="ten-sec-item">
+              <span class="ten-sec-label">Who it's for</span>
+              <p class="ten-sec-text">Foundations, communities, grant committees, delegates, and researchers who want verified facts over hype.</p>
+            </div>
+            <div class="ten-sec-item">
+              <span class="ten-sec-label">What you can do</span>
+              <p class="ten-sec-text">Click any chain below to inspect its ecosystem across all 10 Cs—or book a custom diagnostic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Role-Based Diagnostic Explorer (Isolated Mount) -->
+      <section id="navigator" class="section-block navigator-section" aria-label="Find What You Need by Role"></section>
+
+      <!-- Live Ecosystem Highlights Strip (Pre-rendered in static HTML + live-updated by app.js) -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Empirical Snapshots · Public Primary Sources (156 Total Across 5 Chains)</span>
+            <h2 class="section-title">Live Ecosystem Highlights</h2>
+            <p class="section-subtitle">
+              Open any standalone chain diagnostic page or inspect interactive baselines, public-evidence governance and treasury diagnostics, and historical timelines.
+            </p>
+          </div>
+          <a class="meta-pill" href="/trust">Method, Independence &amp; Corrections &rarr;</a>
+        </div>
+        <div id="live-highlights-grid" class="highlights-grid">
+          <article class="panel-card highlight-card" data-protocol="Arbitrum" tabindex="0">
+            <div>
+              <div class="highlight-card-head">
+                <h3 class="highlight-protocol">Arbitrum</h3>
+                <span class="taxonomy-badge tag-m">[M] Measurement</span>
+              </div>
+              <p class="highlight-finding">
+                Only 299.71M ARB (2.997% of 10B supply) is delegated; top 5 delegates hold 90.25M ARB and just 11 top delegates suffice for Constitutional quorum (150M ARB floor), alongside $94.87M ATMC non-ARB AUM.
+              </p>
+              <p class="highlight-source-line">
+                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
+                <a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a>
+              </p>
+            </div>
+            <div class="highlight-footer">
+              <span>Snapshot 2026-12-02 · 20 Sources</span>
+              <a class="highlight-chain-link" href="/chains/arbitrum">Read Full Chain Diagnostic &rarr;</a>
+            </div>
+          </article>
+
+          <article class="panel-card highlight-card" data-protocol="Optimism" tabindex="0">
+            <div>
+              <div class="highlight-card-head">
+                <h3 class="highlight-protocol">Optimism</h3>
+                <span class="taxonomy-badge tag-m">[M] Measurement</span>
+              </div>
+              <p class="highlight-finding">
+                56.80M OP (1.32% of 4.295B supply) is delegated on Agora, while 30% of active votable supply (~55.13M OP) sets quorum at 16,540,389 OP (down 43.1% from Aug 2025); Top 10 hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of quorum).
+              </p>
+              <p class="highlight-source-line">
+                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
+                <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>
+              </p>
+            </div>
+            <div class="highlight-footer">
+              <span>Snapshot 2026-12-02 · 26 Sources</span>
+              <a class="highlight-chain-link" href="/chains/optimism">Read Full Chain Diagnostic &rarr;</a>
+            </div>
+          </article>
+
+          <article class="panel-card highlight-card" data-protocol="Polkadot" tabindex="0">
+            <div>
+              <div class="highlight-card-head">
+                <h3 class="highlight-protocol">Polkadot</h3>
+                <span class="taxonomy-badge tag-g">[G] Evidence gap</span>
+              </div>
+              <p class="highlight-finding">
+                Zero DAO-wide quarterly treasury reports located under the Polkadot Forum treasury tag as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026 following $70.60M 2025 spend on OpenGov.Watch basis, -51.3% vs 2024; bounty-level reports exist separately), while live Subsquare (2026-12-07) shows ~$20.90M USD Treasury (24.47M DOT [~$12.75M] + ~$8.15M stablecoins) and ~$5.32M 2026 YTD direct spends.
+              </p>
+              <p class="highlight-source-line">
+                Primary Source (<time datetime="2026-12-07">2026-12-07</time>):
+                <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a>
+              </p>
+            </div>
+            <div class="highlight-footer">
+              <span>Snapshot 2026-12-07 · 31 Sources</span>
+              <a class="highlight-chain-link" href="/chains/polkadot">Read Full Chain Diagnostic &rarr;</a>
+            </div>
+          </article>
+
+          <article class="panel-card highlight-card" data-protocol="Cardano" tabindex="0">
+            <div>
+              <div class="highlight-card-head">
+                <h3 class="highlight-protocol">Cardano</h3>
+                <span class="taxonomy-badge tag-m">[M] Measurement</span>
+              </div>
+              <p class="highlight-finding">
+                457.40M ADA enacted in 2026 (+31.8% YoY vs. 2025 spend of 347.03M ADA; 78.0% above ~256.9M ADA/yr inflow) on a 1.434B ADA Treasury (Net-of-Inflow Runway ~7.2 yrs; Gross Static Runway ~3.1 yrs / 37.6 mo); Sundae Contracts 1 flags 73 missing evidence items and 790 of 1,046 DReps (75.5%) are Inactive.
+              </p>
+              <p class="highlight-source-line">
+                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
+                <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets</a>
+              </p>
+            </div>
+            <div class="highlight-footer">
+              <span>Snapshot 2026-12-02 · 19 Sources</span>
+              <a class="highlight-chain-link" href="/chains/cardano">Read Full Chain Diagnostic &rarr;</a>
+            </div>
+          </article>
+          <article class="panel-card highlight-card" data-protocol="Aave" tabindex="0">
+            <div>
+              <div class="highlight-card-head">
+                <h3 class="highlight-protocol">Aave</h3>
+                <span class="taxonomy-badge tag-m">[M] Measurement</span>
+              </div>
+              <p class="highlight-finding">
+                $188.04M DAO treasury and $110.7M YTD earned revenue (1.53x OpEx coverage) absorbing &lt;=39,639 ETH (~$53M) rsETH deficit via AIP #565; post-exit consolidation leaves 4 core SPs and 12 voters passed AIP #562 while global delegate portals return 404/NXDOMAIN.
+              </p>
+              <p class="highlight-source-line">
+                Primary Source (<time datetime="2026-12-24">2026-12-24</time>):
+                <a href="https://aave.com/docs/ecosystem/governance.md" target="_blank" rel="noopener noreferrer">aave.com/docs/ecosystem/governance.md</a>
+              </p>
+            </div>
+            <div class="highlight-footer">
+              <span>Snapshot 2026-12-24 · 45 Sources</span>
+              <a class="highlight-chain-link" href="/chains/aave">Read Full Chain Diagnostic &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Progressive Disclosure Accordions Below the Fold -->
+      <div class="section-block accordion-stack">
+        <details class="panel-card accordion-block">
+          <summary class="accordion-summary">
+            <div>
+              <span class="section-eyebrow">Audience Value</span>
+              <h2 class="accordion-title">Who This Research Serves</h2>
+            </div>
+            <span class="accordion-chevron" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-body">
+            <div class="reader-grid">
+              <article class="reader-card">
+                <span class="reader-index">01</span>
+                <h3>Foundations &amp; Ecosystem Funding Bodies</h3>
+                <p>
+                  Examine how resources and opportunities are distributed, how funded commitments are fulfilled, how community participation develops, and how institutional priorities evolve—supporting informed funding strategies, portfolio reviews, accountability, and gap identification.
+                </p>
+              </article>
+
+              <article class="reader-card">
+                <span class="reader-index">02</span>
+                <h3>Institutions &amp; Organisations</h3>
+                <p>
+                  Evaluate internal operations and wider ecosystem relationships to surface coordination gaps, institutional dependencies, communication breakdowns, decision-making or accountability weaknesses, and opportunities for joint development.
+                </p>
+              </article>
+
+              <article class="reader-card">
+                <span class="reader-index">03</span>
+                <h3>Stakeholders, Contributors &amp; Participants</h3>
+                <p>
+                  Make visible how opportunities, participation, influence, competition, collaboration, and value exchange actually operate—clarifying where barriers or gaps exist and which areas require attention.
+                </p>
+              </article>
+
+              <article class="reader-card">
+                <span class="reader-index">04</span>
+                <h3>Communities</h3>
+                <p>
+                  Assess membership, awareness, information discoverability, participation routes, and contribution—identifying whether pathways are accessible, how communication functions, and where participant experiences may be overlooked.
+                </p>
+              </article>
+
+              <article class="reader-card">
+                <span class="reader-index">05</span>
+                <h3>Researchers &amp; Practitioners</h3>
+                <p>
+                  Apply an organised, reusable conceptual structure supporting focused or comprehensive studies, consistent research dimensions, cross-dimensional relationship mapping, and standardised evidence classification across ecosystems and periods.
+                </p>
+              </article>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel-card accordion-block">
+          <summary class="accordion-summary">
+            <div>
+              <span class="section-eyebrow">What Makes 10C Different</span>
+              <h2 class="accordion-title">Core Principles</h2>
+            </div>
+            <span class="accordion-chevron" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-body">
+            <div class="principles-grid">
+              <div class="principle-item">
+                <span class="principle-num">1</span>
+                <strong>One home per question</strong>
+                <p>Every research question sits in one owning C; other Cs use the answer without repeating it.</p>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">2</span>
+                <strong>Diagnostic, not prescriptive</strong>
+                <p>Describes and tests what is observable; produces no universal score or single governance model.</p>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">3</span>
+                <strong>Evidence first</strong>
+                <p>Evidence is classified by type and traced to primary sources; missing records are tagged [G].</p>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">4</span>
+                <strong>Each C usable alone</strong>
+                <p>Use one C, a thematic subset, or all ten—the dimensions are neither a sequence nor a hierarchy.</p>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">5</span>
+                <strong>Chain-agnostic</strong>
+                <p>Core framework rules contain zero chain-specific assumptions; empirical data lives in pilot diagnostics.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel-card accordion-block">
+          <summary class="accordion-summary">
+            <div>
+              <span class="section-eyebrow">Vaibhav Solanki — Independent Governance Researcher &amp; Systems Architect</span>
+              <h2 class="accordion-title">About the Researcher</h2>
+            </div>
+            <span class="accordion-chevron" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-body">
+            <div class="researcher-main">
+              <div>
+                <p class="researcher-role">Vaibhav Solanki — Independent Governance Researcher &amp; Systems Architect</p>
+                <p class="researcher-bio">
+                  Active in crypto ecosystems since 2022 and creator of the chain-agnostic 10C Research Framework. Independent research and diagnostic work spans major Layer-1, Layer-2, and DeFi governance ecosystems—covering institutional governance diagnostics, mechanism design, and fiscal architecture. As of December 2026, Vaibhav Solanki has received no paid consulting contracts, foundation grants, or paid delegate compensation from any protocol covered on this site; any future paid engagements will be disclosed on <a href="/trust">/trust</a>.
+                </p>
+                <p class="researcher-opinion-note">
+                  <strong>Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</strong>
+                  <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph (@statecraftandcode)</a> ·
+                  <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack (@silversoulvaibhav)</a>
+                </p>
+              </div>
+              <div class="researcher-links">
+                <a
+                  class="btn-secondary"
+                  href="https://x.com/silversoul8668"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  X (@silversoul8668)
+                </a>
+                <a
+                  class="btn-secondary"
+                  href="/trust"
+                >
+                  Independence &amp; COI Disclosure
+                </a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHAIN DIAGNOSTICS & TIMELINES -->
+    <section
+      id="tab-diagnostics"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-btn-diagnostics"
+      hidden
+    >
+      <!-- Protocol Selector & Verified Baseline Header -->
+      <div class="panel-card protocol-toolbar">
+        <div class="toolbar-left">
+          <label for="protocol-select" class="field-label">Select Protocol</label>
+          <div class="select-wrap">
+            <select id="protocol-select" class="protocol-select" aria-label="Select Protocol">
+              <option value="Arbitrum" selected>Arbitrum</option>
+              <option value="Optimism">Optimism</option>
+              <option value="Polkadot">Polkadot</option>
+              <option value="Cardano">Cardano</option>
+              <option value="Aave">Aave</option>
+            </select>
+          </div>
+          <span id="protocol-updated" class="meta-pill">Last updated: 2026-12-02</span>
+        </div>
+        <div class="toolbar-right">
+          <button id="toggle-sources-btn" class="btn-secondary" type="button" aria-expanded="false">
+            <span>Primary Sources (<span id="sources-count">20</span>)</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="primary-sources-drawer" class="panel-card sources-drawer hidden">
+        <div class="drawer-header">
+          <h3 class="section-eyebrow">Verified Primary Sources</h3>
+          <span class="taxonomy-badge tag-f">[F] Official Docs &amp; Governance Portals</span>
+        </div>
+        <ul id="primary-sources-list" class="sources-list">
+          <li><a href="https://docs.arbitrum.foundation/dao-constitution" target="_blank" rel="noopener noreferrer">docs.arbitrum.foundation/dao-constitution</a></li>
+          <li><a href="https://docs.arbitrum.foundation/gentle-intro-dao-governance" target="_blank" rel="noopener noreferrer">docs.arbitrum.foundation/gentle-intro-dao-governance</a></li>
+          <li><a href="https://arbdata.com/governance" target="_blank" rel="noopener noreferrer">arbdata.com/governance</a></li>
+          <li><a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a></li>
+          <li><a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com/portfolio-overview</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/atmc" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/atmc</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/rad" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/rad</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/watchdog" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/watchdog</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/agv" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/agv</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/code-of-conduct" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/code-of-conduct</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/opco-update-november-2026/31799" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/opco-update-november-2026/31799</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-bi-annual-transparency-report/30964" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-bi-annual-transparency-report/30964</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-update-3-march-2026/30736" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-update-3-march-2026/30736</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/watchdog-retrospective/30732" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/watchdog-retrospective/30732</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/watchdog-program-april-20th-update-scope-boundary-opco-transition-and-kyc-deadline/30800" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/watchdog-program-april-20th-update-scope-boundary-opco-transition-and-kyc-deadline/30800</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484</a></li>
+        </ul>
+      </div>
+
+      <!-- Verified Baseline Metrics Strip -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 id="protocol-title" class="page-title">Arbitrum — 10C Diagnostics</h2>
+            <p id="treasury-scope-note" class="section-subtitle">ATMC active non-ARB portfolio AUM ($94.87M on arbdata.com as of Dec 2, 2026; $4.87M cumulative interest, 3.64% 30D MA APY); combined DAO ARB+non-ARB headline USD total Not established [G] (checked arbdata.com/portfolio-overview and dashboard.arbitrum-opco.com/atmc on 2026-12-02 after legacy Dune deprecation; ATMC IPS marks ARB to zero)</p>
+          </div>
+          <div class="unit-toggle-wrap">
+            <div class="unit-header-pills">
+              <span id="price-feed-pill" class="meta-pill">Snapshot Price (2026-12-02)</span>
+              <span class="field-label">Display Unit</span>
+            </div>
+            <div id="unit-toggle-group" class="unit-toggle-group" role="group" aria-label="Display Unit Toggle">
+              <button type="button" class="unit-btn active" data-unit="both">Both (Native + USD)</button>
+              <button type="button" class="unit-btn" data-unit="native">Native Token</button>
+              <button type="button" class="unit-btn" data-unit="usd">USD</button>
+            </div>
+          </div>
+        </div>
+        <div id="baseline-grid" class="baseline-grid">
+          <div class="metric-card">
+            <div class="metric-top"><span class="metric-label">Treasury / Active AUM</span> <span class="taxonomy-badge tag-m">[M]</span></div>
+            <div class="metric-value">$94.87M (ARB: Not established [G])</div>
+            <div class="metric-note">Valuation: 2026-12-02</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-top"><span class="metric-label">Delegate Turnout</span> <span class="taxonomy-badge tag-m">[M]</span></div>
+            <div class="metric-value">72.67%</div>
+            <div class="metric-note">72.67% aggregate RAD participation (22 of 30 [73.33%] paid)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-top"><span class="metric-label">Budget Cycle</span> <span class="taxonomy-badge tag-f">[F]</span></div>
+            <div class="metric-value">3 mo</div>
+            <div class="metric-note">Formal allocation cadence</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-top"><span class="metric-label">Annual Burn Rate</span> <span class="taxonomy-badge tag-g">[G]</span></div>
+            <div class="metric-value is-unverified">Not established [G]</div>
+            <div class="metric-note">No unified live ledger</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-top"><span class="metric-label">Milestone Verification</span> <span class="taxonomy-badge tag-g">[G]</span></div>
+            <div class="metric-value is-unverified">Not established [G]</div>
+            <div class="metric-note">Verification coverage Not established [G]</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive What-If Stress Test -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">What-If Operational Stress Test</h2>
+            <p class="section-subtitle">
+              Adjust empirical parameters to observe threshold breaches and operational trade-offs. No universal governance score is computed.
+            </p>
+          </div>
+          <button id="reset-stress-btn" class="btn-secondary" type="button">Reset to Baseline</button>
+        </div>
+
+        <div class="stress-layout">
+          <div class="panel-card stress-controls" id="stress-sliders"></div>
+          <div class="panel-card stress-readouts">
+            <div class="readouts-header">
+              <h3 class="section-eyebrow">Live Operational Risk &amp; Trade-Off Readouts</h3>
+              <span class="meta-pill">Threshold-Based</span>
+            </div>
+            <div id="stress-readout-cards" class="readout-cards"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full 10C Ecosystem Explorer -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Full 10C Ecosystem Explorer</h2>
+            <p class="section-subtitle">
+              Filter across all ten canonical 10C dimensions—covering temporal clocks, 4-layer community roles, funding lifecycles, commitment accountability, and role-to-compensation mapping.
+            </p>
+          </div>
+        </div>
+        <div class="c-filter-bar" id="c-dimension-filter-bar" role="group" aria-label="Filter by 10C Dimension">
+          <button type="button" class="c-filter-btn" data-c="C1">C1</button>
+          <button type="button" class="c-filter-btn" data-c="C2">C2</button>
+          <button type="button" class="c-filter-btn" data-c="C3">C3</button>
+          <button type="button" class="c-filter-btn" data-c="C4">C4</button>
+          <button type="button" class="c-filter-btn" data-c="C5">C5</button>
+          <button type="button" class="c-filter-btn" data-c="C6">C6</button>
+          <button type="button" class="c-filter-btn" data-c="C7">C7</button>
+          <button type="button" class="c-filter-btn" data-c="C8">C8</button>
+          <button type="button" class="c-filter-btn" data-c="C9">C9</button>
+          <button type="button" class="c-filter-btn" data-c="C10">C10</button>
+          <button type="button" class="c-filter-btn active" data-c="ALL">All 10 Cs</button>
+        </div>
+        <div id="ten-c-explorer-grid" class="c-explorer-grid"></div>
+      </div>
+
+      <!-- 10C Bottlenecks & Evidence Diagnosis -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">10C Bottlenecks &amp; Structural Diagnosis</h2>
+            <p class="section-subtitle">
+              Primary-source structural bottlenecks mapped to canonical 10C dimensions and failure codes.
+            </p>
+          </div>
+        </div>
+        <div id="bottlenecks-grid" class="bottlenecks-grid"></div>
+      </div>
+
+      <!-- Historical Evolution Timeline & Time Horizon Filter -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Historical Evolution &amp; Verified Time-Series</h2>
+            <p class="section-subtitle">
+              Inclusive date-range filtering across verified quarterly and multi-year primary-source data—no interpolated or unverified points.
+            </p>
+          </div>
+          <span id="protocol-horizon-pill" class="meta-pill">Period: —</span>
+        </div>
+
+        <div class="panel-card timeline-panel">
+          <div class="horizon-filter-bar" id="horizon-filter-bar" role="group" aria-label="Time Horizon Filter">
+            <button type="button" class="horizon-btn active" data-horizon="ALL">All Horizons</button>
+            <button type="button" class="horizon-btn" data-horizon="YTD">YTD (2026)</button>
+            <button type="button" class="horizon-btn" data-horizon="QoQ">QoQ</button>
+            <button type="button" class="horizon-btn" data-horizon="1Y">1Y</button>
+            <button type="button" class="horizon-btn" data-horizon="2Y">2Y</button>
+            <button type="button" class="horizon-btn" data-horizon="3Y">3Y</button>
+            <button type="button" class="horizon-btn" data-horizon="5Y">5Y</button>
+            <button type="button" class="horizon-btn" data-horizon="Since Genesis">Since Genesis</button>
+          </div>
+          <p class="section-subtitle" style="margin-bottom: 12px;">
+            <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+          </p>
+          <div id="verified-chart-panel" class="verified-chart-panel"></div>
+          <div id="timeline-list" class="timeline-list"></div>
+        </div>
+      </div>
+
+      <!-- Problem-Led, 3-Tier Commercial Scope Card -->
+      <div class="section-block">
+        <div class="panel-card audit-scope-card">
+          <div class="locked-card-header">
+            <div>
+              <span class="lock-pill">Institutional Engagement</span>
+              <h2 class="section-title">10C Governance Diagnostic &amp; Advisory</h2>
+              <p class="section-subtitle">
+                Built for foundations, ecosystem funding bodies, and governance teams addressing <strong>unverified treasury delivery</strong>, <strong>overlapping institutional responsibilities</strong>, <strong>quorum concentration</strong>, and <strong>recurring governance bottlenecks</strong>—without building redundant dashboards.
+              </p>
+            </div>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+
+          <div class="engagement-tiers-grid">
+            <article class="tier-card">
+              <span class="tier-num">Tier 01 · Single-Slice</span>
+              <h3>Focused Diagnostic (1–2 Cs)</h3>
+              <p>
+                Targeted primary-source investigation—such as a <strong>Treasury-to-Delivery Traceability Assessment</strong> (<code>C5</code>) or <strong>Quorum Resilience Assessment</strong> (<code>C6</code>)—delivering verified evidence ledgers and reuse-first fixes.
+              </p>
+            </article>
+
+            <article class="tier-card">
+              <span class="tier-num">Tier 02 · Multi-C + Fieldwork</span>
+              <h3>Institutional Assessment (Multi-C + Primary Research)</h3>
+              <p>
+                Cross-C baseline combining public primary evidence with <strong>stakeholder surveys, structured interviews, and private-record verification</strong> (10C Section 5.4), plus plain-English architecture specifications ready for engineering and committee teams.
+              </p>
+            </article>
+
+            <article class="tier-card">
+              <span class="tier-num">Tier 03 · Retainer</span>
+              <h3>Ongoing Advisory &amp; 90-Day Health Deltas</h3>
+              <p>
+                Quarterly delta tracking across 50 operational fields, RASCI/BPMN governance blueprints, peer benchmarking (<code>4C</code> + <code>10C</code> without arbitrary scores), and foundation or delegate briefings.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: THE 10C FRAMEWORK -->
+    <section
+      id="tab-framework"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-btn-framework"
+      hidden
+    >
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <span class="meta-pill">Chain-Agnostic Reference · Version 2</span>
+            <h2 class="page-title">The 10C Research Framework</h2>
+            <p class="section-subtitle">
+              Ten complementary, non-hierarchical research dimensions organized across four functional layers for examining how an ecosystem operates, governs, and evolves.
+            </p>
+          </div>
+          <a class="btn-secondary" href="/framework">Full Framework Reference &amp; Glossary</a>
+        </div>
+
+        <!-- Four Functional Layers Summary (Section 2.1) -->
+        <div class="layers-grid">
+          <div class="layer-card">
+            <span class="layer-tag">Domain</span>
+            <p class="layer-desc"><strong>2C Community, 3C Compete, 5C Contract, 6C Consensus, 7C Collaborate, 8C Communication, 9C Compensate</strong>: What happens in the ecosystem.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-tag">Temporal</span>
+            <p class="layer-desc"><strong>1C Calendar</strong>: When it happens, in what order and how it is coordinated.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-tag">Method</span>
+            <p class="layer-desc"><strong>4C Compare</strong>: How comparisons are structured and interpreted.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-tag">Integrative</span>
+            <p class="layer-desc"><strong>10C Change</strong>: How arrangements evolved, and what findings across the Cs show together.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive C1-C10 Interconnection Map + Detail Panel -->
+      <div id="framework-map" class="section-block">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Interactive C1–C10 Interconnection Map</h2>
+            <p class="section-subtitle">
+              Select any dimension to highlight its canonical dependencies, scope boundaries, and diagnostic blind spots.
+            </p>
+          </div>
+        </div>
+
+        <div class="framework-map-layout">
+          <div class="panel-card map-canvas-card">
+            <div class="map-svg-wrap">
+              <svg
+                id="ten-c-svg"
+                viewBox="0 0 640 520"
+                role="img"
+                aria-label="Interactive C1 to C10 Interconnection Map"
+              ></svg>
+            </div>
+            <div id="ten-c-pill-grid" class="c-pill-grid" aria-label="Quick Dimension Selector"></div>
+          </div>
+
+          <aside class="panel-card c-detail-panel" id="c-detail-panel" aria-live="polite">
+            <!-- Populated dynamically by app.js -->
+          </aside>
+        </div>
+      </div>
+
+      <!-- Value-Chain Guardrail & 7-Rung Shared Ladder (Sections 5.2 & 5.3) -->
+      <div class="section-block">
+        <div class="panel-card ladder-card">
+          <div class="taxonomy-header">
+            <div>
+              <h2 class="section-title">Value-Chain Guardrails &amp; 7-Rung Shared Ladder</h2>
+              <p class="guardrail-quote">
+                “Approval is not payment. Payment is not delivery. Delivery is not adoption. Adoption is not value.”
+              </p>
+              <p class="section-subtitle">
+                A record at one step does not prove the next. Each step needs its own evidence. A missing record at any rung is recorded as <strong>[G]</strong>.
+              </p>
+            </div>
+          </div>
+          <ol class="ladder-grid">
+            <li class="ladder-step">
+              <span class="ladder-rung">1 · Announced</span>
+              <p>Public statement, call or proposal.</p>
+              <span class="ladder-owner">3C (1–2), 8C wording check</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">2 · Decided</span>
+              <p>Recorded approval, selection or agreement.</p>
+              <span class="ladder-owner">6C (2), 3C (1–2), 5C (2–5)</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">3 · Resourced</span>
+              <p>Allocation recorded, then payment or transfer recorded.</p>
+              <span class="ladder-owner">5C (2–5), 9C (3 &amp; 7)</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">4 · Undertaken</span>
+              <p>Evidence that work or activity began.</p>
+              <span class="ladder-owner">5C (2–5), 7C (4–7)</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">5 · Delivered</span>
+              <p>An identifiable output exists.</p>
+              <span class="ladder-owner">5C (2–5), 7C (4–7)</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">6 · Used</span>
+              <p>Evidence that an output was adopted or used (distinct from rung 3 traceability).</p>
+              <span class="ladder-owner">7C (4–7)</span>
+            </li>
+            <li class="ladder-step">
+              <span class="ladder-rung">7 · Sustained</span>
+              <p>Evidence of maintenance, continuation or documented outcome.</p>
+              <span class="ladder-owner">7C (4–7), 9C (3 &amp; 7), 10C</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Compact 8-Code Evidence Taxonomy Legend Card (Section 5.1) -->
+      <div class="section-block">
+        <div class="panel-card taxonomy-card">
+          <div class="taxonomy-header">
+            <div>
+              <h2 class="section-title">Evidence Taxonomy (Section 5.1)</h2>
+              <p class="section-subtitle">
+                The categories are not interchangeable. An observation or interpretation is not a verified fact. A hypothesis is not a finding.
+              </p>
+            </div>
+          </div>
+          <div class="taxonomy-grid">
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-f">[F]</span>
+              <div>
+                <strong>Verified fact</strong>
+                <span class="taxonomy-group">Hard variable</span>
+                <p>Established through reliable, verifiable evidence.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-m">[M]</span>
+              <div>
+                <strong>Measurement</strong>
+                <span class="taxonomy-group">Hard variable</span>
+                <p>Quantified or systematically recorded information.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-p">[P]</span>
+              <div>
+                <strong>Stakeholder perception</strong>
+                <span class="taxonomy-group">Human variable</span>
+                <p>Views, experiences or assessments of stakeholders.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-o">[O]</span>
+              <div>
+                <strong>Researcher observation</strong>
+                <span class="taxonomy-group">Human variable</span>
+                <p>Observations recorded by the researcher.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-i">[I]</span>
+              <div>
+                <strong>Interpretation</strong>
+                <span class="taxonomy-group">Human variable</span>
+                <p>Meaning assigned to available evidence.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-h">[H]</span>
+              <div>
+                <strong>Hypothesis</strong>
+                <span class="taxonomy-group">Human variable</span>
+                <p>A proposed explanation requiring examination.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-x">[X]</span>
+              <div>
+                <strong>Counterfactual</strong>
+                <span class="taxonomy-group">Human variable</span>
+                <p>An alternative condition or outcome that did not occur.</p>
+              </div>
+            </div>
+            <div class="taxonomy-item">
+              <span class="taxonomy-badge tag-g">[G]</span>
+              <div>
+                <strong>Evidence gap</strong>
+                <span class="taxonomy-group">Missing data, not a variable</span>
+                <p>Missing, inaccessible or insufficient information.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: APPLIED WORK & FRAMEWORKS (PORTFOLIO SHOWCASE) -->
+    <section
+      id="tab-applied"
+      class="tab-panel hidden"
+      role="tabpanel"
+      aria-labelledby="tab-btn-applied"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <span class="disclaimer-badge">Applied Case Work &amp; Independent Proposals — separate from the chain-agnostic 10C Research Framework</span>
+            <h2 class="page-title">Applied Work &amp; Frameworks</h2>
+            <p class="section-subtitle">
+              Selected fiscal design, treasury comparison, and coordination architectures authored by Vaibhav Solanki—demonstrating applied output quality alongside the empirical 10C diagnostics.
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Empirical Budget Analysis · PDF Deck</span>
+              <h2 class="portfolio-title">Cardano Treasury Budget Comparison (2025 vs. 2026)</h2>
+            </div>
+            <p class="portfolio-desc">
+              Line-by-line comparison of all 70 enacted on-chain treasury withdrawals across 2025 (40 lines, 347.0M ADA) and 2026 (30 lines, 457.4M ADA, +32% YoY), surfacing repeat-work concentration and net change limit headroom.
+            </p>
+            <div class="portfolio-actions">
+              <a
+                class="btn-primary"
+                href="assets/Cardano%20Treasury%20Budget%20Comparison.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open PDF / Slides
+              </a>
+            </div>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Fiscal Calendar &amp; Payout Windows · PDF</span>
+              <h2 class="portfolio-title">Cardano Treasury Timeline</h2>
+            </div>
+            <p class="portfolio-desc">
+              Chronological mapping of Net Change Limit (NCL) windows, governance enactment epochs, and treasury withdrawal payout schedules—making temporal overlap and fiscal pacing legible for DReps and proposers.
+            </p>
+            <div class="portfolio-actions">
+              <a
+                class="btn-primary"
+                href="assets/Cardano%20Treasury%20Timeline%20-%20Claude.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open Timeline PDF
+              </a>
+            </div>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Measurement Method · 70 Enacted Lines</span>
+              <h2 class="portfolio-title">Four-Tag Line-by-Line Treasury Budget Method</h2>
+            </div>
+            <p class="portfolio-desc">
+              Standardized classification applied to all 70 enacted 2025–2026 lines (804.4M ADA): <strong>1. Fiscal Regime</strong> (reserve vs. fee inflow), <strong>2. Type</strong> (<code>CAPEX</code>, <code>OPEX</code>, <code>REVEX</code>—counting net profit/fees/interest returned), <strong>3. Domain &amp; Cluster</strong> (7 domains, 10 clusters), and <strong>4. Instrument</strong> (grant, incentive, loan, fund).
+            </p>
+            <div class="portfolio-actions">
+              <a
+                class="btn-primary"
+                href="assets/cardano-budget-comparison-report.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read Full Budget Comparison Report
+              </a>
+              <a
+                class="btn-secondary"
+                href="assets/Cardano%20Treasury%20Budget%20Comparison.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Summary Slides (PDF)
+              </a>
+            </div>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Fiscal Architecture · 2026–2030</span>
+              <h2 class="portfolio-title">Four Steps to a Treasury That Earns</h2>
+            </div>
+            <p class="portfolio-desc">
+              Staged transition roadmap from 2025–2026 baseline tagging to 2027 open-book monthly pilots, 2028 expansion, and 2029–2030 revenue lines—turning every new budget request into an auditable, tagged commitment.
+            </p>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Coordination Model · Reuse-First</span>
+              <h2 class="portfolio-title">Guild Framework: Lean, Open &amp; Observed</h2>
+            </div>
+            <p class="portfolio-desc">
+              Reuse-before-rebuild coordination architecture where on-chain DRep approval remains unchanged, small autonomous guilds execute via a Lean Management System, and independent paid observers audit process and milestone-gated bounties from outside every guild.
+            </p>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Long-Term Fiscal Design · 10-Year Thesis</span>
+              <h2 class="portfolio-title">Cardano 2027–2037: From Speculation to Earned Revenue</h2>
+            </div>
+            <p class="portfolio-desc">
+              Long-horizon fiscal design thesis addressing shrinking reserve-driven treasury inflows (halving roughly every six years) by pairing spending discipline with four structured capital instruments—<strong>Loans</strong>, <strong>Subsidies</strong>, <strong>Grants</strong>, and <strong>Performance-Linked Incentives (PLI)</strong>—built to return capital, sunset over time, or pay strictly for verified results.
+            </p>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Diagnostic Audit Deck · PDF</span>
+              <h2 class="portfolio-title">2025 Treasury Diagnostic Audit</h2>
+            </div>
+            <p class="portfolio-desc">
+              Empirical diagnostic audit deck examining 2025 treasury allocation patterns, vendor concentration, and delivery-verification gaps.
+            </p>
+            <div class="portfolio-actions">
+              <a
+                class="btn-primary"
+                href="assets/2025_Treasury_Diagnostic_Audit.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Audit Deck
+              </a>
+            </div>
+          </article>
+
+          <article class="panel-card portfolio-card">
+            <div class="portfolio-card-head">
+              <span class="meta-pill">Treasury Audit Deck · PDF</span>
+              <h2 class="portfolio-title">Cardano Treasury Audit</h2>
+            </div>
+            <p class="portfolio-desc">
+              Comprehensive Cardano treasury audit presentation covering spending trajectory, escrow accountability, and fiscal sustainability findings.
+            </p>
+            <div class="portfolio-actions">
+              <a
+                class="btn-primary"
+                href="assets/Cardano_Treasury_Audit.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Audit Deck
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="evidence-tooltip" class="evidence-tooltip hidden" role="tooltip"></div>
+  <script src="app.js"></script>
+  <script src="./navigator.js" defer></script>
+</body>
+</html>

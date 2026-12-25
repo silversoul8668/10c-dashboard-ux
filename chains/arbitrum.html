@@ -1,0 +1,737 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arbitrum DAO Governance, Quorum &amp; Treasury Diagnostic | 10C Research</title>
+  <meta name="description" content="Arbitrum DAO public-evidence diagnostic (2025–2026): ATMC $94.87M non-ARB AUM, 2.997% delegated ARB supply, 150M Constitutional quorum, Watchdog 532,041 ARB recovery, and [G] Evidence Gaps." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/chains/arbitrum" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="Arbitrum DAO Governance, Quorum &amp; Treasury Diagnostic | 10C Research" />
+  <meta property="og:description" content="Arbitrum DAO public-evidence diagnostic (2025–2026): ATMC $94.87M non-ARB AUM, 2.997% delegated ARB supply, 150M Constitutional quorum, Watchdog 532,041 ARB recovery, and [G] Evidence Gaps." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/chains/arbitrum" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="Arbitrum DAO Governance, Quorum &amp; Treasury Diagnostic | 10C Research" />
+  <meta name="twitter:description" content="Arbitrum DAO public-evidence diagnostic (2025–2026): ATMC $94.87M non-ARB AUM, 2.997% delegated ARB supply, 150M Constitutional quorum, Watchdog 532,041 ARB recovery, and [G] Evidence Gaps." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Report",
+        "name": "Arbitrum DAO Governance, Quorum & Treasury Diagnostic",
+        "url": "https://10cresearch.vercel.app/chains/arbitrum",
+        "dateModified": "2026-12-07",
+        "description": "Independent public-evidence 10C governance diagnostic for Arbitrum DAO as of snapshot 2026-12-02.",
+        "author": {
+          "@type": "Person",
+          "name": "Vaibhav Solanki"
+        },
+        "isBasedOn": {
+          "@type": "Dataset",
+          "name": "10C Cross-Chain Governance Diagnostics Dataset",
+          "url": "https://10cresearch.vercel.app/data/protocols.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much capital does Arbitrum DAO manage and what are its verified payout trends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ATMC manages $94.87M in active non-ARB AUM ($4.87M cumulative interest; 3.64% 30D MA APY) as of 2026-12-02 on https://arbdata.com/portfolio-overview (vs. OpCo's static Nov 11 snapshot of $97.47M) [M]; combined live USD DAO treasury total including unallocated ARB contracts is not established [G]. Under RAD (https://dashboard.arbitrum-opco.com/rad), settled payouts totalled $248,500 across 11 active months (Nov 2025-Oct 2026: 2025-Q4 $48,000; 2026-Q1 $24,500; 2026-Q2 $101,000; 2026-Q3 $63,000) plus $26,000 in Nov 2026 (2026-Q4 Oct-Nov: $38,000) [M]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How concentrated is Arbitrum DAO voting power relative to quorum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only 299.71M ARB (2.997% of 10B supply) is delegated on https://arbdata.com/governance/delegates, while Constitutional quorum sits at the 150M ARB statutory floor and Non-Constitutional quorum at 119.88M ARB [F] [M]. Top 5 delegates hold 90.25M ARB (led by Entropy Advisors at 32.04M VP), so just 11 top delegates suffice for Constitutional quorum and 8 for Non-Constitutional quorum [M]. Nov 2026 RAD turnout showed 72.67% aggregate participation (22 of 30 [73.33%] meeting payout threshold) [M]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the largest documented [G] Evidence Gap or delivery bottleneck in Arbitrum DAO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After legacy Dune deprecation and ATMC's IPS marking ARB to zero, no unified live USD DAO treasury balance or DAO-wide annual USD/ARB burn rate is published (not established [G]), and the exact % of historical DAO grants under milestone-gated escrow plus median approval-to-payment days are not established [G] (checked arbdata.com & dashboard.arbitrum-opco.com on 2026-12-02). Legacy STIP, STIP Bridge, and LTIPP accounted for 100% of the initial 32 validated Watchdog misuse cases (90 reports processed, 49 valid, 532,041 ARB recovered on https://dashboard.arbitrum-opco.com/watchdog) [M]."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </a>
+
+      <div class="header-controls">
+        <nav class="static-nav" aria-label="Site Navigation">
+          <a class="nav-pill" href="/">Home</a>
+          <a class="nav-pill" href="/framework">10C Framework</a>
+          <a class="nav-pill active" href="/chains/arbitrum" aria-current="page">Arbitrum</a>
+          <a class="nav-pill" href="/chains/optimism">Optimism</a>
+          <a class="nav-pill" href="/chains/polkadot">Polkadot</a>
+          <a class="nav-pill" href="/chains/cardano">Cardano</a>
+          <a class="nav-pill" href="/chains/aave">Aave</a>
+          <a class="nav-pill" href="/trust">Method &amp; Trust</a>
+        </nav>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-block">
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <div class="chain-meta-strip">
+            <span class="meta-pill">Snapshot Date: 2026-12-02</span>
+            <span class="meta-pill">Period: 2026-01-01 → 2026-12-02 (Since Genesis + YTD)</span>
+            <span class="meta-pill">20 Verified Primary Sources</span>
+          </div>
+          <h1 class="page-title">Arbitrum — 10C Governance Diagnostic</h1>
+          <p class="hero-lead">
+            Independent, public-evidence institutional diagnostic across all 10 canonical 10C dimensions—tracing Arbitrum's ATMC non-ARB AUM ($94.87M), delegated voting power concentration (2.997% supply delegated; 11 delegates for Constitutional quorum), Watchdog grant clawbacks (532,041 ARB recovered), and RAD compensation reforms.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/?chain=arbitrum#diagnostics">Open Interactive Dashboard</a>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="panel-card key-findings-box">
+        <span class="section-eyebrow">Executive Summary · 30-Second Brief</span>
+        <h2 class="section-title">Executive Summary (3 Plain-English Key Findings)</h2>
+        <ul class="key-findings-list">
+          <li>
+            <strong>11 top delegates can pass Constitutional quorum:</strong> Only <code>299.71M ARB</code> (<code>2.997%</code> of <code>10B</code> supply) is delegated, and the top 5 delegates hold <code>90.25M ARB</code>, leaving the <code>150M ARB</code> Constitutional quorum floor reachable by 11 wallets <span class="taxonomy-badge tag-m">[M]</span> (Snapshot <code>2026-12-02</code> · <a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a>).
+          </li>
+          <li>
+            <strong>$94.87M ATMC portfolio is tracked live, but unified DAO USD reserves are not:</strong> ATMC manages <code>$94.87M</code> non-ARB AUM (<code>3.64%</code> 30D MA APY) <span class="taxonomy-badge tag-m">[M]</span>, while a unified live USD total combining unallocated DAO ARB contracts is <strong>Not established [G]</strong> after legacy Dune deprecation (checked <code>arbdata.com</code> &amp; <code>dashboard.arbitrum-opco.com</code> on <code>2026-12-02</code> · <a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com/portfolio-overview</a>).
+          </li>
+          <li>
+            <strong>Watchdog recovered 532,041 ARB from legacy grants; RAD temp-check pay ends in 2027:</strong> 100% of initial <code>32</code> Watchdog misuse cases stemmed from legacy STIP/LTIPP programs (<code>90</code> reports processed, <code>3</code> grantees banned) <span class="taxonomy-badge tag-m">[M]</span>, and RAD (<code>$248,500</code> Nov 2025–Oct 2026; <code>72.67%</code> aggregate participation / <code>22 of 30</code> [<code>73.33%</code>] paid in Nov 2026) drops temp-check rewards from Jan 2027 <span class="taxonomy-badge tag-f">[F]</span> (<a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">RAD Nov 2026 Results</a>).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1. Verified Baseline Metrics -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">01 · Empirical Baseline Snapshot</span>
+        <h2 class="section-title">Verified Baseline Metrics</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          ATMC active non-ARB portfolio AUM ($94.87M on arbdata.com as of Dec 2, 2026; $4.87M cumulative interest, 3.64% 30D MA APY); combined DAO ARB+non-ARB headline USD total not established [G] (checked arbdata.com/portfolio-overview and dashboard.arbitrum-opco.com/atmc on 2026-12-02 after legacy Dune deprecation; ATMC IPS marks ARB to zero).
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Verified Value</th>
+                <th>Evidence</th>
+                <th>Scope &amp; Reference Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Treasury / Active AUM</strong></td>
+                <td><code>$94.87M</code> (non-ARB AUM); unified DAO ARB+USD total <code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-m" title="[M] Measurement: quantified or systematically recorded information (Hard variable)">[M] Measurement</span></td>
+                <td>ATMC non-ARB portfolio on <a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com</a> as of <code>2026-12-02</code></td>
+              </tr>
+              <tr>
+                <td><strong>Delegate Turnout</strong></td>
+                <td><code>72.67%</code> aggregate participation (<code>22 of 30</code> [<code>73.33%</code>] met payout threshold)</td>
+                <td><span class="taxonomy-badge tag-m" title="[M] Measurement: quantified or systematically recorded information (Hard variable)">[M] Measurement</span></td>
+                <td>RAD Nov 2026 across 30 eligible delegates (&gt;=200K ARB VP) (<a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">Forum</a>)</td>
+              </tr>
+              <tr>
+                <td><strong>Budget Cycle</strong></td>
+                <td><code>3 months</code></td>
+                <td><span class="taxonomy-badge tag-f" title="[F] Verified fact: established through reliable, verifiable evidence (Hard variable)">[F] Verified fact</span></td>
+                <td>Quarterly RAD budget review cadence under OpCo</td>
+              </tr>
+              <tr>
+                <td><strong>Annual Burn Rate</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g" title="[G] Evidence gap: missing, inaccessible or insufficient information (Missing data, not a variable)">[G] Evidence gap</span></td>
+                <td>Checked <code>arbdata.com</code> &amp; <code>dashboard.arbitrum-opco.com</code> on <code>2026-12-02</code>: no unified live DAO-wide annual USD/ARB burn ledger post-Dune deprecation</td>
+              </tr>
+              <tr>
+                <td><strong>Milestone Verification Rate</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g" title="[G] Evidence gap: missing, inaccessible or insufficient information (Missing data, not a variable)">[G] Evidence gap</span></td>
+                <td>Checked OpCo/Watchdog dashboards on <code>2026-12-02</code>: exact % of historical DAO grants under milestone-gated escrow not published in summaries</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Top Structural Bottlenecks -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · Structural Diagnosis</span>
+          <h2 class="section-title">Primary-Source Bottlenecks</h2>
+        </div>
+      </div>
+      <div class="bottlenecks-grid">
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C6 — Consensus</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C6-M1</span>
+              <span class="taxonomy-badge tag-m" title="[M] Measurement: quantified or systematically recorded information (Hard variable)">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Only 299.71M ARB (2.997% of 10B total supply) is delegated, and the top 5 delegates alone hold 90.25M ARB (led by Entropy Advisors at 32.04M VP); just 11 top delegates suffice for Constitutional quorum (150M ARB floor) and 8 for Non-Constitutional quorum (119.88M ARB).
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a>
+          </div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-G1</span>
+              <span class="taxonomy-badge tag-g" title="[G] Evidence gap: missing, inaccessible or insufficient information (Missing data, not a variable)">[G] Evidence gap</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Legacy STIP, STIP Bridge, and LTIPP programs accounted for 100% of the 32 initial validated Watchdog misuse cases (Watchdog has now processed 90 cases, recovering 532,041 ARB and banning 3 unresponsive projects) [M], yet no unified live USD treasury balance combining unallocated DAO ARB and ATMC holdings is established (Not established [G]; checked <code>arbdata.com</code> and <code>dashboard.arbitrum-opco.com</code> on <code>2026-12-02</code> post-Dune deprecation).
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://dashboard.arbitrum-opco.com/watchdog" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/watchdog</a>
+          </div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C4 — Compare</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C4-O1</span>
+              <span class="taxonomy-badge tag-o" title="[O] Researcher observation: observations recorded by the researcher (Human variable)">[O] Researcher observation</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            USD-denominated RAD and Watchdog tiers paid in ARB created 2-3x ARB payout inflation during a -63.3% ARB price drop ($0.21 to $0.077), while official portals report incompatible delegate units (207,171 all delegates vs 343 &gt;10K ARB on arbdata.com vs 30 &gt;=200K ARB in RAD).
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Full C1-C10 Findings -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · Canonical 10C Baseline</span>
+          <h2 class="section-title">Full C1–C10 Findings</h2>
+        </div>
+      </div>
+      <div class="c-explorer-grid">
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C1 — Calendar</span> <span aria-hidden="true">·</span> <span class="meta-pill">Temporal</span>
+          </div>
+          <p class="c-explorer-summary">Fixed 7-phase constitutional governance clock (&gt;=42d Constitutional / &gt;=27d Non-Constitutional), 49-day Security Council elections, and monthly RAD evaluations, with an identified temp-check-to-onchain overlap.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Protocol &amp; Governance Clock</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">7-phase AIP lifecycle: optional 7d Phase 0 forum post, optional 7d Phase 1 Snapshot temp check, mandatory 3d Phase 2 notice, 14d Phase 3 on-chain vote (+2d auto-extend if quorum hit in final 2d), 3d L2 or 8d L2-to-L1 timelock, &gt;=1 rollup challenge period, and 3d L1 wait (&gt;=42d Constitutional; &gt;=27d Non-Constitutional).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Funding &amp; Election Cadences</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Monthly RAD evaluations (50% threshold for &lt;5 votes; 75% for &gt;=5 votes), quarterly RAD budget reviews, and 49-day Security Council elections lengthened from 6-month to 12-month staggered cycles via Prop #89 (Jul 27, 2026).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Overlapping Windows</span> <span class="taxonomy-badge tag-o" title="[O] Researcher observation">[O] Researcher observation</span></div>
+              <p class="c-item-text">OpCo observed off-chain Snapshot temp checks overlap with on-chain AIP votes without material edits, prompting removal of temp-check RAD payouts from Jan 2027.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Emergency / Fast-Track Exceptions</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">12-member Security Council (9-of-12 multisig) can bypass Phases 1–3 for Non-Emergency Actions (Phases 4–7) and execute Emergency Actions with 0 delay + mandatory post-action report.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C2 — Community</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">300,567 delegator wallets and 207,171 delegate addresses on arbdata.com, though ~97% of 10B ARB is non-delegated and grassroots/regional onboarding spaces are undocumented in primary DAO reports [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Users &amp; Holders</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">300,567 delegator wallets across 10B total ARB supply; ~97% of ARB remains non-delegated (299.71M ARB delegated, 2.997%), and on-chain voter turnout ranged from 160 addresses (Prop #94) to 4,795 (Prop #70).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Builders &amp; Infrastructure</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Offchain Labs (core Arbitrum/Nitro engineering, ATMC observer), Entropy Advisors (exclusive Y2–Y3 analytics/ATMC partner), SEED Gov (Watchdog on-chain analysis), and dApp/DRIP/D.A.O. grant builders.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Governance &amp; Institutions</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">ArbitrumDAO delegates (343 &gt;10K ARB on arbdata.com; 30 &gt;=200K ARB in RAD), 12-member Security Council, Arbitrum Foundation (custody/compliance), OpCo (RAD/Watchdog/CoC/AGV wind-down), and 5-member OAT (3-of-5 ATMC veto).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Grassroots &amp; Ecosystem Growth</span> <span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span></div>
+              <p class="c-item-text">Bi-weekly Open Discussion of Proposals calls and GRC calls (43rd on Nov 11, 2026) are documented [F], but dedicated ambassador programs, regional hubs, and grassroots onboarding metrics are absent in primary DAO reports [G].</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C3 — Compete</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">Shifted from delegate-run STIP/LTIPP, DIP, and AGV toward OpCo-stewarded RAD (200K ARB floor), Watchdog compliance, and Prop #93 DRIP (100M ARB), narrowing sub-200K delegate entry.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Funding &amp; Program Lifecycle</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">STIP, STIP Bridge, and LTIPP wound down (May 10, 2026 Watchdog legacy cutoff); DIP (50K floor) replaced by RAD (200K floor); AGV entered wind-down (Jul 2, 2026); D.A.O. Season 3 closed (Oct 2026); Prop #93 (Nov 12, 2026) launched 100M ARB DRIP + USDG consolidation.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Entry Barriers vs. Concentration</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">RAD 200K ARB VP floor excluded 28 former DIP delegates; proposing requires &gt;=500K Votable Tokens (temp check) or &gt;=1M DVP (on-chain). Top 5 delegates hold 90.25M ARB; Entropy Advisors holds an exclusive Y2–Y3 partner mandate (39M ARB); 3 unresponsive grantees banned Sep 17, 2026.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Demonstrated vs. Theoretical Capability</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Live: ATMC treasury management ($94.87M AUM), Watchdog clawbacks (532,041 ARB recovered), and Safe multisig ops. Pending/Transitioning: 2027 AAE/DRIP Season 4 programs and Arbitrum Nova (minimized Sep 2026; DAC dormant).</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C4 — Compare</span> <span aria-hidden="true">·</span> <span class="meta-pill">Method</span>
+          </div>
+          <p class="c-explorer-summary">Strong internal longitudinal comparisons (DIP vs. RAD; STIP vs. DRIP), but USD-vs-ARB payout reflexivity and mismatched portal delegate units distort comparisons, with no external cross-chain benchmarks [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Peer Comparators &amp; Baselines</span> <span class="taxonomy-badge tag-o" title="[O] Researcher observation">[O] Researcher observation</span></div>
+              <p class="c-item-text">Primary reports compare DIP (final 6m avg ~$67K/mo across 5.6 proposals/mo) vs. RAD (March 2026 review #30736 cited ~$54K/mo budgeted/projected average across 2.5 proposals/mo, distinct from settled monthly payouts on dashboard.arbitrum-opco.com/rad of $26K Nov + $22K Dec + $0 Jan = $48K across the first 3 months, and $248,500 settled Nov 2025–Oct 2026 across 11 active months plus $26,000 in Nov 2026 [$24,560 paid + $1,440 Camelot accrued]) and STIP/LTIPP vs. DRIP. External cross-chain governance benchmarking is not established [G].</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Normalized Denominators &amp; Unit Mismatches</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">arbdata.com reports 207,171 total delegates and 343 &gt;10K ARB, while RAD tracks 30 eligible &gt;=200K ARB (&gt;=5K ARB filter not established [G]). Under RAD's USD-denominated tiers paid in ARB (7d TWAP), a -63.3% ARB price drop ($0.21 -&gt; $0.077) inflated ARB token burn 2–3x until Q3 switched to 3-month average pricing.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">What Headlines Conceal</span> <span class="taxonomy-badge tag-i" title="[I] Interpretation">[I] Interpretation</span></div>
+              <p class="c-item-text">ATMC's $94.87M non-ARB AUM headline marks ARB to zero and reflects a -$2.60M valuation shift from OpCo's static Nov 11 snapshot ($97.47M, with 14.33K ETH at $29.87M) to arbdata.com's live Dec 2 read (exact Nov 11-&gt;Dec 2 line-item delta breakdown not established [G]); combined live USD DAO treasury value including unallocated DAO ARB contracts is not established [G] after legacy Dune deprecation.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C5 — Contract</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">High operational accountability in ATMC ($94.87M non-ARB AUM), AGV/D.A.O. wind-down returns, and Watchdog clawbacks (532,041 ARB), offset by a missing unified live USD DAO treasury ledger [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Approved vs. Disbursed Spend</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">Cumulative on-chain allocations across 51 proposals total 1.32B ARB and 28.96K ETH. ATMC manages $94.87M non-ARB AUM ($4.87M cumulative interest, 3.64% 30D MA APY on <a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com</a> as of Dec 2, 2026 vs. OpCo's static Nov 11 snapshot of $97.47M; -$2.60M difference reflects spot ETH/asset valuation timing rather than verified redemptions, exact delta breakdown not established [G]), plus Prop #92 (~1,714 ETH) and Prop #93 (100M ARB DRIP).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Milestone Escrow &amp; Approval Delays</span> <span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span></div>
+              <p class="c-item-text">ATMC and Watchdog operate via Safe multisigs with IPS/KYC guardrails (<a href="https://dashboard.arbitrum-opco.com/atmc" target="_blank" rel="noopener noreferrer">ATMC Dashboard</a>); exact % of total historical DAO grants in milestone-gated escrow and median approval-to-payment days are not established [G] (checked OpCo &amp; arbdata dashboards on 2026-12-02).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Delivery Verification &amp; Clawbacks</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">100% of initial 32 validated Watchdog misuse cases came from legacy STIP/LTIPP. Watchdog processed 90 reports (49 valid), recovering 532,041 ARB and banning 3 unresponsive projects (Good Entry, Limitless, APX Finance) via Snapshot (~99.98% FOR, Sep 17, 2026); AGV returned 129.18M ARB + 7M USDC; D.A.O. S3 returned ~$1.5M USDC.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C6 — Consensus</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">Constitutional quorum (150M ARB floor) and Non-Constitutional quorum (119.88M ARB) sit on just 2.997% delegated supply, allowing 11 and 8 top delegates respectively to clear quorum.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Formal Authority &amp; Quorum Rules</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Constitutional quorum = clamp(0.5 × DVP, 150M, 450M) = 150M ARB baseline floor (derived: 1.5% of 10B total supply; 450M cap = 4.5% derived), enacted via DVP Quorum AIP (<a href="https://forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484" target="_blank" rel="noopener noreferrer">#30484</a>, Mar 30, 2026) after Prop #78 (<a href="https://forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145" target="_blank" rel="noopener noreferrer">#29145</a>, Jul 22, 2025) cut the prior fixed Votable Token threshold from 5% to 4.5% (~215M -&gt; ~190M ARB); Non-Constitutional = clamp(0.4 × DVP, 100M, 300M) = 119.88M ARB. Majority requires FOR &gt; AGAINST; quorum counts FOR + ABSTAIN.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Voting-Power Concentration</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">Live DVP is 299.71M ARB (2.997% of 10B). Top 5 delegates hold 90.25M ARB (Entropy Advisors 32.04M, Blockworks Research 16.66M, Gauntlet 15.03M, DZack23.eth 13.93M, Camelot 12.59M); 11 top delegates meet Constitutional quorum and 8 meet Non-Constitutional quorum.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Pre-Vote Deliberation &amp; Overrides</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Optional 7d forum + 7d Snapshot temp check (&gt;=500K VP, no quorum); RAD enforces a 5-day rationale window (-10% trim if late). ArbitrumDAO can override or curtail the 9-of-12 Security Council via Constitutional AIP.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C7 — Collaborate</span>
+            <span aria-hidden="true">·</span>
+            <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">Deep multi-party operational integration across OpCo, OAT, Entropy Advisors, Arbitrum Foundation, and Offchain Labs, with clean infrastructure handoffs and reuse.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Coalitions &amp; Working Groups</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">ATMC integrates ArbitrumDAO (funding), Entropy Advisors (proposer/analytics), OAT (3-of-5 veto/KPIs), Arbitrum Foundation (custody/execution), and Offchain Labs (observer). OpCo coordinates a cross-AAE USDG CRM and runs Watchdog with AF (Globaleaks) and SEED Gov.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Shared Reusable Infrastructure</span> <span class="taxonomy-badge tag-o" title="[O] Researcher observation">[O] Researcher observation</span></div>
+              <p class="c-item-text">OpCo's dashboard.arbitrum-opco.com directly cites and reuses Entropy's arbdata.com alongside live Safe multisig feeds (RAD, AF, Watchdog). RAD PM and Watchdog operations transferred cleanly from external committees (SEED Gov, Ministro) into OpCo.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Institutional Splits &amp; Duplication</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">AGV entered structured wind-down (Jul 2, 2026) and Arbitrum Nova was minimized (Sep 2026) to consolidate operations; no duplicated funded builds were documented in 2026 primary reports beyond legacy Dune deprecation.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C8 — Communication</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">Structured portals, weekly vote roundups, bi-weekly Open Discussion calls, mandatory written COI disclosures, and public bug/clawback disclosures, though temp-check rationales proved redundant.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Primary Channels &amp; Authority</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Authoritative docs/records span docs.arbitrum.foundation, forum.arbitrum.foundation, Snapshot/Tally, arbdata.com, and dashboard.arbitrum-opco.com, plus weekly vote roundups, bi-weekly Open Discussion calls, and GRC calls.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Vote Rationales &amp; Feedback Closure</span> <span class="taxonomy-badge tag-o" title="[O] Researcher observation">[O] Researcher observation</span></div>
+              <p class="c-item-text">RAD enforces a 5-day rationale window (10% trim if late/missing). OpCo observed most Snapshot temp checks pass to on-chain unchanged with identical votes and redundant rationales, discontinuing temp-check pay from Jan 2027.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Disclosures, Errors &amp; Fragmentation</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">RAD Jun 8, 2026 report disclosed an Apr 2026 Snapshot pull bug (+$5,500 corrective payouts); CoC mandates written COI disclosure before voting; Watchdog publicly named/banned 3 grantees. Unified live USD DAO treasury view remains absent after Dune deprecation [G].</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C9 — Compensate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span>
+          </div>
+          <p class="c-explorer-summary">USD-tiered RAD delegate pay ($248.5K Nov 2025–Oct 2026; 4.18M ARB reserve) and Watchdog bounties (~268K ARB paid), while sub-200K delegates and community participants remain unpaid [F].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Public Treasury-Funded</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">RAD settled $248,500 across 11 active months (Nov 2025–Oct 2026 on dashboard.arbitrum-opco.com/rad; 2.70M ARB YTD 2026) and $26,000 in Nov 2026 ($24,560 paid to 21 delegates + $1,440 accrued for Camelot; 22/30 eligible = 73.33% meeting threshold; 72.67% aggregate participation rate; $550 Const / $400 Non-Const / $250 Temp Check caps); Watchdog pays $200/$1,000/$2,000 + 15% recovery (~268K ARB paid + 25K pending); Entropy Y2–Y3 (39M ARB); AF (230M ARB) (<a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">RAD Nov 2026</a>; <a href="https://dashboard.arbitrum-opco.com/watchdog" target="_blank" rel="noopener noreferrer">Watchdog</a>).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Foundation / Private-Funded</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Arbitrum Foundation and Offchain Labs staff compensation are privately/foundation-managed and not itemized per role in DAO reports [G].</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Protocol-Native / Market Yield</span> <span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></div>
+              <p class="c-item-text">ATMC non-ARB portfolio generated $4.87M cumulative interest (3.64% 30D MA APY); AEP fees route to USDG conversion (Prop #93).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Unpaid / Volunteer-Dependent</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Delegates &lt;200K ARB (including 28 former DIP delegates), general token voters, and community forum reviewers receive no RAD pay; OAT/OpCo members are barred from RAD. Volunteer reviewer hours are undocumented [G].</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Renewal &amp; COI Safeguards</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">RAD renewed for 2027 (4.18M ARB reserve; 3m avg ARB ref; no temp-check pay from Jan 2027); RAD bars voting on RAD proposals and CoC mandates written COI disclosure.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head">
+            <span class="c-badge">C10 — Change</span> <span aria-hidden="true">·</span> <span class="meta-pill">Integrative</span>
+          </div>
+          <p class="c-explorer-summary">Evolved from decentralized delegate committees (STIP/LTIPP, DIP, AGV) to institutional operationalization under OpCo, OAT, Entropy, and AF, retaining compliance lessons while low DVP persists.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Historical Evolution</span> <span class="taxonomy-badge tag-i" title="[I] Interpretation">[I] Interpretation</span></div>
+              <p class="c-item-text">Offchain Labs multisig (2021–22) -&gt; ARB DAO &amp; STIP/LTIPP/DIP/AGV (2023–25) -&gt; 2026 consolidation under OpCo, OAT, Entropy, and AF (AGV wind-down, D.A.O. S3 close, Nova minimization, SC 12m cycles, USDG/DRIP).</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Pre-Implementation Baselines</span> <span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></div>
+              <p class="c-item-text">Constitution set SC/quorum bounds; RAD set USD caps, 200K floor, and 1-year review; ATMC IPS set 35% cash / 30% ETH / 35% strategic targets; OAT drafted network-aligned KPIs for Entropy on DRIP S4.</p>
+            </div>
+            <div class="c-explorer-item">
+              <div class="c-item-head"><span class="c-item-label">Institutional Memory &amp; Unresolved Bottlenecks</span> <span class="taxonomy-badge tag-i" title="[I] Interpretation">[I] Interpretation</span></div>
+              <p class="c-item-text">Retained Watchdog/STIP lessons in DRIP's single-distributor + claim-deadline design and fixed RAD ARB-price reflexivity with 3m avg pricing. Unresolved: 2.997% DVP concentration (11-delegate quorum) and missing unified live USD DAO treasury total [G].</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Verified Time-Series & Historical Evolution -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">04 · Verified Time-Series &amp; Evolution</span>
+        <h2 class="section-title">Quarterly &amp; Multi-Year Data + Historical Timeline</h2>
+
+        <h3 class="subsection-title">Quarterly RAD Delegate Payouts (QoQ Series · USD)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead>
+              <tr><th>Quarter</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>2025-Q4</code></td><td>2025-12-31</td><td><code>$48,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Nov–Dec 2025 RAD settled payouts ($26,000 Nov + $22,000 Dec on <a href="https://dashboard.arbitrum-opco.com/rad" target="_blank" rel="noopener noreferrer">OpCo RAD</a> &amp; #30964)</td></tr>
+              <tr><td><code>2026-Q1</code></td><td>2026-03-31</td><td><code>$24,500</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Jan–Mar 2026 RAD settled payouts ($0 Jan [0 proposals] + $5,000 Feb + $19,500 Mar on OpCo RAD &amp; #30964)</td></tr>
+              <tr><td><code>2026-Q2</code></td><td>2026-06-30</td><td><code>$101,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Apr–Jun 2026 RAD settled payouts ($20,000 Apr + $52,000 May + $29,000 Jun on OpCo RAD; -28.6% to -40% caps cut late Q2)</td></tr>
+              <tr><td><code>2026-Q3</code></td><td>2026-09-30</td><td><code>$63,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Jul–Sep 2026 RAD settled payouts ($23,000 Jul + $25,000 Aug + $15,000 Sep on OpCo RAD; switched to 3m avg ARB ref)</td></tr>
+              <tr><td><code>2026-Q4 (Oct–Nov)</code></td><td>2026-11-30</td><td><code>$38,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Oct–Nov 2026 RAD payouts ($12,000 Oct on OpCo RAD + $26,000 Nov across 22 of 30 eligible delegates [73.33% paid; 72.67% aggregate participation] in <a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">#31798</a>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Historical Evolution Timeline (2021 – Dec 2026)</h3>
+        <p class="section-subtitle" style="margin-bottom: 10px;">
+          <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Date</th><th>What Was Tried</th><th>Outcome / Failure</th><th>Structural Change</th><th>Tag &amp; Source</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>2021-08-31</code><br /><span class="meta-pill">Since Genesis</span></td>
+                <td>Offchain Labs launched Arbitrum One mainnet as an optimistic rollup under multisig/admin-key governance prior to token decentralization.</td>
+                <td>Bootstrapped L2 developer and liquidity adoption, while protocol upgrades and sequencing remained centralized in Offchain Labs.</td>
+                <td>Established the base rollup network that later transitioned to Nitro and DAO governance.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.arbitrum.foundation/gentle-intro-dao-governance" target="_blank" rel="noopener noreferrer">Docs</a></td>
+              </tr>
+              <tr>
+                <td><code>2022-08-31</code><br /><span class="meta-pill">5Y</span></td>
+                <td>Upgraded Arbitrum One to the Nitro stack (Geth-based WASM fraud-proof execution) to lower fees and increase throughput.</td>
+                <td>Substantially reduced calldata/execution costs and stabilized rollup performance ahead of DAO token launch.</td>
+                <td>Created the technical foundation for Arbitrum DAO's Security Council and on-chain governance.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.arbitrum.foundation/gentle-intro-dao-governance" target="_blank" rel="noopener noreferrer">Docs</a></td>
+              </tr>
+              <tr>
+                <td><code>2023-03-23</code><br /><span class="meta-pill">5Y</span></td>
+                <td>Launched Arbitrum DAO and the ARB governance token with a formal Constitution, Security Council, and Snapshot/Tally voting.</td>
+                <td>Early AIP-1 treasury ratification controversy exposed friction over pre-allocated foundation budgets vs. token-holder approval.</td>
+                <td>Split AIP-1 into AIP-1.1/1.2, formalizing 4-year foundation vesting and DAO-controlled treasury governance.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.arbitrum.foundation/dao-constitution" target="_blank" rel="noopener noreferrer">Constitution</a></td>
+              </tr>
+              <tr>
+                <td><code>2023-12-15</code><br /><span class="meta-pill">3Y</span></td>
+                <td>Legacy STIP, STIP Bridge, and LTIPP delegate-run grant programs distributed ARB incentives directly to ecosystem protocols.</td>
+                <td>100% of the 32 initial validated Watchdog misuse cases originated from legacy STIP, STIP Bridge, and LTIPP programs.</td>
+                <td>Prompted Watchdog's May 10, 2026 cutoff for pre-2025 programs and informed DRIP's single-distributor + claim-deadline design.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.arbitrum.foundation/t/watchdog-retrospective/30732" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2024-09-01</code><br /><span class="meta-pill">3Y</span></td>
+                <td>Delegate Incentive Program (DIP) compensated active delegates (~$67K/mo avg across 5.6 proposals/mo in final 6 months) with lower VP thresholds.</td>
+                <td>High monthly burn and overlapping temp-check workload; 28 former DIP delegates (&lt;200K ARB) were excluded when RAD introduced its 200K ARB floor.</td>
+                <td>Replaced by OpCo-stewarded Rewarding Active Delegates (RAD) with USD-denominated tiers, 200K ARB VP floor, and 5-day rationale window.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.arbitrum.foundation/t/rad-update-3-march-2026/30736" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2025-07-22</code><br /><span class="meta-pill">2Y</span></td>
+                <td>Chronological on-chain Prop #78 (#29145; proposed Jun 17, executed Jul 22, 2025) lowered Constitutional AIP quorum from 5% to 4.5% of all Votable Tokens (~215M -&gt; ~190M ARB as of Apr 2025), keeping Non-Constitutional quorum at 3%.</td>
+                <td>Fixed ~4.3B Votable Token percentage thresholds remained difficult to reach with low delegated supply, prompting follow-up DVP-based reform.</td>
+                <td>Step 1 quorum reduction ahead of the Mar 30, 2026 DVP Quorum formula replacement.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145" target="_blank" rel="noopener noreferrer">Forum #29145</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-06-08</code><br /><span class="meta-pill">1Y</span></td>
+                <td>DVP Quorum AIP (#30484, executed Mar 30, 2026) replaced fixed 4.5%/3% Votable Token thresholds with clamp(0.5 × DVP, 150M, 450M) Constitutional and clamp(0.4 × DVP, 100M, 300M) Non-Constitutional bounds; Watchdog (Feb 18) and RAD adopted USD tiers paid in ARB (7d TWAP) under OpCo.</td>
+                <td>With 299.71M ARB DVP (0.5 × DVP = 149.86M), Constitutional quorum hit its 150M ARB floor (1.5% of 10B supply, vs. 450M / 4.5% cap); falling ARB prices inflated ARB payouts under 7d TWAP, and RAD's Jun 8 report disclosed an Apr 2026 Snapshot pull bug (+$5,500 corrective payouts).</td>
+                <td>Codified the active 150M ARB Constitutional quorum floor (reachable by 11 top delegates), applied Q2 RAD budget cuts (-28.6% to -40%), and issued corrective payouts.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484" target="_blank" rel="noopener noreferrer">Forum #30484</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-09-01</code><br /><span class="meta-pill">1Y</span></td>
+                <td>OpCo conducted the Q3 2026 RAD budget review during a -63.3% ARB price drop ($0.21 -&gt; $0.077 in Jul 2026) and transitioned PM automation in-house.</td>
+                <td>7-day TWAP pricing had inflated ARB token burn 2–3x during the drawdown, while external PM coordination added operational overhead.</td>
+                <td>Switched Q3 RAD to a 3-month average ARB price reference and internalized RAD PM automation under OpCo (Sep 1, 2026).</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-09-17</code><br /><span class="meta-pill">QoQ</span></td>
+                <td>AGV entered structured wind-down (Jul 2, 2026), Proposal #89 lengthened Security Council elections (Jul 27, 2026), and Watchdog enforced compliance on legacy grantees.</td>
+                <td>AGV returned 129.18M ARB to DAO treasury and 7M USDC to ATMC; 3 unresponsive legacy grant recipients (Good Entry, Limitless, APX Finance) failed compliance.</td>
+                <td>Security Council cadence doubled from 6-month to 12-month cycles; 3 unresponsive projects banned via Snapshot (~99.98% FOR, Sep 17, 2026); Arbitrum Nova minimized (Sep 2026).</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://forum.arbitrum.foundation/t/opco-update-november-2026/31799" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-12-02</code><br /><span class="meta-pill">YTD</span></td>
+                <td>ATMC consolidated STEP, STEP 2, and TMC/GMC ($94.87M active non-ARB AUM); Watchdog processed 90 reports (49 valid); OpCo reviewed RAD's 1-year mandate ($248,500 settled Nov 2025–Oct 2026 + $26,000 Nov 2026).</td>
+                <td>Watchdog recovered 532,041 ARB (~268K ARB bounties paid); OpCo noted off-chain temp checks often pass to on-chain unchanged; D.A.O. Season 3 returned ~$1.5M USDC to ATMC.</td>
+                <td>RAD renewed for 2027 (4.18M ARB reserve) with off-chain temp-check pay discontinued from Jan 2027; USDG consolidated AEP fees + 100M ARB DRIP (Prop #93).</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Primary Sources & Citation -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">05 · Primary Sources &amp; Citation</span>
+        <h2 class="section-title">Verified Primary Sources (20)</h2>
+        <ul class="sources-list" style="margin-bottom: 20px;">
+          <li><a href="https://docs.arbitrum.foundation/dao-constitution" target="_blank" rel="noopener noreferrer">docs.arbitrum.foundation/dao-constitution</a></li>
+          <li><a href="https://docs.arbitrum.foundation/gentle-intro-dao-governance" target="_blank" rel="noopener noreferrer">docs.arbitrum.foundation/gentle-intro-dao-governance</a></li>
+          <li><a href="https://arbdata.com/governance" target="_blank" rel="noopener noreferrer">arbdata.com/governance</a></li>
+          <li><a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a></li>
+          <li><a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com/portfolio-overview</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/atmc" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/atmc</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/rad" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/rad</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/watchdog" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/watchdog</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/agv" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/agv</a></li>
+          <li><a href="https://dashboard.arbitrum-opco.com/code-of-conduct" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/code-of-conduct</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/opco-update-november-2026/31799" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/opco-update-november-2026/31799</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-budget-quarterly-review-3q2026/31559</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-bi-annual-transparency-report/30964" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-bi-annual-transparency-report/30964</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/rad-update-3-march-2026/30736" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/rad-update-3-march-2026/30736</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/watchdog-retrospective/30732" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/watchdog-retrospective/30732</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/watchdog-program-april-20th-update-scope-boundary-opco-transition-and-kyc-deadline/30800" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/watchdog-program-april-20th-update...</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/arbitrumdao-code-of-conduct/30792</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/constitutional-aip-constitutional-quorum-threshold-reduction/29145</a></li>
+          <li><a href="https://forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484" target="_blank" rel="noopener noreferrer">forum.arbitrum.foundation/t/constitutional-dvp-quorum-for-arbitrumdao-implementation-parameters/30484</a></li>
+        </ul>
+
+        <div class="citation-box">
+          <strong>Suggested Citation:</strong>
+          <code>Solanki, Vaibhav (2026). "Arbitrum — 10C Governance Diagnostic (Snapshot: 2026-12-02)." 10C Research. https://10cresearch.vercel.app/chains/arbitrum</code>
+        </div>
+        <div class="hero-actions" style="margin-top: 16px;">
+          <a class="btn-primary" href="/?chain=arbitrum#diagnostics">Open Interactive Dashboard</a>
+          <a class="btn-secondary" href="/trust">Read Methodology &amp; Corrections Policy</a>
+          <a class="btn-secondary" href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2 class="section-title">Frequently Asked Questions (Public Evidence)</h2>
+      <p class="section-subtitle">Grounded strictly in snapshot 2026-12-02 primary sources recorded in <a href="/data/protocols.json">protocols.json</a>.</p>
+      <div class="faq-list">
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How much capital does Arbitrum DAO manage and what are its verified payout trends?</h3>
+          <p class="faq-answer">Arbitrum Treasury Management Council (ATMC) manages <strong>$94.87M</strong> in active non-ARB AUM ($4.87M cumulative interest; 3.64% 30D MA APY) as of 2026-12-02 on <a href="https://arbdata.com/portfolio-overview" target="_blank" rel="noopener noreferrer">arbdata.com</a> (vs. OpCo's static Nov 11 snapshot of $97.47M) <span class="taxonomy-badge tag-m">[M]</span>, while combined live USD DAO treasury total including unallocated ARB contracts is <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>. Under RAD (<a href="https://dashboard.arbitrum-opco.com/rad" target="_blank" rel="noopener noreferrer">dashboard.arbitrum-opco.com/rad</a>), settled payouts totalled <strong>$248,500</strong> across 11 active months (Nov 2025–Oct 2026: 2025-Q4 $48,000; 2026-Q1 $24,500; 2026-Q2 $101,000; 2026-Q3 $63,000) plus $26,000 in Nov 2026 (2026-Q4 Oct–Nov: $38,000) <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How concentrated is Arbitrum DAO voting power relative to quorum?</h3>
+          <p class="faq-answer">Only <strong>299.71M ARB (2.997%)</strong> of the 10B supply is delegated on <a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a> <span class="taxonomy-badge tag-m">[M]</span>. Constitutional quorum sits at the <strong>150M ARB</strong> statutory floor and Non-Constitutional quorum at <strong>119.88M ARB</strong> <span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-m">[M]</span>. Because Top 5 delegates hold <strong>90.25M ARB</strong> (led by Entropy Advisors at 32.04M VP), just <strong>11</strong> top delegates suffice for Constitutional quorum and <strong>8</strong> for Non-Constitutional quorum <span class="taxonomy-badge tag-m">[M]</span>. Nov 2026 RAD turnout showed <strong>72.67%</strong> aggregate participation across eligible delegates (22 of 30 [73.33%] meeting payout threshold) <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">What is the largest documented [G] Evidence Gap or delivery bottleneck in Arbitrum DAO?</h3>
+          <p class="faq-answer">After legacy Dune deprecation and ATMC's IPS marking ARB to zero, no unified live USD DAO treasury balance or DAO-wide annual USD/ARB burn rate is published (<strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>), and the exact % of historical DAO grants under milestone-gated escrow plus median approval-to-payment days remain <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span> (checked <code>arbdata.com</code> &amp; <code>dashboard.arbitrum-opco.com</code> on 2026-12-02). Legacy STIP, STIP Bridge, and LTIPP accounted for 100% of the initial 32 validated <a href="https://dashboard.arbitrum-opco.com/watchdog" target="_blank" rel="noopener noreferrer">Watchdog</a> misuse cases (90 reports processed, 49 valid, <strong>532,041 ARB</strong> recovered) <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/">Home</a>
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem('10c-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', initial);
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const syncBtn = (t) => {
+        const icon = btn.querySelector('.theme-icon');
+        const label = btn.querySelector('.theme-label');
+        if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+        if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+        btn.setAttribute('aria-pressed', String(t === 'dark'));
+      };
+      syncBtn(initial);
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('10c-theme', next);
+        syncBtn(next);
+      });
+    })();
+  </script>
+</body>
+</html>
+

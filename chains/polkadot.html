@@ -1,0 +1,557 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polkadot OpenGov Treasury &amp; Governance Diagnostic | 10C Research</title>
+  <meta name="description" content="Polkadot OpenGov public-evidence diagnostic (2025–2026): ~$20.90M live Subsquare treasury (24.47M DOT + ~$8.15M stablecoins), -51.3% 2025 spend ($70.60M), missing 2026 quarterly reports, 2.1B DOT cap, and [G] Evidence Gaps." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/chains/polkadot" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="Polkadot OpenGov Treasury &amp; Governance Diagnostic | 10C Research" />
+  <meta property="og:description" content="Polkadot OpenGov public-evidence diagnostic (2025–2026): ~$20.90M live Subsquare treasury (24.47M DOT + ~$8.15M stablecoins), -51.3% 2025 spend ($70.60M), missing 2026 quarterly reports, 2.1B DOT cap, and [G] Evidence Gaps." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/chains/polkadot" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="Polkadot OpenGov Treasury &amp; Governance Diagnostic | 10C Research" />
+  <meta name="twitter:description" content="Polkadot OpenGov public-evidence diagnostic (2025–2026): ~$20.90M live Subsquare treasury (24.47M DOT + ~$8.15M stablecoins), -51.3% 2025 spend ($70.60M), missing 2026 quarterly reports, 2.1B DOT cap, and [G] Evidence Gaps." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Report",
+        "name": "Polkadot OpenGov Treasury & Governance Diagnostic",
+        "url": "https://10cresearch.vercel.app/chains/polkadot",
+        "dateModified": "2026-12-07",
+        "description": "Independent public-evidence 10C governance diagnostic for Polkadot OpenGov as of snapshot 2026-12-07.",
+        "author": {
+          "@type": "Person",
+          "name": "Vaibhav Solanki"
+        },
+        "isBasedOn": {
+          "@type": "Dataset",
+          "name": "10C Cross-Chain Governance Diagnostics Dataset",
+          "url": "https://10cresearch.vercel.app/data/protocols.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How large is the Polkadot Treasury and how is annual spend trending?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Live https://polkadot.subsquare.io/treasury (2026-12-07) shows $20,903,682 (~$20.90M USD total: 24,468,168 DOT [~$12.75M USD at Subsquare's implied ~$0.5211/DOT rate; spot price source not attributed on Subsquare UI] + $8,153,320 stablecoins [~$8.15M: 3,148,700 USDC + 5,004,620 USDT]; Multi-Asset Bounties hold an extra $229.24K outside the headline total) [M]. On the unified OpenGov.Watch primary basis (https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847), treasury spend fell -51.3% from $145.09M (2024) to $70.60M (17.53M DOT) in 2025 ($57.84M end-2025 assets); Subsquare 2026 YTD direct spends stand at ~$5.32M [M]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How concentrated is Polkadot OpenGov participation and quorum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "319.45M DOT (~19% of ~1.68B DOT issuance) is locked in OpenGov governance (825.94M DOT staked = 49.2% of ~1.68B issuance; 185 Nakamoto coefficient) [M]. Low Support floors (0.5%-1% on Spenders and Treasurer tracks post-WFC #1701) allowed PCF's Ref #1954 to pass with 97.3% Aye (9.65M DOT, 61 votes) and 0.13% Support (2.16M DOT) [M] [I]. In 2025, 227 approved + 160 rejected = 387 of 470 referenda (48% approval; remaining 83 status breakdown Not established [G]), and aggregated Subsquare Top-10 delegate voting-power % is Not established [G]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the biggest documented [G] Evidence Gap or delivery bottleneck on Polkadot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zero DAO-wide quarterly treasury reports were located under https://forum.polkadot.network/tag/treasury as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G], leaving 2026 accrual spend, liabilities, and delivery-verification % Not established [G]. The Sept 2025 audit (https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755) flagged 6 of 20 bounties Non-Compliant (30%) before Marketing Bounty closed (Ref #1791, Nov 28, 2025), while 63%-75% of cumulative Fellowship salary payouts (Mar 7, 2024-Oct 7, 2026) went to Parity-affiliated members (https://forum.polkadot.network/t/fellowship-salaries/19034) [M]."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </a>
+
+      <div class="header-controls">
+        <nav class="static-nav" aria-label="Site Navigation">
+          <a class="nav-pill" href="/">Home</a>
+          <a class="nav-pill" href="/framework">10C Framework</a>
+          <a class="nav-pill" href="/chains/arbitrum">Arbitrum</a>
+          <a class="nav-pill" href="/chains/optimism">Optimism</a>
+          <a class="nav-pill active" href="/chains/polkadot" aria-current="page">Polkadot</a>
+          <a class="nav-pill" href="/chains/cardano">Cardano</a>
+          <a class="nav-pill" href="/chains/aave">Aave</a>
+          <a class="nav-pill" href="/trust">Method &amp; Trust</a>
+        </nav>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-block">
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <div class="chain-meta-strip">
+            <span class="meta-pill">Snapshot Date: 2026-12-07</span>
+            <span class="meta-pill">Period: 2026-01-01 → 2026-12-07 (Since Genesis + YTD)</span>
+            <span class="meta-pill">31 Verified Primary Sources</span>
+          </div>
+          <h1 class="page-title">Polkadot — 10C Governance Diagnostic</h1>
+          <p class="hero-lead">
+            Independent, public-evidence institutional diagnostic across all 10 canonical 10C dimensions—tracing Polkadot's ~$20.90M USD live Subsquare treasury (24.47M DOT [~$12.75M] + ~$8.15M stablecoins), zero DAO-wide 2026 quarterly reports following $70.60M 2025 spend (OpenGov.Watch basis), 2.1B DOT supply cap (-54.2% issuance), bounty compliance gaps, and Technical Fellowship payout concentration.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/?chain=polkadot#diagnostics">Open Interactive Dashboard</a>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="panel-card key-findings-box">
+        <span class="section-eyebrow">Executive Summary · 30-Second Brief</span>
+        <h2 class="section-title">Executive Summary (3 Plain-English Key Findings)</h2>
+        <ul class="key-findings-list">
+          <li>
+            <strong>~$20.90M USD live Treasury (24.47M DOT + ~$8.15M stablecoins) fell from $57.84M via DOT drawdown &amp; outflows:</strong> Subsquare on <code>2026-12-07</code> shows <code>24,468,168 DOT</code> (<code>~24.47M DOT</code>; <code>~$12.75M USD</code> at Subsquare's implied <code>~$0.5211/DOT</code> rate) + <code>$8,153,320</code> stablecoins (<code>~$8.15M</code>: <code>3,148,700 USDC</code> + <code>5,004,620 USDT</code>) = <code>$20,903,682</code> (<code>~$20.90M USD</code> total, with <code>$229.24K</code> in Multi-Asset Bounties outside the headline total), down from <code>$57.84M</code> at end-2025 (<code>31.95M DOT</code> + stables/loans) primarily from DOT spot-price drawdown plus <code>-7.48M DOT</code> net holdings decline vs. <code>~$5.32M</code> 2026 YTD Subsquare direct spends <span class="taxonomy-badge tag-m">[M]</span> (<a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/treasury</a>).
+          </li>
+          <li>
+            <strong>Zero DAO-wide 2026 quarterly treasury reports located under the Forum treasury tag:</strong> Zero DAO-wide quarterly treasury reports located under the Polkadot Forum treasury tag as of <code>2026-12-07</code> (latest found: 2025-Q4 posted Jan 2026 documenting <code>$70.60M</code> full-year 2025 spend on our OpenGov.Watch primary basis, <code>-51.3%</code> vs. <code>$145.09M</code> 2024; bounty-level reports exist separately) <span class="taxonomy-badge tag-g">[G]</span> (<a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a>).
+          </li>
+          <li>
+            <strong>Bounty non-compliance &amp; Parity Fellowship concentration:</strong> Sept 2025 audit flagged <code>6 of 20</code> bounties Non-Compliant (<code>30%</code>) before Marketing Bounty closed (Ref <code>#1791</code>, Nov 28, 2025), and <code>63%–75%</code> of Technical Fellowship salary payouts (cumulative Mar 7, 2024–Oct 7, 2026; top cumulative earners <code>~$99K–$181K/yr</code> annualized, within the <code>$200K/yr</code> Rank VI–IX cap) went to Parity-affiliated members <span class="taxonomy-badge tag-m">[M]</span> (<a href="https://forum.polkadot.network/t/fellowship-salaries/19034" target="_blank" rel="noopener noreferrer">Fellowship Salaries</a>).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1. Verified Baseline Metrics -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">01 · Empirical Baseline Snapshot</span>
+        <h2 class="section-title">Verified Baseline Metrics</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          Live Subsquare Treasury total $20,903,682 (~$20.90M USD) on a single 2026-12-07 snapshot (24,468,168 DOT [~24.47M DOT; ~$12.75M USD at Subsquare's implied ~$0.5211/DOT rate—spot price source not attributed on Subsquare UI] + $8,153,320 stablecoins [~$8.15M: 3,148,700 USDC + 5,004,620 USDT]; Multi-Asset Bounties hold an extra $229.24K outside the headline total). Decline from $57.84M end-2025 assets (Q4 2025 Report) reflects DOT spot-price drawdown + -7.48M DOT net outflows + scope diffs vs. ~$5.32M 2026 YTD direct spends. Zero DAO-wide quarterly treasury reports located under <code>forum.polkadot.network/tag/treasury</code> as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G].
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Metric</th><th>Verified Value</th><th>Evidence</th><th>Scope &amp; Reference Date</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Treasury / Active Balance</strong></td>
+                <td><code>~$20.90M USD</code> total (<code>24.47M DOT</code> [~$12.75M] + <code>~$8.15M</code> stablecoins [3.15M USDC + 5.00M USDT])</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>Live <a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/treasury</a> on <code>2026-12-07</code> ($20,903,682 total; Subsquare implied ~$0.5211/DOT, UI does not attribute feed; DeFiLlama <a href="https://coins.llama.fi/prices/current/coingecko:polkadot" target="_blank" rel="noopener noreferrer">coins.llama.fi/prices/current/coingecko:polkadot</a> spot = $0.5254 on <code>2026-12-07</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>Delegate Turnout</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g">[G] Evidence gap</span></td>
+                <td>319.45M DOT locked in governance (~19% of ~1.68B issuance); <code>polkadot.subsquare.io</code> as of <code>2026-12-07</code>: aggregated delegate turnout % not published</td>
+              </tr>
+              <tr>
+                <td><strong>Budget Cycle</strong></td>
+                <td><code>0.8 months</code> (24-day fixed spend period)</td>
+                <td><span class="taxonomy-badge tag-f">[F] Verified fact</span></td>
+                <td>OpenGov Treasury 24-day spend period</td>
+              </tr>
+              <tr>
+                <td><strong>Annual Burn Rate</strong></td>
+                <td><code>Not established [G]</code> for 2026 accrual (2025 OpenGov.Watch: <code>$70.60M</code>, -51.3% vs $145.09M)</td>
+                <td><span class="taxonomy-badge tag-g">[G] Evidence gap</span></td>
+                <td>Subsquare shows ~$5.32M 2026 YTD direct spends; checked <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a> on <code>2026-12-07</code>: zero 2026 DAO-wide quarterly reports located</td>
+              </tr>
+              <tr>
+                <td><strong>Milestone Verification Rate</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g">[G] Evidence gap</span></td>
+                <td>Sept 2025 bounty audit flagged 6/20 Non-Compliant; checked <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a> on <code>2026-12-07</code>: 2026 verification rate not established [G]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Top Structural Bottlenecks -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · Structural Diagnosis</span>
+          <h2 class="section-title">Primary-Source Bottlenecks</h2>
+        </div>
+      </div>
+      <div class="bottlenecks-grid">
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-G1</span>
+              <span class="taxonomy-badge tag-g">[G] Evidence gap</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Zero DAO-wide quarterly treasury reports located under the Polkadot Forum treasury tag as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026 following $70.60M full-year 2025 spend on OpenGov.Watch basis; bounty-level reports exist separately) [G], leaving no unified 2026 liabilities ledger, payment-delay baseline, or delivery-verification rate while live Subsquare (2026-12-07) shows ~$20.90M USD (24.47M DOT [~$12.75M] + ~$8.15M stablecoins) and ~$5.32M 2026 YTD direct spends.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-O1</span>
+              <span class="taxonomy-badge tag-o">[O] Researcher observation</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Upfront parent bounty funding enabled prolonged non-compliance (6 of 20 audited bounties Non-Compliant and 3 Partial in Sept 2025, e.g., Rust Bounties paying $12K/mo with no public process) and reactive closures like Marketing Bounty (Ref #1791, Nov 28, 2025) after ~$1.73M Blast and ~$472K curator pay.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C9 — Compensate</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C9-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            63%–75% of Technical Fellowship salary payouts (cumulative Mar 7, 2024–Oct 7, 2026; top cumulative earners ~$99K–$181K/yr annualized, within the $200K/yr Rank VI–IX cap) went to Parity-affiliated members alongside Collectives Ref #636 restructuring (Cycle 31 dropping to ~29.17K HOLLAR from ~173.33K HOLLAR) and PCF mandate drift (Ref #1954 / #18990).
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://forum.polkadot.network/t/fellowship-salaries/19034" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/fellowship-salaries/19034</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Full C1-C10 Findings -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · Canonical 10C Baseline</span>
+          <h2 class="section-title">Full C1–C10 Findings</h2>
+        </div>
+      </div>
+      <div class="c-explorer-grid">
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C1 — Calendar</span> <span aria-hidden="true">·</span> <span class="meta-pill">Temporal</span></div>
+          <p class="c-explorer-summary">Deterministic OpenGov track clocks across 18 origins (28d decision on major tracks; 7d Tipper/Canceller) and 24-day treasury spend periods, alongside 2026 fast-track tracks and &gt;3-month DAP slippage.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol &amp; Governance Clock</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Per-track OpenGov lifecycle: Prepare (1 min Small Tipper to 4 hrs Spenders), Decision (7d Tipper/Canceller; 28d all other tracks), Confirm (10 min Whitelisted/Tech Maint; 1d Root/WFC; 2–7d Spenders/Treasurer), and Min Enactment (1 min–1d).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Election Cadences</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Treasury spend runs on a fixed 24-day spend period (5d 16hrs / 24d as of 2026-12-07); treasury.spend payouts must be initiated within 90.0 days of valid_from; Collectives Fellowship salaries run ~30-day cycles; Agile Coretime runs 28-day sales.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Overlapping Windows &amp; Slippage</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">18 tracks overlap (capped at 15 concurrent across 4 spending tracks post-WFC #1701). In 2026, 10,000 DOT validator self-stake slipped &gt;3 months (Mar/Apr -&gt; ~Jun 30, 2026) due to bugs, and DAP Phase 2 slipped past Q2–Q3 ETA.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Emergency / Fast-Track Exceptions</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">polkadot-fellows/runtimes#1236 (Sep 2026) added Technical Maintenance (30m prepare, 10m confirm) and Prosperity Emergency (50,000 DOT deposit, 3h confirm); Whitelisted Caller used repeatedly in Nov–Dec 2026 (Refs #1953, #1958, #1972–1975).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C2 — Community</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">11.96M active accounts, 53,000+ nominators, 673 network-stack devs, and 320 active validators, though W3F wound down Decentralized Voices/Nodes and non-Western validator era-point bias was reported (Stakeholder perception [P]).</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Users &amp; Holders</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">11.96M active accounts (+4%), 20.37M unique accounts, 53,000+ active nominators, 230+ nomination pools, and 319.45M DOT locked in governance (+58% YoY). Account metrics cannot isolate unique humans [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Builders &amp; Infrastructure</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">673 full-time network-stack devs (Rank 6) and 485 Polkadot devs (Rank 9), 48 independent JAM client teams, Parity Technologies, and 320 active validators (cut from 600 via Ref #1972, Nov 25, 2026). Non-EU/NA validators reported era-point disadvantages under elastic scaling (GitHub #10921; Stakeholder perception [P]).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Governance &amp; Institutions</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">OpenGov voters, Technical Fellowship (Ranks 0–IX on Collectives), Web3 Foundation (W3F: grants, JAM Prize), Polkadot Community Foundation (PCF: Cayman legal counterparty), and Bounty Curators (10 active bounties).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Grassroots &amp; Ecosystem Growth</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">W3F wound down Decentralized Voices (Dec 23, 2025) and Decentralized Nodes (Dec 16, 2025) to focus on Proof of Personhood; post-wind-down grassroots/regional hub structures are not established in 2026 primary reports [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C3 — Compete</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">WFC #1701 cut concurrent spends (160 -&gt; 15) and raised Treasurer deposits 25x (25K DOT), while W3F Futures closed, Marketing Bounty closed, and Parity-affiliated members took 63%–75% of cumulative Fellowship pay.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Program Lifecycle</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">OpenGov tracks remain permissionless (10 DOT submission + track Decision Deposit); W3F Decentralized Futures ($20M + 5M DOT) closed Jun 30, 2024; Marketing Bounty closed (Ref #1791, Nov 28, 2025); active bounties contracted from 20 to 10; JAM Implementer's Prize (10M DOT) active.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Entry Barriers vs. Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">25,000 DOT Treasurer / 20,000 DOT WFC / 5,000 DOT Big Spender deposits raise barriers for unbacked proposers. Fellowship salaries (cumulative Mar 7, 2024–Oct 7, 2026, 48 members) concentrated 63%–75% in Parity-affiliated members (top cumulative earners $255K–$466.7K over ~31 months, ~$99K–$181K/yr annualized, within the $200K/yr Rank VI–IX cap). 2026 Top-5 Treasury recipient share is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Demonstrated vs. Theoretical Capability</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Live: Asset Hub migration (Nov 4, 2025; 1.5M+ accounts, 1.63B DOT), multi-asset treasury (DOT/USDC/USDT), Elastic Scaling (Oct 2025), and Polkadot Hub smart contracts (Dec 2025). Pending: Phase 2 DAP ($2K/mo validator rewards) and JAM mainnet.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C4 — Compare</span> <span aria-hidden="true">·</span> <span class="meta-pill">Method</span></div>
+          <p class="c-explorer-summary">OpenGov.Watch quarterly basis tracked -51.3% spend ($145.09M -&gt; $70.60M in 2025) before a 2026 DAO-wide quarterly reporting gap [G]; Parity EOYR ($128.83M -&gt; $81.03M) and Subsquare reflect separate scope/valuation bases.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Peer Comparators &amp; Baselines</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text"><a href="https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847" target="_blank" rel="noopener noreferrer">OpenGov.Watch 2025 Treasury Reports</a> ($145.09M 2024 -&gt; $70.60M 2025, -51.3% YoY) provide our unified annual spend baseline. Zero DAO-wide quarterly treasury reports located under <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a> as of <code>2026-12-07</code> (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately), and external cross-chain benchmarks are not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Normalized Denominators &amp; Structural Caveats</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Alternative bases diverge by asset scope and spot DOT valuation: Q4 2025 Report (2025-12-31) recorded $57.84M assets (31.95M DOT + stables/loans; $55.09M net); <a href="https://data.parity.io/eoyr2025" target="_blank" rel="noopener noreferrer">Parity EOYR 2025</a> reported $128.83M -&gt; $81.03M (-37.1%) spend and $59.7M year-end assets; live Subsquare on 2026-12-07 shows $20,903,682 (~$20.90M USD total: 24,468,168 DOT [~$12.75M at Subsquare's implied ~$0.5211/DOT rate; spot price source not attributed on Subsquare UI] + $8,153,320 stablecoins [3,148,700 USDC + 5,004,620 USDT]; Multi-Asset Bounties hold an extra $229.24K outside the headline total). Balance decline from $57.84M reflects DOT spot drawdown + -7.48M DOT net outflows + scope differences vs. ~$5.32M 2026 YTD direct spends.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">What Headlines Conceal</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Parity EOYR reports 470 OpenGov referenda in 2025 (227 approved [48%] + 160 rejected = 387; status breakdown of the remaining 83 [e.g., timed out, cancelled, deciding] is not established on <code>/eoyr2025</code> [G]), while low Support curves (0.5%–1% on spenders; 0.13% / 2.16M DOT passing <a href="https://polkadot.subsquare.io/referenda/1954" target="_blank" rel="noopener noreferrer">Ref #1954</a>) conceal very low turnout relative to ~1.68B DOT total issuance.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C5 — Contract</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Zero DAO-wide 2026 quarterly treasury reports located [G] after 2025's $70.60M OpenGov.Watch spend (-51.3% vs $145.09M); Sept 2025 audit found 30% bounty non-compliance, though voidSpend and Ref #1791 Marketing Bounty closure proved formal remedies.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Approved vs. Disbursed Spend</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">On our unified OpenGov.Watch primary basis, full-year 2025 spend = 17,531,805 DOT / $70,598,094 (<a href="https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847" target="_blank" rel="noopener noreferrer">#16847</a>, -51.3% vs $145.09M 2024; Q4 2025: 2,581,995 DOT / $7,350,955). Live <a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">Subsquare</a> (Dec 7, 2026) shows $20,903,682 (~$20.90M USD) Treasury (24,468,168 DOT [~$12.75M] + $8,153,320 stablecoins [~$8.15M: 3.15M USDC + 5.00M USDT]), ~$5.32M 2026 YTD direct spends, and 16 pending spends (~$325.58K); zero DAO-wide quarterly treasury reports located under <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a> as of <code>2026-12-07</code> (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Milestone Escrow &amp; Delays</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Supports 90-day claimable treasury.spend and Parent/Child Bounties (plus Ref #1416 PCF fiat child bounties), but upfront parent bounty funding dominates; exact 2026 % in milestone-gated escrow and median payment delay days are not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Delivery Verification &amp; Clawbacks</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Sept 2025 audit of 20 bounties found 11 Compliant, 3 Partial, 6 Non-Compliant (30% non-compliant) (<a href="https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755" target="_blank" rel="noopener noreferrer">Forum #14755</a>); 2026 overall verification % is not established [G]. Remedies executed: Ref #1791 closed Marketing Bounty (Nov 28, 2025) after ~$1.73M Blast + ~$472K curator pay; <a href="https://polkadot.subsquare.io/referenda/1975" target="_blank" rel="noopener noreferrer">Ref #1975</a> (submitted Dec 2, 2026; status: Deciding as of Dec 7, 2026) proposes recovering up to 2M dotUSD from Oct 2026 XCM DEX funds paired with up to 2.09M DOT.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C6 — Consensus</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">18 OpenGov tracks with dynamic Approval/Support curves and conviction voting (0.1x–6x), yet ultra-low Support floors enabled PCF's Ref #1954 to pass with just 0.13% Support (61 votes).</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Formal Authority &amp; Quorum Rules</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">18 OpenGov tracks enforce max_deciding, decision_deposit (1 DOT Small Tipper to 100K DOT Root), Approval curves, and Support curves (48.2% -&gt; ~0% Root; 5% Whitelisted/Tech Maint; 0.5%–1% Spenders/Treasurer post-WFC #1701). Fellowship Rank III+ can whitelist via Collectives XCM but cannot bypass OpenGov.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Voting-Power Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">319.45M DOT locked in governance (~19% of ~1.68B issuance). Ref #1954 passed with 97.3% Aye (9.65M DOT, 61 votes) and 0.13% Support (2.16M DOT). Top-10 delegate share on Subsquare is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Vote Deliberation &amp; Contested Votes</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">No mandatory off-chain temp check; in 2025, 227 approved and 160 rejected = 387 of 470 total referenda (48% approval; remaining 83 status breakdown not established on Parity EOYR [G]); Ref #1954 drew post-submission forum pushback (#18990). Share of 2026 proposals with pre-vote rationales is not established [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C7 — Collaborate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Strong technical co-production across Parity, Technical Fellowship, and 48 JAM client teams on Asset Hub and Snowbridge, offset by PCF mandate friction (#18990) and duplicated grant bounties.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Coalitions &amp; Working Groups</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Parity Technologies, Technical Fellowship (polkadot-fellows/RFCs, Evaluations), and 48 independent JAM client teams (17 Milestone 1 completions).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Shared Reusable Infrastructure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Polkadot Asset Hub (Nov 4, 2025 migration of 23 pallets, 1.5M+ accounts), Polkadot Collectives, Snowbridge ($100M+ TVL, 0 exploits), and Subsquare.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Splits &amp; Duplication</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">PCF's Ref #1900 ("PCF 2.0") and Ref #1954 ("DOT DAO Strategy Mandate") sparked criticism over opaque coordination and blurred Parity/W3F boundaries (#18990; Stakeholder perception [P]). Duplication documented between Open Source Dev Grants (#59) and Fast Grants (#63), plus overlapping curators across #22 and #64.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C8 — Communication</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Records split across Subsquare, Forum, Wiki, GitHub, and Parity Data; zero DAO-wide 2026 quarterly treasury reports under <code>forum.polkadot.network/tag/treasury</code> breaks the single authoritative financial record [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Primary Channels &amp; Authority</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Split across polkadot.subsquare.io, forum.polkadot.network, developers.polkadot.com, github.com/polkadot-fellows, and data.parity.io. Zero DAO-wide quarterly treasury reports located under <code>forum.polkadot.network/tag/treasury</code> as of <code>2026-12-07</code> (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Vote Rationales &amp; Feedback Closure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">WFC #1701 showed responsive pre-enactment edits (Birdo updated support thresholds after forum feedback). Systemic feedback-closure rate across all 2026 referenda is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Disclosures &amp; COIs</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Publicly disclosed &gt;3m self-stake delay &amp; validator era-point issue (#17101), bounty non-compliance (#14755), and 63%–75% Parity Fellowship pay concentration (#19034). Formal COI enforcement across all OpenGov proposers/curators is not established [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C9 — Compensate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">2.1B DOT cap cut issuance -54.2% (120M -&gt; 55M DOT/yr) with 0% treasury burn and DAP routing; Fellowship salaries dropped sharply in Cycle 31 (~29.17K HOLLAR) while OpenGov voters remain unpaid.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Public Treasury-Funded</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Technical Fellowship (RFC-0050: Rank I $10K to VI–IX $200K/yr cap; top cumulative earners $255K–$466.7K over ~31 months since Mar 2024, ~$99K–$181K/yr annualized, within the $200K/yr Rank VI–IX cap; Cycle 31 paid ~29.17K HOLLAR across 16 members vs. ~173.33K across 42 in Cycle 30), Bounty Curators (Events ~$84K–$86K/qtr; PAL ~$3K/mo; Marketing ~$472K/yr pre-closure), and JAM Prize (10M DOT).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Foundation / Private-Funded</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Parity Technologies and Web3 Foundation staff/grant internal compensation structures are foundation/privately managed outside OpenGov [F]; internal per-role figures are not established in public OpenGov records [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol-Native / Market Yield</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">825.94M DOT staked (49.2% of ~1.68B total issuance; Parity EOYR headline prints 51%; 185 Nakamoto coefficient); WFC #1710 capped DOT at 2.1B (-54.2% issuance: 120M -&gt; 55M DOT/yr); Ref #1781 set treasury burn to 0.0% and routed fees/coretime/slashes to DAP.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Unpaid / Volunteer-Dependent</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">General OpenGov voters and delegates receive no protocol-level compensation; volunteer forum/audit effort is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Renewal &amp; COI Safeguards</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Fellowship salaries depend on Collectives sub-treasury renewals (Ref #636); Fellowship Salaries analysis (#19034) flagged double-salary cleanup and 63%–75% Parity concentration.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C10 — Change</span> <span aria-hidden="true">·</span> <span class="meta-pill">Integrative</span></div>
+          <p class="c-explorer-summary">Substantial fiscal contraction: on our OpenGov.Watch primary basis, spend fell -51.3% from $145.09M (2024) to $70.60M (2025) alongside 2.1B DOT cap, 320 validators, 10 bounties, and ~$5.32M 2026 YTD direct spends, while 2026 quarterly reporting paused [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Historical Evolution</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Gov1 Council (2020) -&gt; Parachain auctions (2021) -&gt; OpenGov peak spend ($145.09M in 2024, 600 validators, 20 bounties) -&gt; 2025–26 contraction (-51.3% OpenGov.Watch primary basis to $70.60M in 2025; 2.1B cap / -54.2% issuance, 0% burn, 320 validators, 10 bounties, ~$5.32M 2026 YTD direct spends on Subsquare, W3F wound down DV/DN) (<a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">Treasury Tag</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Implementation Baselines</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">WFC #1710 and DAP Phase 1 set explicit parameter targets (2.1B cap, 55M DOT/yr, 10K DOT self-stake, 320 validators / 80 cores), whereas Ref #1954 and most treasury spends lacked pre-set 90d delivery KPIs [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Memory &amp; Unresolved Bottlenecks</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Subsquare archives rejected proposals (160 rejected of 470 in 2025). OpenGov acted on 2025 lessons (WFC #1701, #1781, #1791, #636), yet PCF mandate drift (#18990), 63%–75% Parity Fellowship concentration, and zero DAO-wide 2026 quarterly reports [G] remain unresolved.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Verified Time-Series & Historical Evolution -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">04 · Verified Time-Series &amp; Evolution</span>
+        <h2 class="section-title">Quarterly &amp; Multi-Year Data + Historical Timeline</h2>
+
+        <h3 class="subsection-title">Annual Treasury Spend (Yearly Series · USD — OpenGov.Watch Primary Basis)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Year</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2024</code></td><td>2024-12-31</td><td><code>$145,090,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>OpenGov.Watch 2024 annual ecosystem spend ($145.09M; Subsquare 2024 Year Status ≈$145.08M)</td></tr>
+              <tr><td><code>2025</code></td><td>2025-12-31</td><td><code>$70,598,094</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>OpenGov.Watch 2025 full-year spend ($70.60M / 17.53M DOT, -51.3% vs $145.09M 2024; see C4 for Parity EOYR &amp; Subsquare scope differences)</td></tr>
+              <tr><td><code>2026 (YTD Dec)</code></td><td>2026-12-07</td><td><code>~$5,320,000</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Live Subsquare 2026 YTD direct spends (~$5.32M cumulative; accrual total not established [G] pending forum quarterly reports)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Quarterly Treasury Spend (QoQ Series · USD — OpenGov.Watch Basis)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Quarter</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2025-Q4</code></td><td>2025-12-31</td><td><code>$7,350,955</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>OpenGov.Watch Q4 2025 Report (#16847: 2,581,995 DOT)</td></tr>
+              <tr><td><code>2026-Q1</code></td><td>2026-03-31</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Zero DAO-wide quarterly treasury reports located under <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a> as of 2026-12-07 (bounty-level reports exist separately)</td></tr>
+              <tr><td><code>2026-Q2</code></td><td>2026-06-30</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Zero DAO-wide quarterly treasury reports located under <code>forum.polkadot.network/tag/treasury</code> as of 2026-12-07 (bounty-level reports exist separately)</td></tr>
+              <tr><td><code>2026-Q3</code></td><td>2026-09-30</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Zero DAO-wide quarterly treasury reports located under <code>forum.polkadot.network/tag/treasury</code> as of 2026-12-07 (bounty-level reports exist separately)</td></tr>
+              <tr><td><code>2026-Q4</code></td><td>2026-12-07</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Subsquare Year Status reports cumulative 2026 YTD direct spend (~$5.32M, shown in Annual Series above) rather than an isolated Q4-only quarter, and zero DAO-wide 2026 reports exist under <code>forum.polkadot.network/tag/treasury</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Historical Evolution Timeline (2020 – Dec 2026)</h3>
+        <p class="section-subtitle" style="margin-bottom: 10px;">
+          <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>What Was Tried</th><th>Outcome / Failure</th><th>Structural Change</th><th>Tag &amp; Source</th></tr></thead>
+            <tbody>
+              <tr><td><code>2020-05-26</code><br /><span class="meta-pill">Since Genesis</span></td><td>Launched Polkadot Relay Chain with Gov1 (elected Council, Technical Committee, public referenda) and an on-chain treasury.</td><td>Council-gated treasury approvals created bottlenecks and limited direct token-holder participation in spending.</td><td>Motivated the design of permissionless OpenGov to replace the Gov1 Council.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/" target="_blank" rel="noopener noreferrer">Wiki</a></td></tr>
+              <tr><td><code>2021-12-18</code><br /><span class="meta-pill">5Y</span></td><td>Activated the first batch of Polkadot parachains via DOT crowdloan auctions, expanding multi-chain ecosystem activity.</td><td>2-year DOT lockups and high slot-auction friction constrained capital efficiency and developer onboarding.</td><td>Prompted the Polkadot 2.0 transition toward Agile Coretime and on-demand blockspace.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/" target="_blank" rel="noopener noreferrer">Wiki</a></td></tr>
+              <tr><td><code>2023-06-15</code><br /><span class="meta-pill">5Y</span></td><td>Replaced Gov1 Council and Technical Committee with permissionless OpenGov multi-track referenda and the Technical Fellowship.</td><td>Removed council bottlenecks but enabled high-frequency, un-escrowed treasury proposals with minimal milestone gating.</td><td>Shifted all spending and runtime upgrades to track-specific OpenGov origins with conviction voting.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/" target="_blank" rel="noopener noreferrer">Wiki</a></td></tr>
+              <tr><td><code>2024-06-01</code><br /><span class="meta-pill">3Y</span></td><td>Scaled OpenGov ecosystem spending ($145.09M in 2024), 600 validators, 20 bounties, W3F DV/DN, and Fellowship Collectives payouts.</td><td>Upfront parent bounty funding and un-escrowed spends led to curator overlap, weak ROI, and 63%–75% Fellowship pay in Parity members.</td><td>OpenGov.Watch began standardized quarterly treasury reports and Ref #1254 introduced bounty compliance standards.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://data.parity.io/eoyr2025" target="_blank" rel="noopener noreferrer">EOYR2025</a></td></tr>
+              <tr><td><code>2025-11-04</code><br /><span class="meta-pill">2Y</span></td><td>Audited 20 bounties (Sep 2025), enacted WFC #1701 (160 -&gt; 15 concurrent spenders), executed Asset Hub migration (Nov 4, 2025), closed Marketing Bounty (Ref #1791, Nov 28, 2025), and set burn to 0.0% (Dec 2025).</td>
+                <td>6 of 20 bounties were Non-Compliant and 3 Partial; 2025 spend fell -51.3% on OpenGov.Watch primary basis ($145.09M -&gt; $70.60M; $57.84M Q4 assets).</td>
+                <td>W3F wound down Decentralized Nodes (Dec 16) and Decentralized Voices (Dec 23, 2025); Asset Hub became the unified governance/treasury execution hub.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847" target="_blank" rel="noopener noreferrer">Forum</a></td></tr>
+              <tr><td><code>2026-03-23</code><br /><span class="meta-pill">1Y</span></td><td>WFC #1710 capped DOT at 2.1B and cut annual issuance -54.2% (120M -&gt; 55M DOT/yr); runtime 2.1.1 launched DAP Phase 1.</td><td>10,000 DOT self-stake slipped &gt;3 months to ~Jun 30, 2026; DAP Phase 2 slipped; zero DAO-wide Q1–Q2 treasury reports under forum treasury tag.</td><td>Fees, coretime, and slashes began routing to the Dynamic Allocation Pool (DAP) under hard-capped issuance.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://forum.polkadot.network/t/changes-on-polkadot-in-march-2026/17101" target="_blank" rel="noopener noreferrer">Forum</a></td></tr>
+              <tr><td><code>2026-09-10</code><br /><span class="meta-pill">QoQ</span></td><td>Added Technical Maintenance and Prosperity Emergency tracks (18 total OpenGov tracks); Collectives Ref #636 restructured Fellowship payouts.</td><td>Cycle 31 Fellowship payouts dropped sharply to ~29.17K HOLLAR (16 paid) from ~173.33K HOLLAR (42 paid); Q3 treasury report absent.</td><td>Formalized fast-track maintenance/emergency origins and reset Collectives Fellowship sub-treasury cadence.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://forum.polkadot.network/t/fellowship-salaries/19034" target="_blank" rel="noopener noreferrer">Forum</a></td></tr>
+              <tr><td><code>2026-12-07</code><br /><span class="meta-pill">YTD</span></td><td>PCF proposed Ref #1954 (passing with 0.13% Support); Ref #1972 cut active validators to 320 / 80 cores; Ref #1975 (submitted Dec 2; status: Deciding as of Dec 7, 2026) proposes Hub DEX recovery.</td><td>PCF mandate drift sparked forum pushback (#18990); live Subsquare (Dec 7, 2026) shows ~$20.90M USD Treasury (24.47M DOT [~$12.75M] + ~$8.15M stablecoins; ~$5.32M YTD) with zero 2026 DAO-wide quarterly reports under <code>forum.polkadot.network/tag/treasury</code>.</td><td>Contracted validator set to 320 and active bounties to 10, while 2026 treasury reporting and delivery-verification gaps remain open.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">Subsquare</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Primary Sources & Citation -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">05 · Primary Sources &amp; Citation</span>
+        <h2 class="section-title">Verified Primary Sources (31)</h2>
+        <ul class="sources-list" style="margin-bottom: 20px;">
+          <li><a href="https://polkadot.subsquare.io/" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io</a></li>
+          <li><a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/treasury</a></li>
+          <li><a href="https://polkadot.subsquare.io/treasury/bounties" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/treasury/bounties</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1416" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1416</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1701" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1701</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1710" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1710</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1781" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1781</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1954" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1954</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1972" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1972</a></li>
+          <li><a href="https://polkadot.subsquare.io/referenda/1975" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/referenda/1975</a></li>
+          <li><a href="https://collectives.subsquare.io/fellowship/referenda/636" target="_blank" rel="noopener noreferrer">collectives.subsquare.io/fellowship/referenda/636</a></li>
+          <li><a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/" target="_blank" rel="noopener noreferrer">developers.polkadot.com/wiki/learn/learn-polkadot-opengov-origins/</a></li>
+          <li><a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov-treasury/" target="_blank" rel="noopener noreferrer">developers.polkadot.com/wiki/learn/learn-polkadot-opengov-treasury/</a></li>
+          <li><a href="https://developers.polkadot.com/wiki/learn/learn-polkadot-technical-fellowship/" target="_blank" rel="noopener noreferrer">developers.polkadot.com/wiki/learn/learn-polkadot-technical-fellowship/</a></li>
+          <li><a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a></li>
+          <li><a href="https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847</a></li>
+          <li><a href="https://forum.polkadot.network/t/changes-on-polkadot-in-march-2026/17101" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/changes-on-polkadot-in-march-2026/17101</a></li>
+          <li><a href="https://forum.polkadot.network/t/on-the-pcf-situation/18990" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/on-the-pcf-situation/18990</a></li>
+          <li><a href="https://forum.polkadot.network/t/fellowship-salaries/19034" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/fellowship-salaries/19034</a></li>
+          <li><a href="https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755</a></li>
+          <li><a href="https://forum.polkadot.network/t/marketing-bounty-deep-dive/15848" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/marketing-bounty-deep-dive/15848</a></li>
+          <li><a href="https://forum.polkadot.network/t/opengov-adjustments-2025/14295" target="_blank" rel="noopener noreferrer">forum.polkadot.network/t/opengov-adjustments-2025/14295</a></li>
+          <li><a href="https://data.parity.io/eoyr2025" target="_blank" rel="noopener noreferrer">data.parity.io/eoyr2025</a></li>
+          <li><a href="https://www.parity.io/blog/refining-polkadots-economic-architecture-issuance-DOT-DAP-and-network-adjustments" target="_blank" rel="noopener noreferrer">parity.io/blog/refining-polkadots-economic-architecture...</a></li>
+          <li><a href="https://github.com/paritytech/polkadot-sdk/issues/10921" target="_blank" rel="noopener noreferrer">github.com/paritytech/polkadot-sdk/issues/10921</a></li>
+          <li><a href="https://github.com/polkadot-fellows/RFCs" target="_blank" rel="noopener noreferrer">github.com/polkadot-fellows/RFCs</a></li>
+          <li><a href="https://github.com/polkadot-fellows/Evaluations" target="_blank" rel="noopener noreferrer">github.com/polkadot-fellows/Evaluations</a></li>
+          <li><a href="https://futures.web3.foundation/" target="_blank" rel="noopener noreferrer">futures.web3.foundation</a></li>
+          <li><a href="https://medium.com/web3foundation/decentralized-voices-closing-this-chapter-carrying-the-lessons-forward-e10d3a46a7b6" target="_blank" rel="noopener noreferrer">medium.com/web3foundation/decentralized-voices-closing...</a></li>
+          <li><a href="https://medium.com/web3foundation/web3-foundation-is-sunsetting-the-decentralized-nodes-program-761b70b1a468" target="_blank" rel="noopener noreferrer">medium.com/web3foundation/web3-foundation-is-sunsetting...</a></li>
+          <li><a href="https://coins.llama.fi/prices/current/coingecko:polkadot" target="_blank" rel="noopener noreferrer">coins.llama.fi/prices/current/coingecko:polkadot</a></li>
+        </ul>
+
+        <div class="citation-box">
+          <strong>Suggested Citation:</strong>
+          <code>Solanki, Vaibhav (2026). "Polkadot — 10C Governance Diagnostic (Snapshot: 2026-12-07)." 10C Research. https://10cresearch.vercel.app/chains/polkadot</code>
+        </div>
+        <div class="hero-actions" style="margin-top: 16px;">
+          <a class="btn-primary" href="/?chain=polkadot#diagnostics">Open Interactive Dashboard</a>
+          <a class="btn-secondary" href="/trust">Read Methodology &amp; Corrections Policy</a>
+          <a class="btn-secondary" href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2 class="section-title">Frequently Asked Questions (Public Evidence)</h2>
+      <p class="section-subtitle">Grounded strictly in snapshot 2026-12-07 primary sources recorded in <a href="/data/protocols.json">protocols.json</a>.</p>
+      <div class="faq-list">
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How large is the Polkadot Treasury and how is annual spend trending?</h3>
+          <p class="faq-answer">Live <a href="https://polkadot.subsquare.io/treasury" target="_blank" rel="noopener noreferrer">polkadot.subsquare.io/treasury</a> (2026-12-07) shows <strong>$20,903,682 (~$20.90M USD)</strong> total (<strong>24,468,168 DOT</strong> [~$12.75M USD at Subsquare's implied ~$0.5211/DOT rate; spot price source not attributed on Subsquare UI] + <strong>$8,153,320</strong> stablecoins [~$8.15M: 3,148,700 USDC + 5,004,620 USDT]; Multi-Asset Bounties hold an extra $229.24K outside the headline total) <span class="taxonomy-badge tag-m">[M]</span>. On the unified OpenGov.Watch primary basis (<a href="https://forum.polkadot.network/t/2025-q4-polkadot-treasury-report/16847" target="_blank" rel="noopener noreferrer">2025-Q4 Treasury Report</a>), treasury spend fell <strong>-51.3%</strong> from <strong>$145.09M</strong> (2024) to <strong>$70.60M</strong> (17.53M DOT) in 2025 ($57.84M end-2025 assets); Subsquare 2026 YTD direct spends stand at <strong>~$5.32M</strong> <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How concentrated is Polkadot OpenGov participation and quorum?</h3>
+          <p class="faq-answer"><strong>319.45M DOT</strong> (~19% of ~1.68B DOT issuance) is locked in OpenGov governance (<strong>825.94M DOT</strong> staked = 49.2% of ~1.68B issuance; 185 Nakamoto coefficient) <span class="taxonomy-badge tag-m">[M]</span>. Low Support floors (0.5%–1% on Spenders and Treasurer tracks post-WFC #1701) allowed PCF's Ref #1954 to pass with <strong>97.3% Aye</strong> (9.65M DOT, 61 votes) and <strong>0.13% Support</strong> (2.16M DOT) <span class="taxonomy-badge tag-m">[M]</span> <span class="taxonomy-badge tag-i">[I]</span>. In 2025, 227 approved + 160 rejected = 387 of 470 referenda (48% approval; remaining 83 status breakdown <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>), and aggregated Subsquare Top-10 delegate voting-power % is <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">What is the biggest documented [G] Evidence Gap or delivery bottleneck on Polkadot?</h3>
+          <p class="faq-answer">Zero DAO-wide quarterly treasury reports were located under the <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">Polkadot Forum treasury tag</a> as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) <span class="taxonomy-badge tag-g">[G]</span>, leaving 2026 accrual spend, liabilities, and delivery-verification % <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>. The <a href="https://forum.polkadot.network/t/bounty-compliance-audit-september-2025/14755" target="_blank" rel="noopener noreferrer">Sept 2025 audit</a> flagged 6 of 20 bounties Non-Compliant (30%) before Marketing Bounty closed (Ref #1791, Nov 28, 2025), while <strong>63%–75%</strong> of cumulative <a href="https://forum.polkadot.network/t/fellowship-salaries/19034" target="_blank" rel="noopener noreferrer">Fellowship salary payouts</a> (Mar 7, 2024–Oct 7, 2026) went to Parity-affiliated members <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/">Home</a>
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem('10c-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', initial);
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const syncBtn = (t) => {
+        const icon = btn.querySelector('.theme-icon');
+        const label = btn.querySelector('.theme-label');
+        if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+        if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+        btn.setAttribute('aria-pressed', String(t === 'dark'));
+      };
+      syncBtn(initial);
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('10c-theme', next);
+        syncBtn(next);
+      });
+    })();
+  </script>
+</body>
+</html>
+

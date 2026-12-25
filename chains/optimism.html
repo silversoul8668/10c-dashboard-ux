@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optimism Collective Governance &amp; Retro Funding Diagnostic | 10C Research</title>
+  <meta name="description" content="Optimism Collective public-evidence diagnostic (2025–2026): 2.618B OP split into 1.455B Genesis/Private Allocations + 1.163B DAO/Ecosystem Commitments, 1.32% OP delegated, 16.54M OP quorum, 2026 council dissolutions, Base exit, and [G] Evidence Gaps." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/chains/optimism" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="Optimism Collective Governance &amp; Retro Funding Diagnostic | 10C Research" />
+  <meta property="og:description" content="Optimism Collective public-evidence diagnostic (2025–2026): 2.618B OP split into 1.455B Genesis/Private Allocations + 1.163B DAO/Ecosystem Commitments, 1.32% OP delegated, 16.54M OP quorum, 2026 council dissolutions, Base exit, and [G] Evidence Gaps." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/chains/optimism" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="Optimism Collective Governance &amp; Retro Funding Diagnostic | 10C Research" />
+  <meta name="twitter:description" content="Optimism Collective public-evidence diagnostic (2025–2026): 2.618B OP split into 1.455B Genesis/Private Allocations + 1.163B DAO/Ecosystem Commitments, 1.32% OP delegated, 16.54M OP quorum, 2026 council dissolutions, Base exit, and [G] Evidence Gaps." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Report",
+        "name": "Optimism Collective Governance & Retro Funding Diagnostic",
+        "url": "https://10cresearch.vercel.app/chains/optimism",
+        "dateModified": "2026-12-07",
+        "description": "Independent public-evidence 10C governance diagnostic for Optimism Collective as of snapshot 2026-12-02.",
+        "author": {
+          "@type": "Person",
+          "name": "Vaibhav Solanki"
+        },
+        "isBasedOn": {
+          "@type": "Dataset",
+          "name": "10C Cross-Chain Governance Diagnostics Dataset",
+          "url": "https://10cresearch.vercel.app/data/protocols.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much OP is in Genesis/Private allocations (1.455B OP) vs. DAO/Ecosystem commitments (1.163B OP), and how is spend trending?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of Aug 6, 2026 (https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796), 2,618,206,919 OP (61.0% of 4.295B supply) splits into Genesis/Private Allocations of 1,455.42M OP (Investors 735.86M + Early Core Contributors 719.56M) vs. DAO & Ecosystem Commitments of 1,162.79M OP (Ecosystem Fund 685.70M, Airdrops 269.11M, Gov Fund 126.58M, Retro Funding 81.40M), while 1,676.76M OP remained uncommitted/preserved [M]. Year 4 committed ~150M OP vs. 229.92M OP in Year 3 [M]; sequencer ETH treasury holds ~19.3K ETH and 4 buyback tranches spent 755.265 ETH for 14,389,381 OP [M]. Unified live USD treasury total is not established [G]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How concentrated is Optimism Token House quorum and delegate voting power?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "56.80M OP (1.32% of 4.295B supply) is delegated on https://vote.optimism.io/delegates, while 30% of active votable supply (~55.13M OP denominator) sets Token House quorum at 16,540,389 OP, down 43.1% from 29,048,440 OP in Aug 2025 [M]. Top 10 delegates hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of quorum), 3 active delegates hold 17.04M OP (exceeding quorum), and 7.85M OP in Top 10 sits at 0%-10% participation alongside 2 Security Council overhaul quorum failures prior to passing Nov 19, 2026 [M] [I]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the biggest documented [G] Evidence Gap or structural bottleneck in Optimism?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After Citizens' House pause (Jun 3, 2026), Retro Funding >=12m pause (Jan 8, 2026), and dissolution of Budget Board (Feb 5), Grants Council, DAB, and M&M Council (Jul 2026), Optimism has no unified live USD treasury dashboard, no active public post-dissolution milestone-delivery tracker (not established [G]), and vote.optimism.io/info returns a route error (checked vote.optimism.io & gov.optimism.io on 2026-12-02) [G]. Meanwhile, Base (~3,765 ETH in 2025, >70% Superchain revshare) exited Feb 18, 2026, forfeiting unvested ~118M OP [F] [M]."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </a>
+
+      <div class="header-controls">
+        <nav class="static-nav" aria-label="Site Navigation">
+          <a class="nav-pill" href="/">Home</a>
+          <a class="nav-pill" href="/framework">10C Framework</a>
+          <a class="nav-pill" href="/chains/arbitrum">Arbitrum</a>
+          <a class="nav-pill active" href="/chains/optimism" aria-current="page">Optimism</a>
+          <a class="nav-pill" href="/chains/polkadot">Polkadot</a>
+          <a class="nav-pill" href="/chains/cardano">Cardano</a>
+          <a class="nav-pill" href="/chains/aave">Aave</a>
+          <a class="nav-pill" href="/trust">Method &amp; Trust</a>
+        </nav>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-block">
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <div class="chain-meta-strip">
+            <span class="meta-pill">Snapshot Date: 2026-12-02</span>
+            <span class="meta-pill">Period: 2026-01-01 → 2026-12-02 (Since Genesis + YTD)</span>
+            <span class="meta-pill">26 Verified Primary Sources</span>
+          </div>
+          <h1 class="page-title">Optimism — 10C Governance Diagnostic</h1>
+          <p class="hero-lead">
+            Independent, public-evidence institutional diagnostic across all 10 canonical 10C dimensions—tracing Optimism's votable supply contraction (56.80M Delegated OP, 1.32% of supply, distinct from ~55.13M OP active votable supply; quorum down 43.1% to 16.54M OP), 2026 council dissolutions and Citizens' House pause, Base's Superchain exit, and ~19.3K ETH sequencer treasury.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/?chain=optimism#diagnostics">Open Interactive Dashboard</a>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="panel-card key-findings-box">
+        <span class="section-eyebrow">Executive Summary · 30-Second Brief</span>
+        <h2 class="section-title">Executive Summary (3 Plain-English Key Findings)</h2>
+        <ul class="key-findings-list">
+          <li>
+            <strong>Quorum shrank 43.1% and 3 active delegates exceed it:</strong> <code>56.80M OP</code> (<code>1.32%</code> of <code>4.295B</code> supply) is delegated on Agora, while <code>30%</code> of active votable supply (<code>~55.13M OP</code> denominator) sets quorum at <code>16,540,389 OP</code> (down <code>43.1%</code> from <code>29.05M OP</code> in Aug 2025); Top 10 hold <code>32.86M OP</code> (<code>57.85%</code> of <code>56.80M OP</code> delegated; <code>~59.6%</code> of <code>~55.13M OP</code> active votable supply) and just <code>3</code> active delegates hold <code>17.04M OP</code> <span class="taxonomy-badge tag-m">[M]</span> (Snapshot <code>2026-12-02</code> · <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>).
+          </li>
+          <li>
+            <strong>Unified live USD treasury &amp; delivery tracking are not established [G]:</strong> Following the Jul 2026 dissolution of the Grants, DAB, and M&amp;M Councils and the Jan 2026 Retro Funding pause, Optimism has no unified live USD treasury dashboard (tracking <code>~19.3K ETH</code>, <code>546.9M OP</code> SEF, and <code>14.39M OP</code> buybacks separately) and no active milestone-delivery tracker <span class="taxonomy-badge tag-g">[G]</span> (checked <code>gov.optimism.io</code> &amp; <code>vote.optimism.io</code> on <code>2026-12-02</code> · <a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">Year 4 Budget Update</a>).
+          </li>
+          <li>
+            <strong>Base's exit exposed &gt;70% Superchain revshare concentration:</strong> Base (<code>~3,765 ETH</code> in 2025) exited OP Stack revshare on Feb 18, 2026, forfeiting its unvested <code>~118M OP</code> grant and converting to an OP Enterprise customer whose revenues sit outside the 2026 OP buyback pool <span class="taxonomy-badge tag-f">[F]</span> (<a href="https://gov.optimism.io/t/base-the-superchain-and-governance-questions-that-merit-answers/10612" target="_blank" rel="noopener noreferrer">Base Governance Q&amp;A</a>).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1. Verified Baseline Metrics -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">01 · Empirical Baseline Snapshot</span>
+        <h2 class="section-title">Verified Baseline Metrics</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          Unified live USD treasury dashboard not established [G] (checked <code>vote.optimism.io</code> and <code>gov.optimism.io</code> on <code>2026-12-02</code>; <code>vote.optimism.io/info</code> returned route error). Primary forum reports track ~19.3K ETH sequencer treasury, 14.39M OP bought back (755.265 ETH), 777.6M OP Retro Funding preserved, 105.4M OP Governance Fund available, and 546.9M OP Strategic Ecosystem Fund as of Aug 2026.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Metric</th><th>Verified Value</th><th>Evidence</th><th>Scope &amp; Reference Date</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Treasury / Active AUM</strong></td>
+                <td><code>Not established [G]</code> (unified USD); <code>~19.3K ETH</code> + <code>546.9M OP</code> SEF + <code>777.6M OP</code> Retro</td>
+                <td><span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span></td>
+                <td>Split across Aug–Nov 2026 forum disclosures (checked <code>vote.optimism.io</code> &amp; <code>gov.optimism.io</code> on <code>2026-12-02</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>Votable Supply &amp; Quorum</strong></td>
+                <td><code>56.80M OP</code> delegated (<code>1.32%</code>); <code>16,540,389 OP</code> quorum (<code>30%</code> of <code>~55.13M OP</code> active votable supply)</td>
+                <td><span class="taxonomy-badge tag-m" title="[M] Measurement">[M] Measurement</span></td>
+                <td>Live Agora (<a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>, <code>2026-12-02</code>); down 43.1% vs Aug 2025</td>
+              </tr>
+              <tr>
+                <td><strong>Budget Cycle</strong></td>
+                <td><code>12 months</code> (annual budget outlook; 2-week voting cycles)</td>
+                <td><span class="taxonomy-badge tag-f" title="[F] Verified fact">[F] Verified fact</span></td>
+                <td>Operating Manual v2.1.0 &amp; Collective Year 4/5 Budget Outlook</td>
+              </tr>
+              <tr>
+                <td><strong>Annual Burn Rate</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span></td>
+                <td>Checked <code>gov.optimism.io</code> &amp; <code>vote.optimism.io</code> on <code>2026-12-02</code>: no unified live USD/OP burn ledger post-council dissolution</td>
+              </tr>
+              <tr>
+                <td><strong>Milestone Verification Rate</strong></td>
+                <td><code>Not established [G]</code></td>
+                <td><span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span></td>
+                <td>M&amp;M Council dissolved Jul 2026; checked <code>vote.optimism.io</code> on <code>2026-12-02</code>: no active post-dissolution delivery tracker</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Top Structural Bottlenecks -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · Structural Diagnosis</span>
+          <h2 class="section-title">Primary-Source Bottlenecks</h2>
+        </div>
+      </div>
+      <div class="bottlenecks-grid">
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C6 — Consensus</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C6-I1</span>
+              <span class="taxonomy-badge tag-i" title="[I] Interpretation">[I] Interpretation</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            56.80M OP (1.32% of 4.295B total supply) is delegated on Agora, while 30% of active votable supply (~55.13M OP denominator) sets quorum at 16,540,389 OP (down 43.1% from 29.05M OP in Aug 2025) [M]. Top 10 delegates hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of quorum), 3 active delegates (17.04M OP) exceed quorum, and 7.85M OP in the Top 10 sits at 0–10% participation [M]—which likely contributed to 2 consecutive quorum failures on the Oct–Nov 2026 Security Council overhaul [I].
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>
+          </div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-G1</span>
+              <span class="taxonomy-badge tag-g" title="[G] Evidence gap">[G] Evidence gap</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            After dissolving the Milestones &amp; Metrics Council, Grants Council, and DAB in July 2026 and pausing Retro Funding in Jan 2026, Optimism has no unified live USD treasury dashboard (OP reserves, ~19.3K ETH, buybacks, and 546.9M OP Strategic Ecosystem Fund are split across forum posts) and no active public milestone-delivery tracker.
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/collective-year-4-budget-update...</a>
+          </div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C10 — Change</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C10-O1</span>
+              <span class="taxonomy-badge tag-o" title="[O] Researcher observation">[O] Researcher observation</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Rapid 2026 institutional contraction (pausing Citizens' House, Retro Funding, and Seasons; dissolving 4 councils/boards; pivoting to OP Enterprise) lacked pre-set post-dissolution closeout baselines, while Base's Feb 2026 exit exposed &gt;70% Superchain revshare concentration (~3,765 ETH in 2025) and routed OP Enterprise revenues outside the 2026 buyback program.
+          </p>
+          <div class="bottleneck-source">
+            <span>Source:</span>
+            <a href="https://gov.optimism.io/t/base-the-superchain-and-governance-questions-that-merit-answers/10612" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/base-the-superchain-and-governance-questions...</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Full C1-C10 Findings -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · Canonical 10C Baseline</span>
+          <h2 class="section-title">Full C1–C10 Findings</h2>
+        </div>
+      </div>
+      <div class="c-explorer-grid">
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C1 — Calendar</span> <span aria-hidden="true">·</span> <span class="meta-pill">Temporal</span></div>
+          <p class="c-explorer-summary">Discontinued Seasons and Reflection Periods in Jun 2026 in favor of uninterrupted 2-week Voting Cycles, with 1-week veto fast-tracks for Maintenance and Protocol Upgrades.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol &amp; Governance Clock</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Operating Manual v2.1.0 (Oct 22, 2026) specifies 2-week Voting Cycles (Thursday 19:00 GMT to Wednesday 19:00 GMT: 1w review + 1w voting/veto; ~6d onchain vote + ~8d timelock on Agora). Live Agora banner reads "Currently in Voting Cycle #62 · Ends on December 10" (exact calendar hour not printed on Agora).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Election Cadences</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Retro Funding paused &gt;=12 months (Jan 8, 2026); Seasons ended (Jun 3, 2026); Security Council shifted from 12-month Cohort A/B elections to 24-month Lead elections + individual vetoes (Oct 22, 2026).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Overlapping Windows &amp; Slippage</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Eliminated H1 2026 Season 9 vs. cycle overlaps on Jun 3; SC Cohort B vote was re-run (Jun 2026) and SC overhaul repeated 3 times after 2 quorum failures (Oct 30–Nov 19, 2026).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Emergency / Fast-Track Exceptions</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Maintenance &amp; Protocol/Governor Upgrades fast-track past the 1w review period straight to 1w optimistic veto (6 Maintenance/Upgrade proposals in Sep–Nov 2026).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C2 — Community</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Unicameral Token House (56.80M OP delegated, 1.32% of supply) alongside OP Labs, Foundation, 14-member Security Council, and 4 govNERDs; Citizens' House and 4 councils paused/dissolved in 2026.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Users &amp; Holders</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">4.295B OP total supply with only 56.80M OP (1.32%) delegated on Agora; end-users, apps, and chains lost formal voting representation when Citizens' House (formerly up to 1,000 Passport/World ID users, &gt;=100 apps, &gt;=15 chains) was paused Jun 3, 2026.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Builders &amp; Infrastructure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">OP Labs (PBC core engineering), Agora (vote.optimism.io), Open Source Observer (OSO: 80+ contributors), OP Enterprise customers (Kraken Ink, Sony Soneium, Korean banks), and Immunefi security researchers.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Governance &amp; Institutions</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Token House delegates, Optimism Foundation, 14-member Security Council (13 signers + 1 Lead), and govNERDs (1 Lead + 3 Core). Dissolved/paused in 2026: Citizens' House, Budget Board, Grants Council, DAB, M&amp;M Council, and supNERDs/numbaNERDs/techNERDs.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Grassroots &amp; Ecosystem Growth</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Agora omits total delegate count and numeric proposal voter counts [G]; following supNERDs/numbaNERDs deprecation (Jan 8, 2026), grassroots ambassador and regional community structures are not established in primary governance reports [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C3 — Compete</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Open grant and public-goods channels contracted sharply (Retro Funding paused &gt;=12m; Grants Council dissolved), concentrating proposal access in Top-100 delegates and Foundation-led OP Enterprise.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Program Lifecycle</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Retro Funding (S7/S8 OSO/OpenRank impact weighting) paused &gt;=12 months (Jan 8, 2026; 777.6M OP preserved); Budget Board (Feb 5), Grants Council, DAB, and M&amp;M Council (Jul 2026) dissolved; 546.9M OP unspent User Airdrop re-designated as Strategic Ecosystem Fund (Aug 2026).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Entry Barriers vs. Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Permissionless proposals require 4 Top-100 delegate approvals; govNERDs (4 seats) required prior attestations. Top 10 delegates hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of 16.54M quorum); sole SC Lead nominee alisha.eth previously served as Lead. Post-dissolution grant concentration % is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Demonstrated vs. Theoretical Capability</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Live: permissionless fault proofs, Stage 1 OP Mainnet, 50% revshare buybacks, and OP Enterprise SLAs. Paused/Unused: Citizens' House dynamic veto modules and Retro Funding algorithmic voting.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C4 — Compare</span> <span aria-hidden="true">·</span> <span class="meta-pill">Method</span></div>
+          <p class="c-explorer-summary">Tracks internal YoY OP commitments (~150M Year 4 vs. 229.92M Year 3), but Superchain headline stats (54 chains, $22.2B TVS) mask Base's exit and OP Enterprise revenue exclusion from buybacks.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Peer Comparators &amp; Baselines</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Year 4 Budget Update compares Year 4 (~150M OP) vs. Year 3 (229.92M OP), and OP Stack Overview tracks L2/L3 tx share (66.8%). External cross-chain governance benchmarks are not established in primary docs [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Normalized Denominators &amp; Structural Caveats</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">OP token budgets use OP (% of 4.295B supply), while sequencer/enterprise metrics use ETH and USD ($22.2B TVS, $227M app revenue). Structurally, OP Labs (PBC) and Foundation operate alongside a Token House-only DAO.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">What Headlines Conceal</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Headline Superchain stats (66.8% L2/L3 tx share, 54 chains, 908M monthly txs) aggregate Base and self-operated chains, concealing that Base (&gt;70% of 2025 revshare, ~3,765 ETH) exited OP Stack revshare and OP Enterprise revenues sit outside the 2026 OP buyback pool.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C5 — Contract</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">2,618,206,919 OP split between 1,455.42M OP Genesis/Private Allocations and 1,162.79M OP DAO &amp; Ecosystem Commitments, plus 1,676.76M OP uncommitted/preserved, ~19.3K ETH sequencer treasury, and 14.39M OP bought back, with no unified live USD treasury dashboard or milestone tracker [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Approved vs. Disbursed Spend</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">As of Aug 6, 2026 (<a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">Year 4 Budget Update</a>), the 2,618,206,919 OP (61.0% of 4.295B supply) total splits into Genesis/Private Allocations of 1,455.42M OP (Investors 735.86M + Early Core Contributors 719.56M) vs. DAO &amp; Ecosystem Commitments of 1,162.79M OP (Ecosystem Fund 685.70M, Airdrops 269.11M, Governance Fund 126.58M, Retro Funding 81.40M). Remaining 1,676.76M OP is uncommitted/preserved (777.6M Retro preserved, 546.9M unspent Airdrop re-designated Aug 23 to Strategic Ecosystem Fund, 105.4M Gov Fund available, ~156.1M Ecosystem Fund, ~90.8M Contributors; separate ceilings: 4.2M OP S8–9 DAO Op Budget, 5.04M OP base S10–11 SC budget). Sequencer treasury holds ~19.3K ETH (+218 ETH prior yield); 4 buyback tranches spent 755.265 ETH -&gt; 14,389,381 OP.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Milestone Escrow &amp; Delays</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Prior to Jul 2026 dissolution, M&amp;M Council used a 5-of-7 Safe with &lt;3 working-day SLA [F]; post-Jul 2026 milestone-gated escrow % and median approval-to-payment days are not established [G], and no unified live USD treasury dashboard exists [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Delivery Verification &amp; Clawbacks</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Operating Manual v2.1.0 includes 20% veto CoC Violation, 51% Rep Removal, and 76% Director Removal; Base forfeited the unvested portion of its ~118M OP (2.75% supply) 2023 grant upon Feb 18, 2026 exit [F]. Post-dissolution public delivery verification % is not established [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C6 — Consensus</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Quorum shrank 43.1% to 16.54M OP (1.32% supply delegated), allowing just 3 active delegates (17.04M OP) to clear quorum while 7.85M OP of Top-10 power sits inactive, causing 2 SC quorum failures.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Formal Authority &amp; Quorum Rules</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Unicameral Token House quorum = 30% of active votable OP supply (~55.13M OP active votable denominator -&gt; 16,540,389 OP quorum, distinct from 56.80M OP headline delegated supply; down 43.1% from 29.05M OP in Aug 2025). 13 proposal types: 51% approval, 76% (Director Removal/Inflation), 20% optimistic veto; SC uses 75% Safe (13 signers + 1 Lead) (<a href="https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md" target="_blank" rel="noopener noreferrer">Operating Manual</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Voting-Power Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Top 10 hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of 16.54M OP quorum); just 3 active delegates (testinprod-io.eth 8.53M, op.evabeylin.eth 4.44M, delegate.l2beat.eth 4.06M = 17.04M OP) exceed quorum, while 7.85M OP in Top 10 sits at 0%–10% participation (<a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">Agora Delegates</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Vote Deliberation &amp; Failed Votes</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Permissionless proposals require [Draft] forum approval from 4 Top-100 delegates [F]. Inactive Top-10 VP likely contributed to 2 consecutive quorum failures (14.79M and 13.32M vs. 16.54M) on the SC overhaul before passing on the 3rd vote (24.14M OP, Nov 19, 2026) [I] (<a href="https://gov.optimism.io/t/proposed-security-council-changes-members-proposed-by-lead-and-subject-to-token-house-veto/10921" target="_blank" rel="noopener noreferrer">Forum</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C7 — Collaborate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Strong technical collaboration via Upgrade 22 (OP Mainnet + Unichain shared ETHLockbox) and OP Enterprise SLAs, contrasted with Base's Feb 2026 fork and the dissolution of 4 internal councils.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Coalitions &amp; Partnerships</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Upgrade 22 (op-contracts/v10.0.0) unites OP Mainnet and Unichain in a shared ETHLockbox/DisputeGameFactory/AnchorStateRegistry with kona-sp1 ZK proofs. OP Enterprise runs live/PoC deployments with Kraken (Ink), Sony (Soneium), Toss/KOMSCO, KB Securities/Securitize, DB Securities, and Dunamu (GIWA).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Shared Reusable Infrastructure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Multi-party shared infra includes OP Stack, Open Source Observer (&gt;100TB, 12+ providers, 1,000+ models, 80+ contributors), OP Atlas, and Agora (vote.optimism.io).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Splits &amp; Exits</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Base exited the OP Stack to base/base on Feb 18, 2026 (requiring a new Standard Rollup exit clause in Nov 2026, PR #74) and converted to an OP Enterprise customer; 4 internal governance councils/boards were dissolved in 2026.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C8 — Communication</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">5 core governance platforms with 1w review + 1w vote notices and transparent SC/Base/Immunefi disclosures, but <code>vote.optimism.io/info</code> returns a route error and feedback-closure rates are not established [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Primary Channels &amp; Authority</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Records span <code>vote.optimism.io</code> (Agora), <code>gov.optimism.io</code>, <code>github.com/ethereum-optimism/OPerating-manual</code>, <code>docs.optimism.io</code>, and <code>optimism.io/blog</code>. However, <code>vote.optimism.io/info</code> returns "Route not supported for namespace" and no unified USD treasury ledger exists [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Vote Rationales &amp; Feedback Closure</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Proposals move [Draft] (4 Top-100 approvals) -&gt; [Final] Agora vote -&gt; 1w veto appeals, with Foundation Q&amp;A threads on Base and Buybacks; exact % of proposals with documented closure responses is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Disclosures &amp; Fragmentation</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">2026 disclosures include Jun 2026 SC Cohort B vote re-run and mslipper -&gt; Alex Soto replacement, Base unvested OP forfeiture, SC KYC/KYB + &lt;=1 member per entity cap, and Immunefi ($2.9M paid, 2d median resolution).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C9 — Compensate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Pivoted from token emissions (0 OP Retro/Airdrops forecast in Year 5) to revenue-backed buybacks and ETH yield; SC and govNERDs are OP-paid while general delegates and OSO contributors are unpaid.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Public Treasury-Funded</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Security Council S10–11 base budget = 5,040,000 OP/yr (14 seats × 30,000 OP/mo × 12; adding the recommended 1.5x Lead supplement [+15,000 OP/mo] brings the annualized total to 5,220,000 OP/yr) (<a href="https://gov.optimism.io/t/optimism-security-council-operating-budget-for-seasons-10-and-11/10749" target="_blank" rel="noopener noreferrer">SC Budget</a>); govNERDs S8/S9 = 65K OP/season (20K Lead + 15K × 3 Core); Immunefi max = $2,000,042 USDC (KYC required).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Foundation / Private-Funded</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">OP Labs (PBC) and Optimism Foundation staff/enterprise SLA operations are Foundation/privately funded (exact internal compensation not established [G]).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol-Native / Market Yield</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">50% Superchain revenue OP buybacks (755.265 ETH -&gt; 14.39M OP; pauses if &lt;$200K/mo) and ~19.3K ETH sequencer treasury staking/options (5–10% APY target; +218 ETH prior staking yield).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Unpaid / Volunteer-Dependent</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">General Token House delegates are unpaid at protocol level; OSO relies on 80+ contributors and prior Retro Funding (now paused &gt;=12m). Exact volunteer hours are not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Renewal &amp; COI Safeguards</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Year 5 forecasts 0 OP Retro / 0 OP Airdrops and 10M OP Gov Fund; SC enforces KYC/KYB screening and &lt;=1 member per entity cap.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C10 — Change</span> <span aria-hidden="true">·</span> <span class="meta-pill">Integrative</span></div>
+          <p class="c-explorer-summary">Pivoted from bicameral, multi-council public-goods governance to a streamlined Token House + Foundation/OP Enterprise model, absorbing Base's exit while quorum contraction remains unresolved.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Historical Evolution</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">OP Mainnet multisig (2021) -&gt; Bicameral Collective Seasons 1–8 &amp; RetroPGF (2022–25) -&gt; 2026 contraction: Citizens' House &amp; Retro Funding paused, 4 councils dissolved, 546.9M OP SEF created, 50% revshare buybacks &amp; OP Enterprise launched.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Implementation Baselines</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Buybacks set &lt;$200K/mo pause trigger; Sequencer ETH capped options at 2/3 treasury (~12.7K ETH) targeting 5–10% APY; S8–9 DAO Op Budget set 4.2M OP ceiling. Council dissolutions lacked pre-set post-dissolution verification KPIs [O].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Memory &amp; Unresolved Bottlenecks</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Agora archives DEFEATED proposals [F]. Unresolved: 43.1% quorum drop (29.05M -&gt; 16.54M OP, 30% of ~55.13M active votable OP) accompanying 2 SC quorum failures [I], missing unified USD treasury/delivery tracker (not established [G]), and OP Enterprise revenues sitting outside buybacks [F].</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Verified Time-Series & Historical Evolution -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">04 · Verified Time-Series &amp; Evolution</span>
+        <h2 class="section-title">Quarterly &amp; Multi-Year Data + Historical Timeline</h2>
+
+        <h3 class="subsection-title">Annual Commitments &amp; Active Quorum (Yearly Series · OP)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Milestone</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2024 (Year 3)</code></td><td>2024-12-31</td><td><code>229.92M OP</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Year 3 OP commitments (229.92M OP)</td></tr>
+              <tr><td><code>2025 (Aug Quorum)</code></td><td>2025-08-01</td><td><code>29.05M OP</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Aug 2025 active quorum (29,048,440 OP)</td></tr>
+              <tr><td><code>2026 (Year 4)</code></td><td>2026-08-06</td><td><code>150.00M OP</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Year 4 new OP commitments (~150M OP)</td></tr>
+              <tr><td><code>2026 (Dec Quorum)</code></td><td>2026-12-02</td><td><code>16.54M OP</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Dec 2026 active quorum (16,540,389 OP; Q4 2025–Q3 2026 quorum snapshots [G])</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Historical Evolution Timeline (2021 – Dec 2026)</h3>
+        <p class="section-subtitle" style="margin-bottom: 10px;">
+          <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>What Was Tried</th><th>Outcome / Failure</th><th>Structural Change</th><th>Tag &amp; Source</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><code>2021-12-16</code><br /><span class="meta-pill">5Y</span></td>
+                <td>Removed the deployment allowlist on OP Mainnet (following its Jan 2021 soft launch) under Optimism PBC multisig governance prior to the OP token.</td>
+                <td>Opened permissionless EVM-equivalent rollup deployment while governance and sequencer control remained centralized.</td>
+                <td>Laid the network foundation for the Optimism Collective and Token House launch in 2022.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md" target="_blank" rel="noopener noreferrer">Manual</a></td>
+              </tr>
+              <tr>
+                <td><code>2022-05-31</code><br /><span class="meta-pill">5Y</span></td>
+                <td>Launched the Optimism Collective, OP token, and Token House governance alongside Operating Manual v1.</td>
+                <td>Early Season 1–2 token grants suffered from inconsistent tracking and short-term incentive farming.</td>
+                <td>Introduced dedicated Governance Seasons, Grants Council, and structured delegate voting cycles.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md" target="_blank" rel="noopener noreferrer">Manual</a></td>
+              </tr>
+              <tr>
+                <td><code>2023-02-01</code><br /><span class="meta-pill">5Y</span></td>
+                <td>Activated the bicameral Citizens' House, RetroPGF Round 2 (10M OP), and Base's 2023 ~118M OP Superchain grant alongside OP Stack / Bedrock.</td>
+                <td>Low Citizens' House participation and subjective badgeholder voting persisted alongside heavy council overhead.</td>
+                <td>Codified bicameral checks and expanded Retro Funding into a multi-round public goods program.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://optimism.io/blog/retro-funding-2025" target="_blank" rel="noopener noreferrer">Blog</a></td>
+              </tr>
+              <tr>
+                <td><code>2024-05-01</code><br /><span class="meta-pill">3Y</span></td>
+                <td>Ran Seasons 5–6 with Budget Board, Grants Council, DAB, M&amp;M Council, and Retro Funding Rounds 4–6; Year 3 committed 229.92M OP.</td>
+                <td>High Year 3 OP emissions (229.92M OP) and council coordination overhead persisted alongside 29.05M OP quorum (Aug 2025).</td>
+                <td>Retro Funding transitioned to OSO/OpenRank impact weighting; Year 4 trimmed new commitments to ~150M OP.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-02-18</code><br /><span class="meta-pill">1Y</span></td>
+                <td>Season 9 launched (Jan 29) while pausing Retro Funding &gt;=12 months (Jan 8); Budget Board dissolved (Feb 5); 50% Superchain revenue OP buyback initiated.</td>
+                <td>Base (&gt;70% of Superchain revshare, ~3,765 ETH in 2025) exited OP Stack to base/base on Feb 18, 2026, forfeiting its unvested ~118M OP (2.75% supply) grant.</td>
+                <td>Base converted to an OP Enterprise customer (revenues routed outside the 2026 OP buyback pool); Standard Rollup exit clause drafted.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://gov.optimism.io/t/base-the-superchain-and-governance-questions-that-merit-answers/10612" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-07-15</code><br /><span class="meta-pill">1Y</span></td>
+                <td>Governance Update #12 (Jun 3/9) paused the Citizens' House indefinitely and ended Seasons; Grants Council, DAB, and M&amp;M Council were dissolved (Jul 2026).</td>
+                <td>Dissolutions left no active public post-dissolution grant delivery tracker or unified live USD treasury dashboard across OP and ~19.3K ETH.</td>
+                <td>546.9M OP unspent User Airdrop re-designated as Strategic Ecosystem Fund (Aug 2026); 777.6M OP Retro Funding preserved; 2-week uninterrupted Voting Cycles adopted.</td>
+                <td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://gov.optimism.io/t/governance-update-12/10697" target="_blank" rel="noopener noreferrer">Forum</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-09-20</code><br /><span class="meta-pill">QoQ</span></td>
+                <td>Executed 4 OP buyback tranches (755.265 ETH -&gt; 14,389,381 OP), renewed ~19.3K ETH sequencer treasury, and onboarded OP Enterprise customers (Kraken Ink, Sony Soneium, Korean banks).</td>
+                <td>Superchain headline stats (54 chains, $22.2B TVS) mask that OP Enterprise revenues flow to the Foundation outside the Token House buyback pool.</td>
+                <td>Pivoted from token emissions (Year 5 forecast: 0 OP Retro / 0 OP Airdrops) toward revenue-backed buybacks and Foundation-hosted enterprise SLAs.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://optimism.io/blog/op-enterprise-2026-customers-milestones" target="_blank" rel="noopener noreferrer">Blog</a></td>
+              </tr>
+              <tr>
+                <td><code>2026-12-02</code><br /><span class="meta-pill">YTD</span></td>
+                <td>Operating Manual v2.1.0 (Oct 22) codified unicameral Token House governance; Security Council Lead-nomination overhaul (24m Lead + 20% veto) put to vote; Upgrade 22 (Lagoon/ZK) published.</td>
+                <td>Votable OP supply fell to 56.80M OP (1.32% of 4.295B), shrinking quorum 43.1% to 16.54M OP (30% of ~55.13M active votable supply); SC overhaul failed quorum twice (14.79M, 13.32M) before passing Nov 19 (24.14M).</td>
+                <td>Just 3 active delegates (17.04M OP) now exceed quorum while 7.85M OP in Top 10 sits at 0–10% participation; Agora banner lists Cycle #62 ending Dec 10, 2026.</td>
+                <td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">Agora</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Primary Sources & Citation -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">05 · Primary Sources &amp; Citation</span>
+        <h2 class="section-title">Verified Primary Sources (26)</h2>
+        <ul class="sources-list" style="margin-bottom: 20px;">
+          <li><a href="https://github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md" target="_blank" rel="noopener noreferrer">github.com/ethereum-optimism/OPerating-manual/blob/main/manual.md</a></li>
+          <li><a href="https://github.com/ethereum-optimism/OPerating-manual/blob/main/Milestones%20and%20Metrics%20Council%20Charter%20v0.1.md" target="_blank" rel="noopener noreferrer">OPerating-manual/Milestones and Metrics Council Charter v0.1.md</a></li>
+          <li><a href="https://github.com/ethereum-optimism/Retro-Funding/blob/main/docs/s7-devtooling.md" target="_blank" rel="noopener noreferrer">Retro-Funding/docs/s7-devtooling.md</a></li>
+          <li><a href="https://github.com/ethereum-optimism/ecosystem-contributions/issues/282" target="_blank" rel="noopener noreferrer">ecosystem-contributions/issues/282</a></li>
+          <li><a href="https://vote.optimism.io/" target="_blank" rel="noopener noreferrer">vote.optimism.io</a></li>
+          <li><a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a></li>
+          <li><a href="https://optimism.io/blog/season-9-from-experiment-to-organization" target="_blank" rel="noopener noreferrer">optimism.io/blog/season-9-from-experiment-to-organization</a></li>
+          <li><a href="https://optimism.io/blog/governance-in-season-8-the-next-phase" target="_blank" rel="noopener noreferrer">optimism.io/blog/governance-in-season-8-the-next-phase</a></li>
+          <li><a href="https://optimism.io/blog/op-token-buybacks" target="_blank" rel="noopener noreferrer">optimism.io/blog/op-token-buybacks</a></li>
+          <li><a href="https://optimism.io/blog/optimism-governance-sequencer-enterprise-facts" target="_blank" rel="noopener noreferrer">optimism.io/blog/optimism-governance-sequencer-enterprise-facts</a></li>
+          <li><a href="https://optimism.io/blog/op-enterprise-2026-customers-milestones" target="_blank" rel="noopener noreferrer">optimism.io/blog/op-enterprise-2026-customers-milestones</a></li>
+          <li><a href="https://optimism.io/blog/op-stack-ecosystem-overview-2026" target="_blank" rel="noopener noreferrer">optimism.io/blog/op-stack-ecosystem-overview-2026</a></li>
+          <li><a href="https://optimism.io/blog/retro-funding-2025" target="_blank" rel="noopener noreferrer">optimism.io/blog/retro-funding-2025</a></li>
+          <li><a href="https://docs.optimism.io/notices/upgrade-22" target="_blank" rel="noopener noreferrer">docs.optimism.io/notices/upgrade-22</a></li>
+          <li><a href="https://gov.optimism.io/t/governance-update-12/10697" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/governance-update-12/10697</a></li>
+          <li><a href="https://gov.optimism.io/t/operating-manual-update-proposal/10735" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/operating-manual-update-proposal/10735</a></li>
+          <li><a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/collective-year-4-budget-update...</a></li>
+          <li><a href="https://gov.optimism.io/t/re-designating-the-user-airdrop-allocation-as-the-strategic-ecosystem-fund/10797" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/re-designating-the-user-airdrop...</a></li>
+          <li><a href="https://gov.optimism.io/t/sequencer-eth-management-12-month-renewal-and-treasury-optimization/10736" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/sequencer-eth-management...</a></li>
+          <li><a href="https://gov.optimism.io/t/proposal-to-align-the-op-token-with-superchain-success/10527" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/proposal-to-align-the-op-token...</a></li>
+          <li><a href="https://gov.optimism.io/t/buyback-communication-thread/10588" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/buyback-communication-thread/10588</a></li>
+          <li><a href="https://gov.optimism.io/t/optimism-security-council-operating-budget-for-seasons-10-and-11/10749" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/optimism-security-council-operating-budget...</a></li>
+          <li><a href="https://gov.optimism.io/t/proposed-security-council-changes-members-proposed-by-lead-and-subject-to-token-house-veto/10921" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/proposed-security-council-changes...</a></li>
+          <li><a href="https://gov.optimism.io/t/security-council-lead-election/10991" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/security-council-lead-election/10991</a></li>
+          <li><a href="https://gov.optimism.io/t/base-the-superchain-and-governance-questions-that-merit-answers/10612" target="_blank" rel="noopener noreferrer">gov.optimism.io/t/base-the-superchain-and-governance-questions...</a></li>
+          <li><a href="https://immunefi.com/bug-bounty/optimism/information/" target="_blank" rel="noopener noreferrer">immunefi.com/bug-bounty/optimism/information/</a></li>
+        </ul>
+
+        <div class="citation-box">
+          <strong>Suggested Citation:</strong>
+          <code>Solanki, Vaibhav (2026). "Optimism — 10C Governance Diagnostic (Snapshot: 2026-12-02)." 10C Research. https://10cresearch.vercel.app/chains/optimism</code>
+        </div>
+        <div class="hero-actions" style="margin-top: 16px;">
+          <a class="btn-primary" href="/?chain=optimism#diagnostics">Open Interactive Dashboard</a>
+          <a class="btn-secondary" href="/trust">Read Methodology &amp; Corrections Policy</a>
+          <a class="btn-secondary" href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2 class="section-title">Frequently Asked Questions (Public Evidence)</h2>
+      <p class="section-subtitle">Grounded strictly in snapshot 2026-12-02 primary sources recorded in <a href="/data/protocols.json">protocols.json</a>.</p>
+      <div class="faq-list">
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How much OP is in Genesis/Private allocations (1.455B OP) vs. DAO/Ecosystem commitments (1.163B OP), and how is spend trending?</h3>
+          <p class="faq-answer">As of Aug 6, 2026 (<a href="https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796" target="_blank" rel="noopener noreferrer">Collective Year 4 Budget Update</a>), <strong>2,618,206,919 OP</strong> (61.0% of 4.295B supply) splits into <strong>Genesis/Private Allocations of 1,455.42M OP</strong> (Investors 735.86M + Early Core Contributors 719.56M) vs. <strong>DAO &amp; Ecosystem Commitments of 1,162.79M OP</strong> (Ecosystem Fund 685.70M, Airdrops 269.11M, Gov Fund 126.58M, Retro Funding 81.40M), while <strong>1,676.76M OP</strong> remained uncommitted/preserved (777.6M OP Retro preserved, 546.9M OP unspent Airdrop re-designated Aug 23 to Strategic Ecosystem Fund, 105.4M OP Gov Fund available) <span class="taxonomy-badge tag-m">[M]</span>. Year 4 committed <strong>~150M OP</strong> vs. <strong>229.92M OP</strong> in Year 3 <span class="taxonomy-badge tag-m">[M]</span>; the sequencer ETH treasury holds ~19.3K ETH and 4 buyback tranches spent 755.265 ETH for 14,389,381 OP <span class="taxonomy-badge tag-m">[M]</span>. Unified live USD treasury total is <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How concentrated is Optimism Token House quorum and delegate voting power?</h3>
+          <p class="faq-answer">Only <strong>56.80M OP (1.32%)</strong> of 4.295B supply is delegated on <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>, while 30% of active votable supply (~55.13M OP denominator) sets Token House quorum at <strong>16,540,389 OP</strong>—down 43.1% from 29,048,440 OP in Aug 2025 <span class="taxonomy-badge tag-m">[M]</span>. Top 10 delegates hold <strong>32.86M OP</strong> (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of quorum), <strong>3</strong> active delegates hold <strong>17.04M OP</strong> (exceeding quorum), and <strong>7.85M OP</strong> in Top 10 sits at 0%–10% participation alongside 2 Security Council overhaul quorum failures prior to passing Nov 19, 2026 <span class="taxonomy-badge tag-m">[M]</span> <span class="taxonomy-badge tag-i">[I]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">What is the biggest documented [G] Evidence Gap or structural bottleneck in Optimism?</h3>
+          <p class="faq-answer">Following the Citizens' House pause (Jun 3, 2026), Retro Funding &ge;12m pause (Jan 8, 2026), and dissolution of Budget Board (Feb 5), Grants Council, DAB, and M&amp;M Council (Jul 2026), Optimism has no unified live USD treasury dashboard, no active public post-dissolution milestone-delivery tracker (<strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>), and <code>vote.optimism.io/info</code> returns a route error (checked <code>vote.optimism.io</code> &amp; <code>gov.optimism.io</code> on 2026-12-02) <span class="taxonomy-badge tag-g">[G]</span>. Meanwhile, Base (~3,765 ETH in 2025, &gt;70% Superchain revenue share) exited on Feb 18, 2026, forfeiting unvested ~118M OP <span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-m">[M]</span>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/">Home</a>
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem('10c-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', initial);
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const syncBtn = (t) => {
+        const icon = btn.querySelector('.theme-icon');
+        const label = btn.querySelector('.theme-label');
+        if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+        if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+        btn.setAttribute('aria-pressed', String(t === 'dark'));
+      };
+      syncBtn(initial);
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('10c-theme', next);
+        syncBtn(next);
+      });
+    })();
+  </script>
+</body>
+</html>

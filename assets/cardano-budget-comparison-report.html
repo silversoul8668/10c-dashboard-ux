@@ -1,0 +1,364 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardano Treasury Budget Comparison, 2025 and 2026 — Full Report</title>
+  <style>
+    :root {
+      --bg: #f8fafc; --surface: #ffffff; --surface-subtle: #f1f5f9;
+      --border: #e2e8f0; --ink: #0f172a; --ink-sec: #334155; --ink-muted: #64748b;
+      --accent: #1d4ed8; --warn-bg: #fffbeb; --warn-ink: #b45309; --warn-border: #fde68a;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120; --surface: #111827; --surface-subtle: #1e293b;
+      --border: #1f2937; --ink: #f1f5f9; --ink-sec: #cbd5e1; --ink-muted: #94a3b8;
+      --accent: #60a5fa; --warn-bg: #29200e; --warn-ink: #fcd34d; --warn-border: #78350f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0; background: var(--bg); color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px; line-height: 1.65;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20; background: var(--surface);
+      border-bottom: 1px solid var(--border); padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .back-link, .theme-btn, .pdf-link {
+      font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 6px;
+      border: 1px solid var(--border); background: var(--surface-subtle); color: var(--ink);
+      text-decoration: none; cursor: pointer;
+    }
+    .pdf-link { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .container { max-width: 960px; margin: 32px auto; padding: 0 24px 64px; }
+    .disclaimer {
+      display: inline-block; margin-bottom: 16px; padding: 6px 12px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; background: var(--warn-bg); color: var(--warn-ink);
+      border: 1px solid var(--warn-border);
+    }
+    .report-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 36px 40px;
+    }
+    h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.25; }
+    h2 { margin: 32px 0 12px; font-size: 21px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin: 24px 0 10px; font-size: 17px; }
+    h4 { margin: 18px 0 8px; font-size: 15px; color: var(--ink-sec); }
+    p { margin: 0 0 14px; color: var(--ink-sec); }
+    .bullet-item { padding-left: 14px; }
+    .table-wrap { overflow-x: auto; margin: 18px 0 24px; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--surface-subtle); color: var(--ink); font-weight: 700; }
+    td { color: var(--ink-sec); }
+    tr:last-child td { border-bottom: none; }
+    @media (max-width: 640px) { .report-card { padding: 22px 18px; } }
+  </style>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="back-link" href="../index.html">&larr; Back to 10C Dashboard</a>
+      <a class="pdf-link" href="Cardano%20Treasury%20Budget%20Comparison.pdf" target="_blank" rel="noopener noreferrer">View Summary Slides (PDF)</a>
+    </div>
+    <button id="theme-btn" class="theme-btn" type="button">Toggle Light / Dark</button>
+  </header>
+  <main class="container">
+    <span class="disclaimer">Applied Case Work &amp; Independent Analysis — separate from the chain-agnostic 10C Research Framework</span>
+    <article class="report-card">
+<h1>Cardano Treasury Budget Comparison, 2025 and 2026</h1>
+<p>Nov 14, 2026 &#183; @g</p>
+<p>Approved treasury spending grew 32%, from ₳347.0M in 2025 to ₳457.4M in 2026, and more than half of each year is repeat work. Figures cover enacted treasury withdrawals only, in ADA, with data to 27 Nov 2026.</p>
+<h3>Summary</h3>
+<div class='table-wrap'><table>
+<tr><th>Measure</th><th>2025</th><th>2026</th></tr>
+<tr><td>Enacted lines</td><td>40</td><td>30</td></tr>
+<tr><td>Approved (₳)</td><td>347,031,507</td><td>457,395,629</td></tr>
+<tr><td>Net change limit (₳)</td><td>350M</td><td>350M, raised to 500M on 2 Jul 2026</td></tr>
+<tr><td>Share of limit used</td><td>99%</td><td>91% of ₳500M</td></tr>
+<tr><td>Repeat work (₳)</td><td>236.8M continued in 2026 (68%)</td><td>256.1M repeats 2025 (56%)</td></tr>
+<tr><td>CAPEX / OPEX share</td><td>89% / 11%</td><td>68% / 32%</td></tr>
+<tr><td>Largest line</td><td>IO core development, ₳96.8M</td><td>Cardano PRIME, ₳120M</td></tr>
+<tr><td>Median first payout unlock</td><td>11 Aug 2025</td><td>29 Sep 2026</td></tr>
+<tr><td>Signalled, not yet enacted</td><td>none</td><td>about ₳174M (Orion and DeFi Liquidity)</td></tr>
+</table></div>
+<p class='bullet-item'>&bull; DeFi and liquidity doubled its share (24% to 42%) while micro-grants fell from ₳81.5M to zero.</p>
+<p class='bullet-item'>&bull; Core and maintenance lines that repeat grew 49%, from ₳153.9M to ₳229.8M.</p>
+<p class='bullet-item'>&bull; Flat repeat renewals plus signalled funds would bring 2027 requests to about ₳421M, above a ₳350M limit.</p>
+<h3>The four-tag format</h3>
+<p>Every budget line carries four tags, and three of them are filled for all 70 enacted lines; the fiscal regime tag is empty because no source holds treasury balance or inflow.</p>
+<div class='table-wrap'><table>
+<tr><th>Tag</th><th>Values used</th><th>Coverage</th><th>Source of the tag</th></tr>
+<tr><td>1. Fiscal regime</td><td>none yet</td><td>Not in the data</td><td>Needs treasury balance and revenue by epoch</td></tr>
+<tr><td>2. Type</td><td>CAPEX, OPEX, REVEX</td><td>70 of 70; no REVEX line yet</td><td>Assigned line by line from each proposal</td></tr>
+<tr><td>3. Domain and cluster</td><td>6 of 7 domains, 10 clusters</td><td>70 of 70</td><td>Framework domains, clusters assigned by scope</td></tr>
+<tr><td>4. Instrument</td><td>Grant, grant with incentives, direct loan, equity-style fund</td><td>70 of 70</td><td>Read from each proposal</td></tr>
+</table></div>
+<p>Domains: 1 Real-World Business and Industry, 2 Web3 Liquidity and DeFi Engines, 3 Core Protocol and Infra Transit, 4 Industry Showcases and Marketing, 5 Civic Capacity and Governance, 6 MVP Micro-Grant Engine, 7 Sovereign Contingency Reserve (no spending in either year).</p>
+<h3>Budget by domain and cluster</h3>
+<p>DeFi and core protocol took 91% of 2026, and micro-grants (domain 6) disappeared. Amounts are approved ADA.</p>
+<div class='table-wrap'><table>
+<tr><th>Domain</th><th>2025 (₳)</th><th>2026 (₳)</th><th>Change (₳)</th><th>Change</th><th>Share 2025</th><th>Share 2026</th></tr>
+<tr><td>1. Real-World Business and Industry</td><td>0</td><td>10,000,000</td><td>+10,000,000</td><td>new</td><td>0.0%</td><td>2.2%</td></tr>
+<tr><td>2. Web3 Liquidity and DeFi Engines</td><td>82,126,000</td><td>193,800,000</td><td>+111,674,000</td><td>+136%</td><td>23.7%</td><td>42.4%</td></tr>
+<tr><td>3. Core Protocol and Infra Transit</td><td>153,464,227</td><td>223,698,879</td><td>+70,234,652</td><td>+46%</td><td>44.2%</td><td>48.9%</td></tr>
+<tr><td>4. Industry Showcases and Marketing</td><td>12,889,500</td><td>3,303,750</td><td>-9,585,750</td><td>-74%</td><td>3.7%</td><td>0.7%</td></tr>
+<tr><td>5. Civic Capacity and Governance</td><td>17,092,780</td><td>26,593,000</td><td>+9,500,220</td><td>+56%</td><td>4.9%</td><td>5.8%</td></tr>
+<tr><td>6. MVP Micro-Grant Engine</td><td>81,459,000</td><td>0</td><td>-81,459,000</td><td>-100%</td><td>23.5%</td><td>0.0%</td></tr>
+<tr><td>7. Sovereign Contingency Reserve</td><td>0</td><td>0</td><td>0</td><td>n/a</td><td>0.0%</td><td>0.0%</td></tr>
+<tr><td>Total</td><td>347,031,507</td><td>457,395,629</td><td>+110,364,122</td><td>+32%</td><td>100%</td><td>100%</td></tr>
+</table></div>
+<h4>Clusters inside each domain</h4>
+<div class='table-wrap'><table>
+<tr><th>Domain and cluster</th><th>2025 (₳)</th><th>2026 (₳)</th><th>Change (₳)</th></tr>
+<tr><td>1-D Professional, legal and enterprise services</td><td>0</td><td>10,000,000</td><td>+10,000,000</td></tr>
+<tr><td>2-B Decentralised lending and capital velocity</td><td>82,126,000</td><td>193,800,000</td><td>+111,674,000</td></tr>
+<tr><td>3-A Zero-knowledge and privacy rails</td><td>3,427,443</td><td>0</td><td>-3,427,443</td></tr>
+<tr><td>3-B Throughput scaling and ledger performance</td><td>96,817,080</td><td>61,606,160</td><td>-35,210,920</td></tr>
+<tr><td>3-C Transit relays and resilient infrastructure</td><td>2,778,571</td><td>17,042,000</td><td>+14,263,429</td></tr>
+<tr><td>3-X Tooling, maintenance and research</td><td>50,441,133</td><td>145,050,719</td><td>+94,609,586</td></tr>
+<tr><td>4-C Web3 summits and ecosystem branding</td><td>12,889,500</td><td>3,303,750</td><td>-9,585,750</td></tr>
+<tr><td>5-A DRep empowerment and fiscal analytics</td><td>592,780</td><td>0</td><td>-592,780</td></tr>
+<tr><td>5-X Governance operations</td><td>16,500,000</td><td>26,593,000</td><td>+10,093,000</td></tr>
+<tr><td>6-A Builder funding</td><td>81,459,000</td><td>0</td><td>-81,459,000</td></tr>
+</table></div>
+<p>Cluster 3-X (tooling, maintenance and research) nearly tripled, from ₳50.4M to ₳145.1M, and is the largest single cluster in 2026 after DeFi. Clusters 3-X and 5-X have no framework cluster of their own, so they are labelled X.</p>
+<h3>Budget by type and instrument</h3>
+<p>OPEX more than tripled to ₳146.7M while CAPEX stayed near ₳310M, and grants fell from 99% to 63% of spending as incentives and a fund appeared.</p>
+<div class='table-wrap'><table>
+<tr><th>Type</th><th>2025 (₳)</th><th>2026 (₳)</th><th>Change (₳)</th><th>Share 2025</th><th>Share 2026</th></tr>
+<tr><td>CAPEX</td><td>307,473,800</td><td>310,728,714</td><td>+3,254,914</td><td>88.6%</td><td>67.9%</td></tr>
+<tr><td>OPEX</td><td>39,557,707</td><td>146,666,915</td><td>+107,109,208</td><td>11.4%</td><td>32.1%</td></tr>
+<tr><td>REVEX</td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0%</td></tr>
+<tr><td>Total</td><td>347,031,507</td><td>457,395,629</td><td>+110,364,122</td><td>100%</td><td>100%</td></tr>
+</table></div>
+<div class='table-wrap'><table>
+<tr><th>Instrument</th><th>2025 (₳)</th><th>2026 (₳)</th><th>Share 2025</th><th>Share 2026</th></tr>
+<tr><td>Grant</td><td>342,031,507</td><td>287,395,629</td><td>98.6%</td><td>62.8%</td></tr>
+<tr><td>Grant with incentives (PRIME)</td><td>0</td><td>120,000,000</td><td>0%</td><td>26.2%</td></tr>
+<tr><td>Equity-style fund (Orion)</td><td>0</td><td>50,000,000</td><td>0%</td><td>10.9%</td></tr>
+<tr><td>Direct loan (Snek)</td><td>5,000,000</td><td>0</td><td>1.4%</td><td>0%</td></tr>
+<tr><td>Total</td><td>347,031,507</td><td>457,395,629</td><td>100%</td><td>100%</td></tr>
+</table></div>
+<p>Lines structured to return money to the treasury total ₳5.0M in 2025 (the Snek loan—an active loan, not repaid) and ₳50.8M in 2026 (Orion ₳50M, DeFi ₳0.8M). Orion repays capital first, then 80% of profit; DeFi sends 15% of revenue back monthly. None is typed REVEX yet, and the type split above is my assignment from each proposal.</p>
+<h3>Repeat work</h3>
+<p>Work with a 2026 successor was 68% of 2025 spending, and the repeat lines grew 8% overall while core and maintenance lines grew 49%. Pairing is by vendor and product and is my reading, not an official mapping.</p>
+<div class='table-wrap'><table>
+<tr><th>Repeat line</th><th>Domain</th><th>2025 (₳)</th><th>2026 (₳)</th><th>Change</th></tr>
+<tr><td>IO core and development (7 successor lines)</td><td>3</td><td>96,817,080</td><td>136,610,871</td><td>+41%</td></tr>
+<tr><td>IO Research</td><td>3</td><td>26,840,000</td><td>32,916,000</td><td>+23%</td></tr>
+<tr><td>Tweag core infrastructure</td><td>3</td><td>11,070,323</td><td>18,263,496</td><td>+65%</td></tr>
+<tr><td>Intersect organisation to governance coordination</td><td>5</td><td>15,750,000</td><td>25,400,000</td><td>+61%</td></tr>
+<tr><td>Amaru</td><td>3</td><td>1,500,000</td><td>10,142,000</td><td>+576%</td></tr>
+<tr><td>Eternl</td><td>3</td><td>583,000</td><td>2,350,000</td><td>+303%</td></tr>
+<tr><td>Hardware wallets</td><td>3</td><td>424,800</td><td>1,310,960</td><td>+209%</td></tr>
+<tr><td>MLabs Plutarch</td><td>3</td><td>243,478</td><td>1,162,746</td><td>+378%</td></tr>
+<tr><td>TxPipe Pallas, UTxO RPC, Dolos (three lines)</td><td>3</td><td>662,742</td><td>1,622,250</td><td>+145%</td></tr>
+<tr><td>Critical Integrations</td><td>2</td><td>70,000,000</td><td>23,000,000</td><td>-67%</td></tr>
+<tr><td>Events and showcases</td><td>4</td><td>12,889,500</td><td>3,303,750</td><td>-74%</td></tr>
+<tr><td>Total repeat lines</td><td></td><td>236,780,923</td><td>256,082,073</td><td>+8%</td></tr>
+</table></div>
+<p>IO core and development is the 2025 line (₳96.8M) set against seven 2026 lines: Consensus, Upgrades, Plutus performance, Hydra, Maintenance, Developer Experience and High Assurance.</p>
+<h4>New in 2026 and not continued from 2025</h4>
+<div class='table-wrap'><table>
+<tr><th>Group</th><th>Lines</th><th>Amount (₳)</th></tr>
+<tr><td>New in 2026</td><td>PRIME 120M, Orion 50M, 5am.earth 10M, Dingo 6.9M, Pebble 4.6M, Mithril 3.8M, Se7en 1.8M, Tx3 1.7M, Technical Steering Committee 1.2M, DeFi withdrawal 1 0.8M, Oura 0.5M</td><td>201,313,556</td></tr>
+<tr><td>Not continued from 2025</td><td>Catalyst 2025 69.5M, Builder DAO 12M, Open Source Committee 5.9M, Snek loan 5M, stablecoin support 4M, exchange listing 3.1M, Midgard 2.2M, Blockfrost 1.3M, zkFold 1.2M, smaller tooling lines 6.2M</td><td>110,250,584</td></tr>
+</table></div>
+<p>PRIME and Orion together are ₳170M, 37% of 2026 spending.</p>
+<h3>Payout timing and vote strength</h3>
+<p>Payouts start about two months after enactment (median 63 days) and run about nine months (median 272 days). Unlock dates are the Sundae schedule, not proof of payment.</p>
+<div class='table-wrap'><table>
+<tr><th>Measure</th><th>2025 (43 contracts)</th><th>2026 (24 contracts)</th></tr>
+<tr><td>First unlock, earliest</td><td>31 Jul 2025</td><td>30 Jun 2026</td></tr>
+<tr><td>First unlock, mean</td><td>1 Oct 2025</td><td>20 Sep 2026</td></tr>
+<tr><td>First unlock, median</td><td>11 Aug 2025</td><td>29 Sep 2026</td></tr>
+<tr><td>First unlock, latest</td><td>28 Feb 2027</td><td>15 Dec 2026</td></tr>
+<tr><td>Last unlock, earliest</td><td>29 Sep 2025</td><td>30 Dec 2026</td></tr>
+<tr><td>Last unlock, mean</td><td>3 Jul 2026</td><td>4 Jul 2027</td></tr>
+<tr><td>Last unlock, median</td><td>29 Jul 2026</td><td>29 Jul 2027</td></tr>
+<tr><td>Last unlock, latest</td><td>29 Aug 2027</td><td>29 Mar 2028</td></tr>
+<tr><td>Span first to last, mean / median</td><td>275 / 273 days</td><td>287 / 272 days</td></tr>
+<tr><td>Span, shortest / longest</td><td>0 / 616 days</td><td>91 / 583 days</td></tr>
+<tr><td>Budget-weighted first unlock</td><td>9 Sep 2025</td><td>not computed</td></tr>
+<tr><td>Budget-weighted last unlock</td><td>12 Apr 2026</td><td>not computed</td></tr>
+<tr><td>Submitted to enacted, mean / median</td><td>about 25 days (batch)</td><td>34 / 35 days (28 actions)</td></tr>
+<tr><td>Enacted to first unlock, mean / median</td><td>not per project</td><td>78 / 63 days (23 contracts)</td></tr>
+<tr><td>Enacted to last unlock, mean / median</td><td>not per project</td><td>365 / 366 days</td></tr>
+</table></div>
+<p>For 2025 I hold only first and last unlock dates, and enactment as a band (7 to 22 Aug 2025). The 2026 enactment dates come from each action page; the IO Plutus performance date is assumed (29 May) and the hardware wallet date is unknown.</p>
+<h4>Vote strength on 2026 withdrawals</h4>
+<div class='table-wrap'><table>
+<tr><th>Measure</th><th>DRep yes</th></tr>
+<tr><td>Mean / median (28 actions)</td><td>74.1% / 72.0%</td></tr>
+<tr><td>Lowest</td><td>67.9% (IO Developer Experience)</td></tr>
+<tr><td>Highest</td><td>88.0% (IO Consensus Initiative)</td></tr>
+<tr><td>Net change limit, first action, 9 Jan 2026</td><td>61.4%</td></tr>
+<tr><td>Net change limit raised to 500M, 2 Jul 2026</td><td>62.4%</td></tr>
+</table></div>
+<p>Treasury withdrawals need 67% of DRep stake and a Constitutional Committee majority. The limit actions are info actions, which pass at more than 50% and always end as Expired.</p>
+<h3>Overlap check, May to July 2026</h3>
+<p>Only IO overlapped, for about a month, and I see no sign of the same period paid twice. The open test is whether the last 2025 IO milestones cover the same weeks as the 2026 kickoffs.</p>
+<div class='table-wrap'><table>
+<tr><th>Vendor</th><th>2025 contract ended</th><th>2026 enacted</th><th>2026 first unlock</th><th>Overlap</th></tr>
+<tr><td>IO core and development</td><td>30–31 Jul 2026 (four parts, ₳61.1M); 30 Sep (₳11.5M); 30 Oct (₳24.2M)</td><td>29 May 2026</td><td>30 Jun to 2 Jul 2026</td><td>Yes, Jul to Oct 2026</td></tr>
+<tr><td>Intersect organisation</td><td>29 May 2026</td><td>28 Jul 2026</td><td>29 Sep 2026</td><td>No, 4-month gap</td></tr>
+<tr><td>MLabs</td><td>29 Jun 2026</td><td>28 Jul 2026</td><td>30 Nov 2026</td><td>No, 5-month gap</td></tr>
+<tr><td>Hardware wallets</td><td>29 Jun 2026</td><td>not seen</td><td>30 Oct 2026</td><td>No, 4-month gap</td></tr>
+<tr><td>Eternl</td><td>29 Aug 2026</td><td>23 Jul 2026</td><td>not listed in the timeline</td><td>Funding committed 5 weeks before the old contract ended</td></tr>
+<tr><td>TxPipe (Pallas, UTxO RPC, Dolos)</td><td>29 Aug 2026</td><td>23 Jul 2026</td><td>30 Nov 2026</td><td>No unlock overlap</td></tr>
+</table></div>
+<p>Kickoff payments withdrawn on 30 Jun to 2 Jul 2026 were ₳6.3M plus 1.5M in USDCx across the IO contracts. The 2026 contracts pay up front, which moves IO cash about a month earlier.</p>
+<p>Limit of this check: for 2025 I hold first and last unlock dates, not each milestone’s amount or the period it covers.</p>
+<h3>Signalled commitments</h3>
+<p>DReps have enacted ₳50.8M in Orion and DeFi Liquidity and signalled about ₳174M more, for a maximum exposure of about ₳225M. Only the first step of each is binding; every later step needs a new DRep vote.</p>
+<div class='table-wrap'><table>
+<tr><th>Item</th><th>Status</th><th>Amount (₳)</th><th>Timing</th><th>Notes</th></tr>
+<tr><td>Orion tranche 1</td><td>Enacted 9 Apr 2026</td><td>50,000,000</td><td>Year 1 (2026)</td><td>First of three tranches</td></tr>
+<tr><td>Orion tranche 2</td><td>Signalled</td><td>up to 85,000,000</td><td>about Apr 2027 (plan year 2)</td><td>New vote needed</td></tr>
+<tr><td>Orion tranche 3</td><td>Signalled</td><td>40,000,000 after the cap</td><td>about Apr 2029 (plan year 4)</td><td>Plan says up to 85M; cap leaves 40M</td></tr>
+<tr><td>Orion term</td><td>Enacted plan</td><td>cap 175,000,000</td><td>to about Apr 2032 (438 epochs)</td><td>Two optional one-year extensions to Apr 2034</td></tr>
+<tr><td>DeFi Liquidity budget</td><td>Info action 16 Sep 2025</td><td>50,000,000</td><td>12-month budget period</td><td>No money moved by this action</td></tr>
+<tr><td>DeFi withdrawal 1</td><td>Enacted 14 Apr 2026</td><td>800,000</td><td>6-month delivery to about Oct 2026</td><td>Legal vehicle, audit, contract setup</td></tr>
+<tr><td>DeFi withdrawal 2</td><td>Signalled, none seen</td><td>about 49,200,000</td><td>scenario window Oct 2026 to Apr 2027</td><td>Returns 15% of revenue to treasury monthly</td></tr>
+</table></div>
+<p>The Orion plan’s own tranches (50 + 85 + 85) add to ₳220M against its ₳175M aggregate cap. Orion returns capital first, then 80% of profit. The 2026–27 limit window ends about 3 Jul 2027, so tranches after that need a window that does not exist yet.</p>
+<h3>Expected requests in 2027</h3>
+<p>If renewals repeat and the signalled funds proceed, 2027 requests would total about ₳421M to ₳526M, above a ₳350M limit in every case and above ₳500M if core costs grow as fast as last year. This is an illustration built from the 2025 to 2026 pattern, not a forecast, and DReps have approved nothing for 2027.</p>
+<div class='table-wrap'><table>
+<tr><th>Expected item</th><th>Domain</th><th>Type</th><th>Instrument</th><th>Likely timing</th><th>Flat (₳)</th><th>At 8% growth (₳)</th><th>Core +49% (₳)</th></tr>
+<tr><td>Core, tooling and maintenance renewals</td><td>3</td><td>CAPEX and OPEX</td><td>Grant</td><td>Contracts end 29 May to 29 Aug 2027; renew Apr to Jul</td><td>204,378,323</td><td>221,038,181</td><td>305,136,836</td></tr>
+<tr><td>New lines allowance</td><td>3</td><td>CAPEX and OPEX</td><td>Grant</td><td>Through the year</td><td>30,520,000</td><td>30,520,000</td><td>30,520,000</td></tr>
+<tr><td>Intersect governance operations renewal</td><td>5</td><td>OPEX</td><td>Grant</td><td>Contract ends about Jul 2027</td><td>25,400,000</td><td>27,470,476</td><td>27,470,476</td></tr>
+<tr><td>Critical Integrations year 3</td><td>2</td><td>OPEX</td><td>Grant</td><td>12-month budget ends about mid-2027</td><td>23,000,000</td><td>24,874,840</td><td>24,874,840</td></tr>
+<tr><td>Orion tranche 2</td><td>2</td><td>CAPEX</td><td>Equity-style fund</td><td>about Apr 2027</td><td>85,000,000</td><td>85,000,000</td><td>85,000,000</td></tr>
+<tr><td>DeFi Liquidity withdrawal 2</td><td>2</td><td>CAPEX</td><td>Grant</td><td>Oct 2026 to Apr 2027 window</td><td>49,200,000</td><td>49,200,000</td><td>49,200,000</td></tr>
+<tr><td>Events and showcases</td><td>4</td><td>OPEX</td><td>Grant</td><td>Event cycle 2027</td><td>3,303,750</td><td>3,573,055</td><td>3,573,055</td></tr>
+<tr><td>Total</td><td></td><td></td><td></td><td></td><td>420,802,073</td><td>441,676,552</td><td>525,775,207</td></tr>
+<tr><td>Share of ₳350M limit</td><td></td><td></td><td></td><td></td><td>120%</td><td>126%</td><td>150%</td></tr>
+<tr><td>Share of ₳500M limit</td><td></td><td></td><td></td><td></td><td>84%</td><td>88%</td><td>105%</td></tr>
+</table></div>
+<p>By domain, the flat case is 56% core (domain 3), 37% DeFi (domain 2), 6% civic (domain 5) and under 1% events (domain 4). Orion tranche 3 (about ₳40M, 2029) is outside these totals. The new lines allowance is the ₳30.5M of 2026 new lines excluding PRIME, Orion and DeFi.</p>
+<h3>Limit pace and headroom</h3>
+<p>The ₳500M limit covers epochs 613 to 713, 101 epochs or about 505 days (13 Feb 2026 to about 3 Jul 2027), so it is a limit per window, not per year. Spread over a year it is about ₳362M. Enacted withdrawals of ₳457.4M in the first 287 days run at about ₳582M a year, so the limit is used 61% faster than an even spread. ₳42.6M of headroom remains for the last 218 days, while the renewals in the 2027 outlook fall due April to July 2027. A 22M copper-reserve request failed on 15 Nov 2026, so the headroom did not change. Any comparison of 2027 requests with a limit should use a window of the same length. For the fiscal regime tag, ada pots at epoch 670 (25 Nov 2026) shows a treasury of ₳1.434B, a treasury cut of ₳3.52M an epoch (about ₳257M a year) and fees of ₳46,664 in the previous epoch. Over the last 150 epochs the treasury fell ₳158.49M (−9.95%), from a high of ₳1.82B at epoch 574 to a low of ₳1.34B at epoch 650, which implies about ₳340M a year paid out. The workbook sheet &#39;Fiscal regime&#39; holds these inputs and the runway calculation.</p>
+<h3>Gaps, assumptions and decisions to agree</h3>
+<p>Four decisions would make the format comparable across budgets, and six data gaps limit the figures above.</p>
+<div class='table-wrap'><table>
+<tr><th>Decision</th><th>What is needed</th><th>Why</th></tr>
+<tr><td>1. Regime data</td><td>A source for treasury balance and revenue by epoch</td><td>The fiscal regime tag is empty</td></tr>
+<tr><td>2. REVEX rule</td><td>Decide whether the 2025 loan, Orion and DeFi returns are typed REVEX when they flow back</td><td>No line is REVEX today</td></tr>
+<tr><td>3. Repeat pairing</td><td>Confirm which 2026 lines continue which 2025 lines, starting with IO</td><td>The 68% and 56% repeat shares rest on my pairing</td></tr>
+<tr><td>4. 2027 window</td><td>Size the next limit against renewals due April to July 2027</td><td>Flat renewals plus signalled funds reach about ₳421M</td></tr>
+</table></div>
+<div class='table-wrap'><table>
+<tr><th>Data gap</th><th>Effect</th><th>Next data needed</th></tr>
+<tr><td>IO Plutus performance (₳11.88M) and hardware wallet maintenance (₳1.31M) vote pages not seen</td><td>₳13.2M of 2026 lines without vote data; enactment dates assumed or blank</td><td>The two governance action pages</td></tr>
+<tr><td>Intersect batch outputs #0 and #2 and IO batch output #4 not seen</td><td>Possible unseen withdrawals</td><td>Pages for those outputs</td></tr>
+<tr><td>DeFi withdrawal 2 not seen</td><td>About ₳49.2M signalled, timing a scenario</td><td>The action page if submitted</td></tr>
+<tr><td>2025 milestone amounts and periods</td><td>Cannot test the IO overlap precisely</td><td>Sundae milestone detail for 2025 IO contracts</td></tr>
+<tr><td>2025 Critical Integrations (₳70M) and Tweag (₳11.07M) delivery pages</td><td>No delivery schedule for ₳81M</td><td>Sundae pages</td></tr>
+<tr><td>Page dates differ by one day from the budget sheet for Hydra, Se7en, Pebble and Orion</td><td>Minor</td><td>Use page dates</td></tr>
+</table></div>
+<p>Conflict flag: Eternl is a ₳2.35M vendor and sits on the oversight committee of the 2026 treasury contract. Intersect is filer, administrator and recipient of its own ₳25.4M, with a 3% administration fee.</p>
+<p>Prices assumed in proposals differ (0.16 to 0.30 USD per ADA), so ADA amounts are not comparable in dollar terms across lines.</p>
+<h3>Appendix: all tagged lines</h3>
+<p>Every enacted line carries its domain (the digit after D), cluster (the letter), type and instrument. The fiscal regime tag is empty for all lines.</p>
+<h4>2026 lines (30, ₳457,395,629)</h4>
+<div class='table-wrap'><table>
+<tr><th>Line ID</th><th>Line</th><th>Type</th><th>Instrument</th><th>Approved (₳)</th><th>Repeat status</th></tr>
+<tr><td>D1-D01</td><td>5am.earth trust layer (Vision 2030 KPIs)</td><td>CAPEX</td><td>Grant</td><td>10,000,000</td><td>New in 2026</td></tr>
+<tr><td>D2-B01</td><td>AlphaGrowth: Cardano PRIME</td><td>CAPEX</td><td>Grant + incentives</td><td>120,000,000</td><td>New in 2026</td></tr>
+<tr><td>D2-B02</td><td>Draper Dragon Orion Fund</td><td>CAPEX</td><td>Fund (equity-style)</td><td>50,000,000</td><td>New in 2026</td></tr>
+<tr><td>D2-B03</td><td>Critical Integrations V2</td><td>OPEX</td><td>Grant</td><td>23,000,000</td><td>Repeat of 2025</td></tr>
+<tr><td>D2-B04</td><td>DeFi Liquidity Budget, withdrawal 1</td><td>CAPEX</td><td>Grant</td><td>800,000</td><td>New in 2026</td></tr>
+<tr><td>D3-B01</td><td>IO: Consensus Initiative (Leios)</td><td>CAPEX</td><td>Grant</td><td>27,714,342</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-B02</td><td>IO: Cardano Upgrades</td><td>CAPEX</td><td>Grant</td><td>13,103,039</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-B03</td><td>IO and VacuumLabs: Plutus performance</td><td>CAPEX</td><td>Grant</td><td>11,877,575</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-B04</td><td>IO: Hydra</td><td>CAPEX</td><td>Grant</td><td>5,100,781</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-B05</td><td>Mithril protocol</td><td>CAPEX</td><td>Grant</td><td>3,810,423</td><td>New in 2026</td></tr>
+<tr><td>D3-C01</td><td>Amaru (Rust node) 2026</td><td>CAPEX</td><td>Grant</td><td>10,142,000</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-C02</td><td>Dingo (Go block producer)</td><td>CAPEX</td><td>Grant</td><td>6,900,000</td><td>New in 2026</td></tr>
+<tr><td>D3-X01</td><td>IO and Ensurable: Cardano maintenance</td><td>OPEX</td><td>Grant</td><td>62,134,630</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X02</td><td>IO Research: Cardano Vision 2026</td><td>CAPEX</td><td>Grant</td><td>32,916,000</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X03</td><td>Pebble and TypeScript core maintenance</td><td>OPEX</td><td>Grant</td><td>4,600,000</td><td>New in 2026</td></tr>
+<tr><td>D3-X04</td><td>IO: Developer Experience</td><td>CAPEX</td><td>Grant</td><td>3,601,926</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X05</td><td>Eternl sustainability v2</td><td>OPEX</td><td>Grant</td><td>2,350,000</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X06</td><td>Se7en Labs: Daedalus wallet</td><td>OPEX</td><td>Grant</td><td>1,785,333</td><td>New in 2026</td></tr>
+<tr><td>D3-X07</td><td>TxPipe: Tx3 API layer</td><td>CAPEX</td><td>Grant</td><td>1,684,050</td><td>New in 2026</td></tr>
+<tr><td>D3-X08</td><td>Hardware wallet maintenance 2026</td><td>OPEX</td><td>Grant</td><td>1,310,960</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X09</td><td>MLabs Plutarch maintenance 2026</td><td>OPEX</td><td>Grant</td><td>1,162,746</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X10</td><td>TxPipe: Oura</td><td>OPEX</td><td>Grant</td><td>540,750</td><td>New in 2026</td></tr>
+<tr><td>D3-X11</td><td>TxPipe: Pallas</td><td>OPEX</td><td>Grant</td><td>540,750</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X12</td><td>TxPipe: UTxO RPC</td><td>OPEX</td><td>Grant</td><td>540,750</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X13</td><td>TxPipe: Dolos</td><td>OPEX</td><td>Grant</td><td>540,750</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X14</td><td>IO: Cardano High Assurance (Blaster / Lean)</td><td>CAPEX</td><td>Grant</td><td>13,078,578</td><td>Repeat of 2025</td></tr>
+<tr><td>D3-X15</td><td>Tweag: Core Cardano infrastructure 2026-27</td><td>OPEX</td><td>Grant</td><td>18,263,496</td><td>Repeat of 2025</td></tr>
+<tr><td>D4-C01</td><td>TOKEN2049 Singapore 2026 sponsorship</td><td>OPEX</td><td>Grant</td><td>3,303,750</td><td>Repeat of 2025</td></tr>
+<tr><td>D5-X01</td><td>Intersect: governance coordination</td><td>OPEX</td><td>Grant</td><td>25,400,000</td><td>Repeat of 2025</td></tr>
+<tr><td>D5-X02</td><td>Intersect Technical Steering Committee</td><td>OPEX</td><td>Grant</td><td>1,193,000</td><td>New in 2026</td></tr>
+</table></div>
+<h4>2025 lines (40, ₳347,031,507)</h4>
+<div class='table-wrap'><table>
+<tr><th>Line ID</th><th>Line</th><th>Type</th><th>Instrument</th><th>Approved (₳)</th><th>Repeat status</th></tr>
+<tr><td>D2-B01</td><td>Critical Integrations Budget</td><td>CAPEX</td><td>Grant</td><td>70,000,000</td><td>Continued in 2026</td></tr>
+<tr><td>D2-B02</td><td>Loan to expand global listings (Snek)</td><td>CAPEX</td><td>Direct loan</td><td>5,000,000</td><td>Not continued</td></tr>
+<tr><td>D2-B03</td><td>Stablecoin and native asset support</td><td>CAPEX</td><td>Grant</td><td>4,000,000</td><td>Not continued</td></tr>
+<tr><td>D2-B04</td><td>Exchange listing and market making</td><td>CAPEX</td><td>Grant</td><td>3,126,000</td><td>Not continued</td></tr>
+<tr><td>D3-A01</td><td>Midgard optimistic rollups</td><td>CAPEX</td><td>Grant</td><td>2,162,096</td><td>Not continued</td></tr>
+<tr><td>D3-A02</td><td>zkFold ZK Rollup</td><td>CAPEX</td><td>Grant</td><td>1,161,000</td><td>Not continued</td></tr>
+<tr><td>D3-A03</td><td>MLabs elliptic-curve tooling</td><td>CAPEX</td><td>Grant</td><td>104,347</td><td>Not continued</td></tr>
+<tr><td>D3-B01</td><td>IO Engineering Core Development 2025</td><td>CAPEX</td><td>Grant</td><td>96,817,080</td><td>Continued in 2026</td></tr>
+<tr><td>D3-C01</td><td>Amaru (Rust node) 2025</td><td>CAPEX</td><td>Grant</td><td>1,500,000</td><td>Continued in 2026</td></tr>
+<tr><td>D3-C02</td><td>ZK Bridge (Intersect)</td><td>CAPEX</td><td>Grant</td><td>700,000</td><td>Not continued</td></tr>
+<tr><td>D3-C03</td><td>Gerolamo (TypeScript node)</td><td>CAPEX</td><td>Grant</td><td>578,571</td><td>Not continued</td></tr>
+<tr><td>D3-X01</td><td>IO Research: Cardano Vision</td><td>CAPEX</td><td>Grant</td><td>26,840,000</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X02</td><td>Tweag core budget projects</td><td>CAPEX</td><td>Grant</td><td>11,070,323</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X03</td><td>Open Source Committee paid open-source model</td><td>OPEX</td><td>Grant</td><td>5,885,000</td><td>Not continued</td></tr>
+<tr><td>D3-X04</td><td>Blockfrost platform</td><td>OPEX</td><td>Grant</td><td>1,300,000</td><td>Not continued</td></tr>
+<tr><td>D3-X05</td><td>Scalus dApp platform</td><td>CAPEX</td><td>Grant</td><td>657,692</td><td>Not continued</td></tr>
+<tr><td>D3-X06</td><td>Native Asset CDN</td><td>CAPEX</td><td>Grant</td><td>605,000</td><td>Not continued</td></tr>
+<tr><td>D3-X07</td><td>Web3 developer stack</td><td>CAPEX</td><td>Grant</td><td>600,000</td><td>Not continued</td></tr>
+<tr><td>D3-X08</td><td>Eternl maintenance</td><td>OPEX</td><td>Grant</td><td>583,000</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X09</td><td>Hardware wallets maintenance</td><td>OPEX</td><td>Grant</td><td>424,800</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X10</td><td>PyCardano</td><td>OPEX</td><td>Grant</td><td>314,800</td><td>Not continued</td></tr>
+<tr><td>D3-X11</td><td>Ledger app rewrite</td><td>CAPEX</td><td>Grant</td><td>300,000</td><td>Not continued</td></tr>
+<tr><td>D3-X12</td><td>Cexplorer explorer</td><td>OPEX</td><td>Grant</td><td>266,667</td><td>Not continued</td></tr>
+<tr><td>D3-X13</td><td>MLabs Plutarch maintenance</td><td>OPEX</td><td>Grant</td><td>243,478</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X14</td><td>Pallas Rust tooling</td><td>OPEX</td><td>Grant</td><td>220,914</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X15</td><td>UTxO RPC</td><td>OPEX</td><td>Grant</td><td>220,914</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X16</td><td>Dolos data node</td><td>OPEX</td><td>Grant</td><td>220,914</td><td>Continued in 2026</td></tr>
+<tr><td>D3-X17</td><td>AdaStat explorer</td><td>OPEX</td><td>Grant</td><td>212,000</td><td>Not continued</td></tr>
+<tr><td>D3-X18</td><td>OpShin Python contracts</td><td>CAPEX</td><td>Grant</td><td>199,911</td><td>Not continued</td></tr>
+<tr><td>D3-X19</td><td>Lucid Evolution maintenance</td><td>OPEX</td><td>Grant</td><td>130,903</td><td>Not continued</td></tr>
+<tr><td>D3-X20</td><td>BloxBean Java tools</td><td>OPEX</td><td>Grant</td><td>99,600</td><td>Not continued</td></tr>
+<tr><td>D3-X21</td><td>MLabs Cardano.nix</td><td>OPEX</td><td>Grant</td><td>45,217</td><td>Not continued</td></tr>
+<tr><td>D4-C01</td><td>Global events marketing</td><td>OPEX</td><td>Grant</td><td>6,000,000</td><td>Continued in 2026</td></tr>
+<tr><td>D4-C02</td><td>Cardano Summit 2025 and regional events</td><td>OPEX</td><td>Grant</td><td>6,000,000</td><td>Continued in 2026</td></tr>
+<tr><td>D4-C03</td><td>Pavilions at exhibitions</td><td>OPEX</td><td>Grant</td><td>889,500</td><td>Continued in 2026</td></tr>
+<tr><td>D5-A01</td><td>Beyond Minimum Viable Governance</td><td>CAPEX</td><td>Grant</td><td>592,780</td><td>Not continued</td></tr>
+<tr><td>D5-X01</td><td>Intersect member-based organisation</td><td>OPEX</td><td>Grant</td><td>15,750,000</td><td>Continued in 2026</td></tr>
+<tr><td>D5-X02</td><td>Product Committee: 2030 roadmap</td><td>OPEX</td><td>Grant</td><td>750,000</td><td>Not continued</td></tr>
+<tr><td>D6-A01</td><td>Catalyst 2025 (Input Output)</td><td>CAPEX</td><td>Grant</td><td>69,459,000</td><td>Not continued</td></tr>
+<tr><td>D6-A02</td><td>Cardano Builder DAO (Intersect)</td><td>CAPEX</td><td>Grant</td><td>12,000,000</td><td>Not continued</td></tr>
+</table></div>
+
+    </article>
+  </main>
+  <script>
+    const saved = localStorage.getItem('10c-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+    document.getElementById('theme-btn').addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('10c-theme', next);
+    });
+  </script>
+</body>
+</html>

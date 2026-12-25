@@ -1,0 +1,544 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardano Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research</title>
+  <meta name="description" content="Cardano public-evidence governance diagnostic (2025–2026): 1.434B ADA treasury, 457.40M ADA 2026 enacted spend (+31.8% YoY), Top 10 DReps at 58.31%, and Sundae escrow evidence gaps." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/chains/cardano" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="Cardano Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research" />
+  <meta property="og:description" content="Cardano public-evidence governance diagnostic (2025–2026): 1.434B ADA treasury, 457.40M ADA 2026 enacted spend (+31.8% YoY), Top 10 DReps at 58.31%, and Sundae escrow evidence gaps." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/chains/cardano" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="Cardano Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research" />
+  <meta name="twitter:description" content="Cardano public-evidence governance diagnostic (2025–2026): 1.434B ADA treasury, 457.40M ADA 2026 enacted spend (+31.8% YoY), Top 10 DReps at 58.31%, and Sundae escrow evidence gaps." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Report",
+        "name": "Cardano Treasury & Governance Diagnostic (2025-2026)",
+        "url": "https://10cresearch.vercel.app/chains/cardano",
+        "dateModified": "2026-12-07",
+        "description": "Independent public-evidence 10C governance diagnostic for Cardano as of snapshot 2026-12-02.",
+        "author": {
+          "@type": "Person",
+          "name": "Vaibhav Solanki"
+        },
+        "isBasedOn": {
+          "@type": "Dataset",
+          "name": "10C Cross-Chain Governance Diagnostics Dataset",
+          "url": "https://10cresearch.vercel.app/data/protocols.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How large is the Cardano Treasury and how is annual spend trending in 2025-2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At Epoch 670 (2026-11-25), Cardano Treasury held 1,433,845,939 ADA (1.434B ADA) receiving ~256.9M ADA/yr gross inflow (>98% from 5.98B ADA reserves plus ~3.4M ADA/yr fees) [M]. Single-year enacted Treasury Withdrawals rose +31.8% YoY from 347.03M ADA (40 lines) in 2025 to 457.40M ADA (30 lines) in 2026 (804.43M ADA two-year cumulative; 78.0% above annual inflow), implying ~200.5M ADA/yr net deficit and ~7.2 years Net-of-Inflow Runway (1,433.85M / 200.5M = 7.15 yrs; Gross Static Runway: ~3.13 years [1,433.85M / 457.40M]) [M] [I]. Primary source: https://gov.tools/api/network/metrics (2026-12-02)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How concentrated is Cardano DRep voting power and quorum under CIP-1694?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Live https://gov.tools/api/network/metrics (2026-12-02) records 1,046 registered DReps (256 active; 790 or 75.5% Inactive, including #3 Blockdaemon at 356.12M ADA) with 4,686,317,715 ADA delegated [M]. Top 5 DReps hold 1.755B ADA (37.45%) and Top 10 hold 2.733B ADA (58.31%), so 8-12 top active DReps can clear the 67% DRep + 5/7 Constitutional Committee Treasury Withdrawal threshold [F] [M] [I]. Under CIP-1694, InfoActions never enact on-chain and always transition to Expired at epoch close by design [F]."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the biggest documented [G] Evidence Gap or delivery bottleneck on Cardano?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Sundae Contracts 1 (45 projects, 263.9M ADA; https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619), 73 evidence items are missing, 12 projects are paused (32 milestones, 14.2M ADA paused), and 4 are overdue (max 315d delay) [M]. Contracts 2 ($205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx]; $158.1M withdrawn; 4.2M ADA paused Dec 2 snapshot [live 5.7M ADA]; 4 overdue) states no explicit on-screen ADA/USD rate [G], ~174M ADA of 2026 Orion/DeFi Liquidity sits outside Sundae tracking [M], 256.37M ADA (56% of 2026 spend) lacks isolated calendar-quarter assignment [G], and ecosystem-wide returned ADA plus overall verification % are not established [G]."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </a>
+
+      <div class="header-controls">
+        <nav class="static-nav" aria-label="Site Navigation">
+          <a class="nav-pill" href="/">Home</a>
+          <a class="nav-pill" href="/framework">10C Framework</a>
+          <a class="nav-pill" href="/chains/arbitrum">Arbitrum</a>
+          <a class="nav-pill" href="/chains/optimism">Optimism</a>
+          <a class="nav-pill" href="/chains/polkadot">Polkadot</a>
+          <a class="nav-pill active" href="/chains/cardano" aria-current="page">Cardano</a>
+          <a class="nav-pill" href="/chains/aave">Aave</a>
+          <a class="nav-pill" href="/trust">Method &amp; Trust</a>
+        </nav>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-block">
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <div class="chain-meta-strip">
+            <span class="meta-pill">Snapshot Date: 2026-12-02</span>
+            <span class="meta-pill">Period: 2026-01-01 → 2026-12-02 (Since Genesis + YTD)</span>
+            <span class="meta-pill">19 Verified Primary Sources</span>
+          </div>
+          <h1 class="page-title">Cardano — 10C Governance Diagnostic</h1>
+          <p class="hero-lead">
+            Independent, public-evidence institutional diagnostic across all 10 canonical 10C dimensions—tracing Cardano's 1.434B ADA Treasury, 457.40M ADA enacted 2026 withdrawals (+31.8% YoY vs. 2025 spend of 347.03M ADA; 78.0% above ~256.9M ADA/yr inflow), Sundae Contracts 1 &amp; 2 delivery gaps (73 missing evidence items), vendor concentration (91.26% Top 5 in Contracts 1), and CIP-1694 DRep activity (75.5% inactive).
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/?chain=cardano#diagnostics">Open Interactive Dashboard</a>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="panel-card key-findings-box">
+        <span class="section-eyebrow">Executive Summary · 30-Second Brief</span>
+        <h2 class="section-title">Executive Summary (3 Plain-English Key Findings)</h2>
+        <ul class="key-findings-list">
+          <li>
+            <strong>2026 spending outpaces gross inflow by ~200.5M ADA/yr (~7.2-year Net-of-Inflow Runway):</strong> 2026 single-year enacted withdrawals (<code>457.40M ADA</code>, +31.8% YoY vs <code>347.03M ADA</code> in 2025; 78.0% above <code>~256.9M ADA/yr</code> gross inflow [&gt;98% reserves + <code>~3.4M ADA/yr</code> fees]; two-year cumulative: <code>804.43M ADA</code>) against a <code>1,433.85M ADA</code> Treasury imply <code>~7.2 years</code> Net-of-Inflow Runway (<code>1,433.85M ÷ 200.5M = 7.15 yrs</code>; Gross Static Runway: <code>~3.13 years</code> at <code>1,433.85M ÷ 457.40M</code>) <span class="taxonomy-badge tag-m">[M]</span> (<a href="https://gov.tools/governance_actions" target="_blank" rel="noopener noreferrer">gov.tools</a>).
+          </li>
+          <li>
+            <strong>Smart-contract escrows show 73 missing-evidence items and ~174M ADA untracked:</strong> Live Sundae Contracts 1 flags <code>73</code> missing evidence items and <code>12</code> projects paused (<code>32</code> paused milestones, <code>₳14.2M</code> paused), while <code>~174M ADA</code> of 2026 Orion/DeFi Liquidity commitments sit outside Sundae tracking <span class="taxonomy-badge tag-m">[M]</span> (Snapshot <code>2026-12-02</code> · <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">Sundae Contracts 1</a>).
+          </li>
+          <li>
+            <strong>75.5% of registered DReps are Inactive; Top 10 hold 58.31% of voting power:</strong> Out of <code>1,046</code> registered DReps, <code>790</code> are Inactive (<code>75.5%</code>), while the Top 10 DReps hold <code>2.733B</code> of <code>4.686B ADA</code> delegated <span class="taxonomy-badge tag-m">[M]</span> (Snapshot <code>2026-12-02</code> · <a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">gov.tools/api/network/metrics</a>).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1. Verified Baseline Metrics -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">01 · Empirical Baseline Snapshot</span>
+        <h2 class="section-title">Verified Baseline Metrics</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          1,433,845,939 ADA at Epoch 670 (Nov 25, 2026; Cardanoscan live 403 on Dec 2, 2026); 457.40M ADA enacted in 2026 vs ~256.9M ADA/yr gross reserve-driven inflow (~3.4M ADA/yr fees); 256/1,046 (24.47%) DReps active with 4.686B ADA delegated.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Metric</th><th>Verified Value</th><th>Evidence</th><th>Scope &amp; Reference Date</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Treasury Balance</strong></td>
+                <td><code>1,433,845,939 ADA</code> (<code>1.43B ADA</code>)</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>Epoch 670 (<code>2026-11-25</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>2026 Enacted Annual Spend</strong></td>
+                <td><code>457,400,000 ADA</code> (<code>457.40M ADA</code>; +31.8% vs 2025 <code>347.03M ADA</code>)</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>30 enacted 2026 TreasuryWithdrawals (vs ~256.9M ADA/yr gross inflow)</td>
+              </tr>
+              <tr>
+                <td><strong>DRep Activity &amp; Delegation</strong></td>
+                <td><code>256 / 1,046</code> DReps active (<code>24.47%</code>); <code>4.686B ADA</code> delegated</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td><code>gov.tools/api/network/metrics</code> (<code>2026-12-02</code>); 790 DReps Inactive (75.5%)</td>
+              </tr>
+              <tr>
+                <td><strong>Budget Cycle</strong></td>
+                <td><code>12 months</code> (annual budget cycle; 101-epoch NCL window)</td>
+                <td><span class="taxonomy-badge tag-f">[F] Verified fact</span></td>
+                <td>5-day epochs (73/yr); 6-epoch (~30d) governance action lifetime</td>
+              </tr>
+              <tr>
+                <td><strong>Milestone Verification Rate</strong></td>
+                <td><code>Not established [G]</code> (aggregated % absent)</td>
+                <td><span class="taxonomy-badge tag-g">[G] Evidence gap</span></td>
+                <td>Checked <a href="https://treasury.sundae.fi/budgets" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets</a> on <code>2026-12-02</code>: Sundae C1 flags 73 missing evidence items; ~174M ADA sits outside Sundae tracking</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Top Structural Bottlenecks -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · Structural Diagnosis</span>
+          <h2 class="section-title">Primary-Source Bottlenecks</h2>
+        </div>
+      </div>
+      <div class="bottlenecks-grid">
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Live Sundae Contracts 1 (45 projects, ₳263.9M) flags 73 missing evidence items, 12 projects paused (32 paused milestones, ₳14.2M paused), and 4 overdue projects (max 315d delay), while Contracts 2 ($205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx]; $158.1M withdrawn; ₳4.2M ADA-denominated paused on Dec 2 snapshot [live: ₳5.7M]) already has 4 overdue and 8 paused items and ~174M ADA of 2026 Orion/DeFi Liquidity commitments sit outside Sundae tracking.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets/...</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C3 — Compete</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C3-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Top 5 vendor groups captured 91.26% (240.80M of 263.87M ADA) in 2025 Contracts 1 (Input Output group 49.53%), 55.99% of 2026's 457.40M ADA repeats 2025 lines, and Catalyst Fund15's pause dropped micro-grants from 81.46M ADA (2025) to 0 in 2026—while 2026 single-year spending (457.40M ADA, +31.8% YoY vs 2025) outpaces gross annual inflow (~256.9M ADA/yr) by ~200.5M ADA/yr (+78.0%).
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets/... (Contracts 1)</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C6 — Consensus</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C6-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            790 of 1,046 registered DReps (75.5%) are Inactive (including #3 DRep Blockdaemon at 356.12M ADA) and Top 10 DReps hold 58.31% (2.733B of 4.686B ADA), while the 2026–27 350M (61.48% DRep Yes) and 500M (62.36% DRep Yes, 5/7 CC) NCL Info Actions passed/ratified socially and constitutionally prior to scheduled Expired status (InfoActions never enact on-chain by design), so enforcement relies on DRep/CC adherence rather than ledger blocking.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">gov.tools/api/network/metrics</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Full C1-C10 Findings -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · Canonical 10C Baseline</span>
+          <h2 class="section-title">Full C1–C10 Findings</h2>
+        </div>
+      </div>
+      <div class="c-explorer-grid">
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C1 — Calendar</span> <span aria-hidden="true">·</span> <span class="meta-pill">Temporal</span></div>
+          <p class="c-explorer-summary">Deterministic 5-day epochs (73/yr) and fixed 6-epoch (~30d) governance action lifetimes with 0-day advance notice and no emergency voting bypass, overlapping with a 101-epoch NCL window and 9-month Sundae schedules.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol &amp; Governance Clock</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Deterministic 5-day epochs (73/yr; Epoch 671 live Dec 2, 2026, Protocol v11.0 "van Rossem"). On-chain gov_action_lifetime = 6 epochs (~30d) from submission to expiry; drep_activity = 20 epochs (~100d); mandatory advance notice = 0 days (100K ADA deposit allows immediate filing).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Enactment Cadences</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Enacted Treasury Withdrawals see their first Sundae milestone unlock a median ~2 months (~60d) after enactment and run ~9 months; CC terms are staggered (3 expiring Epoch 726, 4 at Epoch 799).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Overlapping Windows &amp; Slippage</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Continuous 6-epoch GovTool votes overlap with the 101-epoch NCL window (Epochs 613–713, ~16.6m), Contracts 1 (to Aug 2028) &amp; Contracts 2 (to Aug 2029), and Catalyst Pilot 2026. Catalyst Fund15 paused &gt;10 months (since Jan/Feb 2026); Contracts 1 logged 12 delayed/paused projects (32 paused milestones; max 315d delay).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Emergency / Fast-Track Exceptions</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">CIP-1694 contains no emergency fast-track voting bypass—all actions follow the 6-epoch window, though ratification occurs immediately once thresholds are met prior to expiry.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C2 — Community</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">1,046 registered DReps (75.5% inactive), 7-member CC, SPOs, Intersect, PRAGMA, and Catalyst, though 100K ADA proposal deposits and Fund15's pause restrict retail entry and unique-human counts are not established [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Users &amp; Holders</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">4,686,317,715.02 ADA delegated to DReps on GovTool; on-chain credentials/addresses cannot isolate unique humans [G] (Cardanoscan/Cexplorer returned 403).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Builders &amp; Infrastructure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Founding entities (Input Output / IOE / IOR, Cardano Foundation, EMURGO), PRAGMA (Amaru Rust node across CF, Blink Labs, dcSpark, Sundae Labs, TxPipe), SPOs, Sundae Labs (escrow), Tweag, and Catalyst grantees.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Governance &amp; Institutions</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">1,046 registered DReps (256 active, 790 inactive [75.5%], incl. #3 Blockdaemon at 356.12M ADA), 7-member Constitutional Committee (Eastern Cardano Council, Tingvard, Ace Alliance, Marek Mahut, Phil_uplc, Leandros BSP, Cardano Curia), and Intersect MBO (Budget/TSC/OSC/Product committees).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Grassroots &amp; Ecosystem Growth</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">100,000 ADA gov_action_deposit (500 ADA drep_deposit) creates a steep barrier, and Fund15's pause cut retail micro-grants from 81.46M ADA (2025) to 0 (2026), leaving Catalyst Pilot 2026 (12 of 117 teams) as the main competitive entry. Regional/ambassador metrics are not established [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C3 — Compete</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Top 5 vendor groups captured 91.26% of 2025 Contracts 1 (IO 49.53%), 55.99% of 2026's 457.40M ADA repeated 2025 lines, and Catalyst micro-grants dropped to 0 ADA in 2026 during Fund15's pause.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Funding &amp; Program Lifecycle</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Project Catalyst Funds 1–13 (2,221 funded of 11,233 proposals; $138.64M distributed of $159.80M requested: 1,799 completed + 325 did not finish + 97 in progress [+ 3 onboarding, status buckets summing to 2,224 vs. 2,221 funded on <a href="https://projectcatalyst.io/funds" target="_blank" rel="noopener noreferrer">projectcatalyst.io/funds</a>]) -&gt; Fund14 active -&gt; Fund15 (18.5M ADA + 250K USDM) paused Jan/Feb 2026 -&gt; Catalyst Pilot 2026 (2M ADA, 12/117 teams, 40/40/20% adoption-gated). On-chain TreasuryWithdrawals (2025–26: 70 lines, 804.43M ADA) via Intersect/Sundae.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Entry Barriers vs. Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">100K ADA deposit + Intersect 3% admin fee on ADA contracts. Top 5 vendors took 91.26% of Contracts 1 (IO 49.53%, Catalyst FC 24.37%, Intersect 8.26%, CF 4.55%, Rainfire DAO 4.55%); 55.99% of 2026 spend repeats 2025 lines; micro-grants fell 81.46M -&gt; 0 ADA.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Demonstrated vs. Theoretical Capability</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Live: CIP-1694 Protocol v11.0, Sundae multi-asset escrow (ADA/USDM/USDCx), Catalyst Milestone Module, and CF's Reeve on-chain reporting. Unlaunched: Leios throughput scaling and ledger-enforced NCL caps.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C4 — Compare</span> <span aria-hidden="true">·</span> <span class="meta-pill">Method</span></div>
+          <p class="c-explorer-summary">Tracks 2025 vs. 2026 enacted lines (347.03M -&gt; 457.40M ADA), but Sundae Contracts 2 displays $205.5M as a mixed historical-rate headline (~204.64M ADA + $30.8M USDM/USDCx) and GovTool excludes Abstain from Yes/No percentages.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Peer Comparators &amp; Baselines</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Internal longitudinal tracking compares 40 enacted 2025 lines (347.03M ADA) vs. 30 enacted 2026 lines (457.40M ADA, +31.8% YoY) and 13 Catalyst funds. External cross-chain governance benchmarks are not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Normalized Denominators &amp; Structural Caveats</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Sundae Contracts 1 lists 45 projects (₳263.9M vs. 43 non-test = 263.87M ADA); Contracts 2 shows $205.5M as displayed by Sundae (mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx [$4.8M USDM + $26M USDCx], vs. ₳200M headline without displaying an ADA/USD conversion rate on-screen: subtracting $30.8M stablecoins implies ~$174.7M for ~200M–204.64M ADA [~$0.85–$0.87/ADA historical valuation, whereas at $0.1315/ADA live spot on DeFiLlama <a href="https://coins.llama.fi/prices/current/coingecko:cardano" target="_blank" rel="noopener noreferrer">coins.llama.fi/prices/current/coingecko:cardano</a> as of Dec 7, 2026, 200M–204.64M ADA is ~$26.30M–$26.91M, or ~$57.10M–$57.71M combined]). Direct TreasuryWithdrawals bypass Intersect's 3% fee.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">What Headlines Conceal</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">GovTool excludes Abstain from Yes/No %, hiding massive abstentions (e.g., 2.39B ADA Abstain vs. 665.7M Yes on 2026 Dev Survey; 1.96B Abstain on k=1000 SPO poll), and ~174M ADA of signalled DeFi/Orion commitments sit outside Sundae tracking.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C5 — Contract</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Smart-contract escrows (Sundae C1 &amp; C2) actively pause/cancel milestones (₳14.2M + ₳4.2M paused Dec 2 snapshot), yet C1 flags 73 missing evidence items, ~174M ADA sits outside Sundae, and returned ADA lacks one ledger [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Approved vs. Disbursed Spend</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Epoch 670 Treasury = 1,433,845,939 ADA. Two-year 2025–26 enacted = 804.43M ADA (2025: 347.03M; 2026 single-year: 457.40M = 91.5% of 500M NCL). <a href="https://treasury.sundae.fi/budgets" target="_blank" rel="noopener noreferrer">Sundae C1</a>: ₳220.7M withdrawn (12 projects paused / 32 paused milestones = ₳14.2M paused); C2 ($205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx]): $158.1M withdrawn (mixed USD headline) and ₳4.2M paused (ADA-denominated Dec 2 snapshot; live C2 shows ₳5.7M paused); ~174M ADA (Orion/DeFi Liquidity) sits outside Sundae tracking.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Milestone Escrow &amp; Delays</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Median approval-to-first-unlock delay is ~2 months (~60 days); C1 logged 12 delayed projects (max 315d on Flowdesk); C2 already shows 4 Overdue projects (<a href="https://treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e" target="_blank" rel="noopener noreferrer">Sundae C2</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Delivery Verification &amp; Clawbacks</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Sundae C1 flags 73 missing evidence items, 32 paused milestones (12 paused projects), 29 in review, 4 overdue; Catalyst Fund14 has 73/131 complete (14 DNF; across 13 funds: 1,799 complete + 325 DNF + 97 in progress [+ 3 onboarding]). Cancellations executed (Amaru 920.4K, Catalyst FC 21M, IO 4.90M ADA), though total returned ADA is not established [G] (<a href="https://projectcatalyst.io/funds/14" target="_blank" rel="noopener noreferrer">Catalyst F14</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C6 — Consensus</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Tricameral thresholds (67% DRep + 5/7 CC for Treasury) on concentrated DRep power (Top 10 = 58.31%); CIP-1694 InfoActions always transition to Expired by design and pass socially/constitutionally via Yes threshold.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Formal Authority &amp; CIP-1694 InfoAction Rule</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Treasury Withdrawals &amp; Params = 67% DRep + 5/7 CC; Constitution/Gov Params = 75% DRep + 5/7 CC; Hard Fork = 60% DRep + 51% SPO + 5/7 CC. InfoActions never trigger automatic on-chain enactment and always transition to Expired at epoch close by design—they pass/ratify socially and constitutionally via Yes threshold prior to expiry (2025 350M NCL 73.35%, 2025 275M Budget 65.41%, 2026–27 350M NCL 61.48%, 2026–27 500M NCL 62.36% DRep Yes &amp; 5/7 CC) (<a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Cardano Docs</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Voting-Power Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Top 5 DReps hold 1.755B ADA (37.45%: YUTA 483.09M, Yoroi 381.58M, Blockdaemon 356.12M [Inactive], CryptoCrow 303.69M, Eternl 230.62M) and Top 10 hold 2.733B ADA (58.31%); 8–12 top active DReps can swing a 67% Treasury Withdrawal (<a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">GovTool Metrics</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Vote Deliberation &amp; Contested Votes</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">No mandatory off-chain temp check [F]. In Oct–Nov 2026, DReps rejected Copper Reserve (22M ADA, 20M vs 2.99B No), OpenZeppelin (11.79M), AURORA (940K), and PFMS (9.6M); Global Events 2027 (25M) trails 194.4M vs 1.60B No (<a href="https://gov.tools/governance_actions" target="_blank" rel="noopener noreferrer">GovTool</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C7 — Collaborate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Strong multi-org co-production in PRAGMA (Amaru Rust node) and Sundae Treasury (70 contracts), contrasted with Catalyst Fund15 transition friction and overlapping IO/Tweag/explorer grants.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Coalitions &amp; Working Groups</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">PRAGMA (Amaru Rust node co-built by CF, Blink Labs, dcSpark, Sundae Labs, TxPipe), Intersect TSC/OSC/Budget committees, and Sundae Treasury escrow portal (70 contracts).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Shared Reusable Infrastructure</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">GovTool, Sundae Treasury, Catalyst Milestone Module, and Cardano Foundation's Reeve on-chain financial reporting (attested by Grant Thornton Switzerland).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Splits &amp; Duplication</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Catalyst Fund15 paused (&gt;10 months) due to coordination friction during the IOG / Cardano Foundation / Intersect handoff. Overlapping scopes flagged across IO and Tweag conformance/core maintenance lines and multiple explorer/tooling grants.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C8 — Communication</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">DRep/CC rationales publish on GovTool and Sundae flags delays publicly, but records fragment across 5+ portals, explorers blocked 403, and Intersect's triple role lacks per-action COI disclosures [G].</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Primary Channels &amp; Authority</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Split across gov.tools (votes/params), treasury.sundae.fi (milestones), committees.docs.intersectmbo.org (budgets), projectcatalyst.io, and forum.cardano.org. No unified approval-to-delivery ledger exists [O]; Cardanoscan/Cexplorer returned HTTP 403 [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Vote Rationales &amp; Feedback Closure</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">DRep and CC rationales are published on GovTool (e.g., Mesh SDK 1 CC No; Global Events 1.60B No) and 2025 budget info actions were revised before enactment [O]; systemic feedback-closure rate is not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Disclosures &amp; COIs</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Sundae flags 73 missing-evidence items (C1) and 4 overdue (C2); CF published 2025 financials via Reeve. Intersect's triple role as filer, administrator (3% fee), and recipient (15.75M in 2025 + 25.4M ADA in 2026) lacks standardized per-action COI disclosures [G].</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C9 — Compensate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">2026 single-year enacted spend (457.40M ADA) outpaces ~256.9M ADA/yr reserve-driven inflow by ~200.5M ADA/yr (two-year 2025–2026 cumulative: 804.43M ADA; fees ~3.4M ADA/yr); general DReps and voting SPOs are unpaid at the protocol layer.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Public Treasury-Funded</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Core/ecosystem vendors (2025: 347.03M ADA; 2026: 457.40M ADA; two-year cumulative: 804.43M ADA), Intersect MBO (15.75M in 2025 + 25.4M in 2026 + 3% admin fee), OSC/Product committees, and Catalyst grantees (<a href="https://treasury.sundae.fi/budgets" target="_blank" rel="noopener noreferrer">Sundae Budgets</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Foundation / Private-Funded</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">IOG, Cardano Foundation, and EMURGO internal staff compensation are entity-managed outside on-chain TreasuryWithdrawals (CF published 2025 financials via <a href="https://cardanofoundation.org/blog/2025-activity-financial-report" target="_blank" rel="noopener noreferrer">Reeve</a>; per-role internal compensation not established [G]).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Protocol-Native / Market Yield</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Treasury receives 3.52M ADA/epoch (~256.9M ADA/yr, 20% of reward pot): &gt;98% from shrinking reserves (5.98B ADA, -9.55M/epoch) vs. 46,664 ADA/epoch (~3.4M ADA/yr) from tx fees; SPOs earn block/staking rewards (<a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">GovTool Metrics</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Unpaid / Volunteer-Dependent</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">General DReps, voting SPOs, and most community reviewers receive no protocol-level compensation; volunteer review hours are not established [G].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Sustainability &amp; Renewal</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">At the 2026 net burn rate (457.40M enacted minus ~256.9M gross inflow [&gt;98% reserves + ~3.4M/yr fees] = ~200.5M ADA/yr net deficit), the 1,433.85M ADA Treasury implies <strong>~7.2 years</strong> of Net-of-Inflow Runway (<code>1,433.85M ÷ 200.5M = 7.15 yrs</code>; Gross Static Runway: <code>~3.13 years</code> at <code>1,433.85M ÷ 457.40M</code>); accelerating 2027 requests (420.8M–525.8M ADA) and shrinking reserve inflows (~256.9M/yr declining) would compress this horizon further without earned revenue.</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C10 — Change</span> <span aria-hidden="true">·</span> <span class="meta-pill">Integrative</span></div>
+          <p class="c-explorer-summary">Evolved from founding-entity stewardship (2017–24) to CIP-1694 DRep governance (2025) and a +31.8% pivot to DeFi/OPEX (2026), retaining stablecoin/Pilot lessons while repeat-vendor &amp; fiscal deficits persist.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Historical Evolution</span> <span class="taxonomy-badge tag-i">[I] Interpretation</span></div><p class="c-item-text">Founding-entity stewardship (Byron–Alonzo, 2017–24) -&gt; Chang/Plomin CIP-1694 &amp; Intersect 2025 budget (347.03M ADA, 88.6% CAPEX, 81.46M micro-grants) -&gt; 2026 Protocol v11.0, Fund15 pause, and 457.40M ADA (+31.8%) pivot to DeFi/Liquidity (42.37%) and OPEX (32.07%) with 0 micro-grants.</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Pre-Implementation Baselines</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Constitution &amp; NCL Info Actions set ceilings (350M 2025; 500M E613–713) and Catalyst Pilot set 40/40/20% KPIs, but most withdrawals lacked pre-set 90d outcome baselines or standardized budget tags [O].</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Institutional Memory &amp; Unresolved Bottlenecks</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Retained 2025 lessons via USDM/USDCx contracts ($4.8M/$26M), adoption-gated Catalyst Pilot, and Q4 DRep rejections. Unresolved: 55.99% repeat work, 73 missing-evidence items, 75.5% inactive DReps, and ~200.5M ADA/yr fiscal deficit.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Verified Time-Series & Historical Evolution -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">04 · Verified Time-Series &amp; Evolution</span>
+        <h2 class="section-title">Quarterly &amp; Multi-Year Data + Historical Timeline</h2>
+
+        <h3 class="subsection-title">Annual Enacted Treasury Spend (Yearly Series · ADA)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Year</th><th>Period End</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2025</code></td><td>2025-12-31</td><td><code>347.03M ADA</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>2025 full-year enacted Treasury Withdrawals (40 lines; two-year 2025–2026 cumulative: 804.43M ADA)</td></tr>
+              <tr><td><code>2026</code></td><td>2026-12-02</td><td><code>457.40M ADA</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>2026 single-year enacted Treasury Withdrawals (30 lines; +31.8% YoY vs 2025)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Enacted / Active Treasury Withdrawals (QoQ Series · ADA — 201.03M Assigned of 457.40M 2026 Total; 256.37M [56%] Unassigned [G])</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Quarter</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2025-Q4</code></td><td>2025-12-31</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Q4-only 2025 withdrawal split not isolated (2025 full-year 347.03M ADA is shown in the Annual Series above)</td></tr>
+              <tr><td><code>2026-Q1</code></td><td>2026-03-31</td><td><code>Not established [G]</code></td><td><span class="taxonomy-badge tag-g">[G]</span></td><td>Fund15 paused; Q1-only withdrawal total not isolated across remaining 256.37M ADA (56% of 457.40M 2026 total unassigned to isolated calendar quarters; checked <code>gov.tools</code> &amp; <code>sundae_delivery_master.xlsx</code> on 2026-12-02)</td></tr>
+              <tr><td><code>2026-Q2</code></td><td>2026-06-30</td><td><code>50.00M ADA</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Orion withdrawal enacted Apr 2026 (50.00M ADA)</td></tr>
+              <tr><td><code>2026-Q3</code></td><td>2026-09-30</td><td><code>120.00M ADA</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Cardano PRIME enacted Epoch 650 (120.00M ADA; plus Contracts 2 at $205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx])</td></tr>
+              <tr><td><code>2026-Q4 (Active)</code></td><td>2026-12-02</td><td><code>31.03M ADA</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>4 active Q4 Treasury Withdrawals on GovTool (31.03M ADA). Listed quarterly rows sum to 201.03M of 457.40M ADA 2026 total, leaving 256.37M ADA (56%) unassigned to isolated calendar quarters [G].</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Historical Evolution Timeline (2017 – Dec 2026)</h3>
+        <p class="section-subtitle" style="margin-bottom: 10px;">
+          <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>What Was Tried</th><th>Outcome / Failure</th><th>Structural Change</th><th>Tag &amp; Source</th></tr></thead>
+            <tbody>
+              <tr><td><code>2017-09-29</code><br /><span class="meta-pill">Since Genesis</span></td><td>Launched Cardano mainnet under founding-entity stewardship (IOG, Cardano Foundation, EMURGO) with federated Ouroboros consensus and genesis keys.</td><td>Protocol parameters and upgrades remained centrally controlled by founding-entity genesis keys during initial network stabilization.</td><td>Established the base ledger and treasury pot accumulation mechanism ahead of Shelley decentralization.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2020-07-29</code><br /><span class="meta-pill">Since Genesis</span></td><td>Shelley Hard Fork decentralized block production to stake pools and launched Project Catalyst (Funds 1–13, $159.8M requested across 11,233 proposals; 2,221 funded).</td><td>1,799 Catalyst projects completed, 325 did not finish, and 97 remain In progress (+ 3 Onboarding; status buckets sum to 2,224 vs. 2,221 funded headline on <a href="https://projectcatalyst.io/funds" target="_blank" rel="noopener noreferrer">projectcatalyst.io/funds</a>), while treasury stayed behind genesis keys until Chang.</td><td>Catalyst deployed the Milestone Module (SoM/PoA) to gate off-chain grant disbursements.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://projectcatalyst.io/funds" target="_blank" rel="noopener noreferrer">Catalyst</a></td></tr>
+              <tr><td><code>2021-09-12</code><br /><span class="meta-pill">Since Genesis</span></td><td>Alonzo Hard Fork enabled Plutus smart contracts on Cardano mainnet, opening on-chain DeFi and programmable contract execution.</td><td>Smart contracts enabled ecosystem dApps, while protocol-level treasury withdrawals still lacked on-chain DRep governance.</td><td>Created the smart-contract layer later used by Sundae Treasury escrow contracts.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2024-09-01</code><br /><span class="meta-pill">3Y</span></td><td>Chang Hard Fork (Protocol v9) initiated CIP-1694 interim governance, retiring genesis-key control in favor of DReps, SPOs, and an Interim CC.</td><td>DRep registration and delegation scaled rapidly, though on-chain TreasuryWithdrawals remained locked until Plomin and Constitutional ratification.</td><td>Transitioned Cardano into the Voltaire governance era.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2025-01-29</code><br /><span class="meta-pill">2Y</span></td><td>Plomin Hard Fork (Protocol v10, Epoch 536) and Constitutional Ratification (Epoch 544) enabled full CIP-1694 DRep and CC voting.</td><td>Unlocked on-chain TreasuryWithdrawals; 350M ADA NCL (73.35% DRep Yes, 5/7 CC) and 275M Intersect omnibus (65.41% DRep Yes, 6/7 CC) Info Actions passed/ratified prior to scheduled Expired status (InfoActions never enact on-chain by design).</td><td>Shifted to individual on-chain TreasuryWithdrawal actions (100K ADA deposit, 67% DRep + 5/7 CC).</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2025-08-11</code><br /><span class="meta-pill">2Y</span></td><td>Enacted 40 Treasury Withdrawals across Jul–Dec 2025 (347.03M ADA); 43 non-test projects (263.87M ADA) routed into Sundae Contracts 1 escrow starting Aug 11, 2025.</td><td>Top 5 vendor groups took 91.26% (IO 49.53%); 12 projects paused (32 paused milestones, ₳14.2M live), 73 live missing-evidence items, and max 315d delay (Flowdesk).</td><td>Demonstrated smart-contract escrow pause capability (Amaru 920.4K, Catalyst FC 21M cancelled), while exposing verification and concentration gaps.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">Sundae</a></td></tr>
+              <tr><td><code>2026-02-05</code><br /><span class="meta-pill">1Y</span></td><td>Catalyst Fund15 (18.5M ADA + 250K USDM, 506 proposals) paused Jan 15 / Feb 5, 2026 during institutional transition.</td><td>Micro-grant funding fell from 81.46M ADA (2025) to 0 ADA (2026), closing the main retail grant entry channel.</td><td>Catalyst transitioned toward Cardano Foundation oversight ahead of the smaller Pilot 2026.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://projectcatalyst.io/blog/update-from-the-catalyst-team" target="_blank" rel="noopener noreferrer">Catalyst</a></td></tr>
+              <tr><td><code>2026-07-02</code><br /><span class="meta-pill">1Y</span></td><td>DReps and CC voted on the 2026–27 Net Change Limit (Epochs 613–713), raising the ceiling from 350M (61.48% DRep Yes) to 500M ADA (62.36% DRep Yes, 5/7 CC) on Jul 2, 2026; Orion (50M ADA) enacted Apr 2026.</td><td>Both NCL Info Actions ratified socially and constitutionally prior to scheduled Expired status (InfoActions never enact on-chain by design), while a 300M ADA proposal failed at 44.15%.</td><td>Established the 500M ADA 2026–27 ceiling through DRep/CC adherence rather than automatic ledger blocking.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://gov.tools/governance_actions/history?sort=newestFirst" target="_blank" rel="noopener noreferrer">GovTool</a></td></tr>
+              <tr><td><code>2026-07-18</code><br /><span class="meta-pill">1Y</span></td><td>Enacted Protocol v11.0 ('van Rossem') Hard Fork mid-July 2026 at Epoch 644.</td><td>Advanced CIP-1694 governance and Plutus protocol capabilities under full DRep + SPO + CC ratification rules.</td><td>Delivered post-Plomin protocol upgrades via tri-cameral on-chain governance.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2026-08-17</code><br /><span class="meta-pill">1Y</span></td><td>Enacted Cardano PRIME (120M ADA, Epoch 650), Update CC 2026 (Epoch 654), Contracts 2 ($205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx]), and Catalyst Pilot 2026 (2M ADA).</td><td>Total 2026 single-year enacted spend hit 457.40M ADA (+31.8% YoY vs 2025, 55.99% repeat work); Contracts 2 already shows 4 Overdue and 8 paused items (₳4.2M paused Dec 2 snapshot; ₳5.7M live).</td><td>Introduced stablecoin-denominated contracts (USDM/USDCx) and 40/40/20% adoption-gated Catalyst Pilot (12 of 117 teams).</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e" target="_blank" rel="noopener noreferrer">Sundae</a></td></tr>
+              <tr><td><code>2026-12-02</code><br /><span class="meta-pill">YTD</span></td><td>Epoch 671 live; 4 active Treasury Withdrawals (31.03M ADA); DReps rejected Copper (22M), OpenZeppelin (11.79M), and PFMS (9.6M).</td><td>Treasury at 1.434B ADA (E670) with ~256.9M/yr gross inflow (&gt;98% reserves + ~3.4M/yr fees) vs 457.40M 2026 spend (~7.2 years Net-of-Inflow Runway; Gross Static Runway: ~3.13 years); 75.5% of DReps (790/1,046) inactive.</td><td>DReps enforcing stricter Q4 spending discipline, but fiscal deficit (~200.5M ADA/yr), DRep concentration (58.31% Top 10), and 73 missing-evidence items remain open.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://gov.tools/governance_actions/history?sort=newestFirst" target="_blank" rel="noopener noreferrer">GovTool</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Primary Sources & Citation -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">05 · Primary Sources &amp; Citation</span>
+        <h2 class="section-title">Verified Primary Sources (19)</h2>
+        <ul class="sources-list" style="margin-bottom: 20px;">
+          <li><a href="https://docs.cardano.org/about-cardano/governance-overview" target="_blank" rel="noopener noreferrer">docs.cardano.org/about-cardano/governance-overview</a></li>
+          <li><a href="https://cardano.org/governance/" target="_blank" rel="noopener noreferrer">cardano.org/governance/</a></li>
+          <li><a href="https://cardano.org/glossary/voting-thresholds/" target="_blank" rel="noopener noreferrer">cardano.org/glossary/voting-thresholds/</a></li>
+          <li><a href="https://gov.tools/governance_actions" target="_blank" rel="noopener noreferrer">gov.tools/governance_actions</a></li>
+          <li><a href="https://gov.tools/governance_actions/history?sort=newestFirst" target="_blank" rel="noopener noreferrer">gov.tools/governance_actions/history?sort=newestFirst</a></li>
+          <li><a href="https://gov.tools/drep_directory" target="_blank" rel="noopener noreferrer">gov.tools/drep_directory</a></li>
+          <li><a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">gov.tools/api/network/metrics</a></li>
+          <li><a href="https://gov.tools/api/epoch/params" target="_blank" rel="noopener noreferrer">gov.tools/api/epoch/params</a></li>
+          <li><a href="https://treasury.sundae.fi/budgets" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets</a></li>
+          <li><a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets/9e65e4... (Contracts 1)</a></li>
+          <li><a href="https://treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets/51486a... (Contracts 2)</a></li>
+          <li><a href="https://projectcatalyst.io/funds" target="_blank" rel="noopener noreferrer">projectcatalyst.io/funds</a></li>
+          <li><a href="https://projectcatalyst.io/funds/14" target="_blank" rel="noopener noreferrer">projectcatalyst.io/funds/14</a></li>
+          <li><a href="https://projectcatalyst.io/funds/15" target="_blank" rel="noopener noreferrer">projectcatalyst.io/funds/15</a></li>
+          <li><a href="https://projectcatalyst.io/blog/update-from-the-catalyst-team" target="_blank" rel="noopener noreferrer">projectcatalyst.io/blog/update-from-the-catalyst-team</a></li>
+          <li><a href="https://projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026" target="_blank" rel="noopener noreferrer">projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026</a></li>
+          <li><a href="https://milestones.projectcatalyst.io/" target="_blank" rel="noopener noreferrer">milestones.projectcatalyst.io/</a></li>
+          <li><a href="https://cardanofoundation.org/blog/2025-activity-financial-report" target="_blank" rel="noopener noreferrer">cardanofoundation.org/blog/2025-activity-financial-report</a></li>
+          <li><a href="https://coins.llama.fi/prices/current/coingecko:cardano" target="_blank" rel="noopener noreferrer">coins.llama.fi/prices/current/coingecko:cardano</a></li>
+        </ul>
+
+        <div class="citation-box">
+          <strong>Suggested Citation:</strong>
+          <code>Solanki, Vaibhav (2026). "Cardano — 10C Governance Diagnostic (Snapshot: 2026-12-02)." 10C Research. https://10cresearch.vercel.app/chains/cardano</code>
+        </div>
+        <div class="hero-actions" style="margin-top: 16px;">
+          <a class="btn-primary" href="/?chain=cardano#diagnostics">Open Interactive Dashboard</a>
+          <a class="btn-secondary" href="/trust">Read Methodology &amp; Corrections Policy</a>
+          <a class="btn-secondary" href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2 class="section-title">Frequently Asked Questions (Public Evidence)</h2>
+      <p class="section-subtitle">Grounded strictly in snapshot 2026-12-02 primary sources recorded in <a href="/data/protocols.json">protocols.json</a>.</p>
+      <div class="faq-list">
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How large is the Cardano Treasury and how is annual spend trending in 2025–2026?</h3>
+          <p class="faq-answer">At Epoch 670 (2026-11-25), the Cardano Treasury held <strong>1,433,845,939 ADA</strong> (1.434B ADA) receiving <strong>~256.9M ADA/yr</strong> gross inflow (&gt;98% from 5.98B ADA reserves + ~3.4M ADA/yr fees) <span class="taxonomy-badge tag-m">[M]</span>. Single-year enacted Treasury Withdrawals rose <strong>+31.8% YoY</strong> from <strong>347.03M ADA</strong> (40 budget lines) in 2025 to <strong>457.40M ADA</strong> (30 budget lines) in 2026 (<strong>804.43M ADA</strong> two-year cumulative; 78.0% above annual inflow), implying a <strong>~200.5M ADA/yr</strong> net deficit and <strong>~7.2 years</strong> Net-of-Inflow Runway (1,433.85M &divide; 200.5M = 7.15 yrs; Gross Static Runway: ~3.13 years) <span class="taxonomy-badge tag-m">[M]</span> <span class="taxonomy-badge tag-i">[I]</span>. Primary source: <a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">gov.tools/api/network/metrics</a> (2026-12-02).</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How concentrated is Cardano DRep voting power and quorum under CIP-1694?</h3>
+          <p class="faq-answer">Live <a href="https://gov.tools/api/network/metrics" target="_blank" rel="noopener noreferrer">gov.tools metrics</a> (2026-12-02) record <strong>1,046</strong> registered DReps (<strong>256</strong> active; <strong>790</strong> [75.5%] Inactive, including #3 Blockdaemon at 356.12M ADA) with <strong>4,686,317,715 ADA</strong> delegated <span class="taxonomy-badge tag-m">[M]</span>. Top 5 DReps hold <strong>1.755B ADA (37.45%)</strong> and Top 10 hold <strong>2.733B ADA (58.31%)</strong>, so <strong>8–12</strong> top active DReps can clear the 67% DRep + 5/7 Constitutional Committee Treasury Withdrawal threshold <span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-m">[M]</span> <span class="taxonomy-badge tag-i">[I]</span>. Under CIP-1694, <code>InfoAction</code> proposals never enact on-chain and always transition to <code>Expired</code> at epoch close by design <span class="taxonomy-badge tag-f">[F]</span>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">What is the biggest documented [G] Evidence Gap or delivery bottleneck on Cardano?</h3>
+          <p class="faq-answer">On Sundae <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">Contracts 1</a> (45 projects, &#8371;263.9M), <strong>73</strong> evidence items are missing, <strong>12</strong> projects are paused (32 milestones, &#8371;14.2M paused), and <strong>4</strong> are overdue (max 315d delay) <span class="taxonomy-badge tag-m">[M]</span>. Contracts 2 ($205.5M as displayed by Sundae [mixed historical-rate headline combining ~204.64M ADA + $30.8M USDM/USDCx]; $158.1M withdrawn; &#8371;4.2M ADA paused Dec 2 snapshot [live &#8371;5.7M]; 4 overdue) publishes no explicit on-screen ADA/USD rate <span class="taxonomy-badge tag-g">[G]</span>, ~174M ADA of 2026 Orion/DeFi Liquidity sits outside Sundae tracking <span class="taxonomy-badge tag-m">[M]</span>, <strong>256.37M ADA</strong> (56% of 2026 spend) lacks isolated calendar-quarter assignment <span class="taxonomy-badge tag-g">[G]</span>, and ecosystem-wide returned ADA plus overall verification % are <strong>not established</strong> <span class="taxonomy-badge tag-g">[G]</span>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/">Home</a>
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem('10c-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', initial);
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const syncBtn = (t) => {
+        const icon = btn.querySelector('.theme-icon');
+        const label = btn.querySelector('.theme-label');
+        if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+        if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+        btn.setAttribute('aria-pressed', String(t === 'dark'));
+      };
+      syncBtn(initial);
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('10c-theme', next);
+        syncBtn(next);
+      });
+    })();
+  </script>
+</body>
+</html>
+

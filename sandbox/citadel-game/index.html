@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CITADEL OF 10C — Applied Mechanism Game</title>
+  <meta property="og:title" content="CITADEL OF 10C — Applied Governance Mechanism Game">
+  <meta property="og:description" content="Steer a protocol treasury from Q1 2027 to Q4 2030 across 6 ecosystems, live proposal votes, and 60 FPS mini-games.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://10cresearch.vercel.app/sandbox/citadel-game/assets/og-citadel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CITADEL OF 10C — 2027-2030 Governance Sim">
+  <meta name="twitter:description" content="Play the Daily Citadel or challenge friends on the exact same crisis seed.">
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/sandbox/citadel-game/assets/og-citadel.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="citadel-canvas" aria-label="Citadel of 10C 2.5D Neon Skyline"></canvas>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Persistent Slim Top Research Firewall Banner -->
+  <header class="firewall-banner">
+    <div class="firewall-banner__title">CITADEL OF 10C &bull; Applied Mechanism Game (Illustrative Model)</div>
+    <nav class="firewall-banner__links" aria-label="10C Research Links">
+      <a href="https://10cresearch.vercel.app/" target="_blank" rel="noopener noreferrer">10C Research</a>
+      <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book 30m Governance Call</a>
+    </nav>
+  </header>
+
+  <!-- 2-Click Drop-In Start Overlay -->
+  <main id="start-overlay" class="start-overlay">
+    <section class="start-card" aria-label="Citadel Setup">
+      <div class="start-header">
+        <h1>CITADEL OF 10C</h1>
+        <span class="start-header__sub">Q1 2027 &rarr; Q4 2030 &bull; 60 FPS Governance Sim</span>
+      </div>
+      <div id="daily-banner" class="daily-banner"></div>
+
+      <div class="step-label">1. Select Ecosystem Preset</div>
+      <div id="chain-pills" class="chain-pills" role="group" aria-label="Ecosystem Presets"></div>
+      <div id="preset-meta" class="preset-meta"></div>
+      <div id="chain-rule-badge" class="chain-rule-badge" style="display:none;"></div>
+
+      <div class="step-label">2. Choose Starting Role</div>
+      <div id="role-grid" class="role-grid" role="group" aria-label="Starting Roles"></div>
+
+      <div class="start-footer">
+        <div class="identity-row">
+          <input
+            id="handle-input"
+            class="handle-input"
+            type="text"
+            maxlength="24"
+            placeholder="Display Tag (optional, e.g. @handle)"
+            aria-label="Display Tag"
+          >
+          <button id="start-mute-btn" class="btn-ghost" type="button">Audio: On</button>
+        </div>
+        <div class="start-launch-group">
+          <button id="daily-btn" class="btn-daily" type="button">DAILY CITADEL</button>
+          <button id="launch-btn" class="btn-launch" type="button">LAUNCH CITADEL</button>
+        </div>
+      </div>
+
+      <div class="quick-arcade" aria-label="Quick Arcade Practice">
+        <span class="quick-arcade__label">Quick Arcade:</span>
+        <button id="arcade-vault-btn" class="btn-ghost" type="button">Play Vault Defense</button>
+        <button id="arcade-rti-btn" class="btn-ghost" type="button">Play RTI Radar</button>
+        <button id="arcade-cliff-btn" class="btn-ghost" type="button">Play Cliff Runner</button>
+        <button id="start-hof-btn" class="btn-ghost" type="button">HALL OF FAME</button>
+        <button id="start-studio-btn" class="btn-ghost" type="button">+ CREATE CARD</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Active HUD -->
+  <section id="hud-root" class="hud-root" aria-label="Active Citadel HUD">
+    <div class="hud-topbar">
+      <div class="hud-meters">
+        <div class="meter meter--vault">
+          <div class="meter__head"><span>VAULT</span><span id="val-vault" class="meter__val">72%</span></div>
+          <div class="meter__bar"><div id="fill-vault" class="meter__fill"></div></div>
+        </div>
+        <div class="meter meter--builders">
+          <div class="meter__head"><span>BUILDERS</span><span id="val-builders" class="meter__val">68%</span></div>
+          <div class="meter__bar"><div id="fill-builders" class="meter__fill"></div></div>
+        </div>
+        <div class="meter meter--overhead">
+          <div class="meter__head"><span>OVERHEAD</span><span id="val-overhead" class="meter__val">42%</span></div>
+          <div class="meter__bar"><div id="fill-overhead" class="meter__fill"></div></div>
+        </div>
+        <div class="meter meter--trust">
+          <div class="meter__head"><span>TRUST</span><span id="val-trust" class="meter__val">70%</span></div>
+          <div class="meter__bar"><div id="fill-trust" class="meter__fill"></div></div>
+        </div>
+      </div>
+
+      <div class="hud-badges">
+        <span id="hud-quarter" class="hud-pill">Q1 2027</span>
+        <span id="hud-daily" class="hud-pill hud-pill--daily" style="display:none;"></span>
+        <span id="hud-chain" class="hud-pill">Generic DAO</span>
+        <span id="hud-role" class="hud-pill hud-pill--role">Token Holder</span>
+        <span id="hud-fatigue" class="hud-pill hud-pill--fatigue is-low">FATIGUE: LOW</span>
+        <span id="hud-identity" class="hud-pill">Guest Steward</span>
+        <button id="propose-btn" class="btn-ghost" type="button" style="display:none;">PROPOSE</button>
+        <button id="glossary-btn" class="btn-ghost" type="button" title="10C Governance Glossary">?</button>
+        <button id="hud-mute-btn" class="btn-ghost" type="button">Mute</button>
+        <button id="restart-btn" class="btn-ghost" type="button">Restart</button>
+      </div>
+    </div>
+    <div id="debt-strip" class="debt-strip" aria-live="polite"></div>
+
+    <!-- 1-Tap Governance Glossary Popover -->
+    <aside id="glossary-popover" class="glossary-popover" aria-label="10C Governance Glossary">
+      <div class="glossary-head">
+        <strong>10C GOVERNANCE GLOSSARY</strong>
+        <button id="glossary-close-btn" class="btn-ghost" type="button">Close</button>
+      </div>
+      <dl class="glossary-list">
+        <dt>RTI</dt><dd>Right to Information: micro-staked public request forcing delivery or receipt proof on a 10-day clock.</dd>
+        <dt>1.5% LMS</dt><dd>Lean Management System: caps core administrative overhead near 1.5% of managed treasury.</dd>
+        <dt>PLI</dt><dd>Performance-Linked Incentives: build-first funding paid only after verified on-chain milestones ship.</dd>
+        <dt>25/50/25 Escrow</dt><dd>Staged grant release: 25% kickoff, 50% mid-milestone proof, 25% final verified delivery.</dd>
+        <dt>Recycled Capital</dt><dd>Returned loan principal booked back to treasury reserves (distinct from earned protocol revenue).</dd>
+        <dt>[F] / [M] / [G]</dt><dd>[F] Verified Fact, [M] Measurement, [G] Evidence Gap (missing primary delivery proof).</dd>
+      </dl>
+    </aside>
+
+    <!-- Lower-Center Spring-Physics Swipe Card Host -->
+    <div id="card-host" class="card-host"></div>
+  </section>
+
+  <!-- On-Chain Proposal Terminal Modal -->
+  <div id="terminal-modal" class="term-modal" role="dialog" aria-modal="true" aria-label="On-Chain Proposal Terminal"></div>
+
+  <!-- 2030 Citadel Verdict / Collapse Overlay -->
+  <div id="verdict-overlay" class="verdict-overlay" role="dialog" aria-modal="true" aria-label="Citadel Verdict"></div>
+
+  <!-- Phase-3 Mini-Game Arcade Overlay -->
+  <div id="minigame-overlay" class="minigame-overlay" role="dialog" aria-modal="true" aria-label="Citadel Arcade Mini-Game"></div>
+
+  <!-- Toast Notification -->
+  <div id="citadel-toast" class="citadel-toast" aria-live="polite"></div>
+
+  <script src="data/citadel-presets.js"></script>
+  <script src="data/citadel-cards.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/identity.js"></script>
+  <script src="js/citadel-canvas.js"></script>
+  <script src="js/deck.js"></script>
+  <script src="js/sim-core.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/proposal-terminal.js"></script>
+  <script src="js/minigames.js"></script>
+  <script src="js/export-card.js"></script>
+  <script src="js/leaderboard.js"></script>
+  <script src="js/card-studio.js"></script>
+  <script src="js/agent-api.js"></script>
+  <script src="js/game-loop.js"></script>
+</body>
+</html>

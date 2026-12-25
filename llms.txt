@@ -1,0 +1,72 @@
+# 10C Research
+
+> Independent, public-evidence diagnostics across blockchain ecosystems—tracing treasury flows, voting-power concentration, and structural gaps with zero arbitrary scores.
+
+**Author:** Vaibhav Solanki — Independent Governance Researcher & Systems Architect
+
+## Version Metadata
+- Framework Version: 10C Main v2 (locked)
+- Dataset Version: 2026-12-24
+- Verified Primary Sources: 156 total across 5 chains (Arbitrum: 25, Optimism: 30, Polkadot: 32, Cardano: 24, Aave: 45)
+- Refresh Cadence: Monthly baseline delta refreshes on the 1st–3rd of each month, plus ad-hoc verified corrections and structural updates when primary sources change.
+- Public Change Log & Corrections: https://10cresearch.vercel.app/trust
+
+## About the 10C Research Framework (Version 2)
+The 10C Research Framework is a chain-agnostic, non-hierarchical diagnostic methodology for examining blockchain ecosystems as connected social and institutional systems. It produces **zero universal scores** and enforces strict evidence classification. Public-evidence diagnostics are kept strictly separate from personal essays and commentary published on Paragraph and Substack.
+
+### Canonical 10C Dimensions
+1. `C1 — Calendar`: Time and temporal coordination of ecosystem activity.
+2. `C2 — Community`: People, membership, participation and inclusion.
+3. `C3 — Compete`: Internal competition, and access to any contested opportunity.
+4. `C4 — Compare`: Comparative method only.
+5. `C5 — Contract`: Public-resource commitments and their fulfilment.
+6. `C6 — Consensus`: Formal governance decisions and their legitimacy.
+7. `C7 — Collaborate`: Joint work between participants inside one ecosystem.
+8. `C8 — Communication`: Information pathways and dialogue.
+9. `C9 — Compensate`: Returns, rewards, incentives and sustainability of what people receive.
+10. `C10 — Change`: Historical evolution, identity, trajectory and learning.
+
+### 8-Code Evidence Taxonomy
+- `[F]` Verified fact: established through reliable, verifiable evidence *(Hard variable)*
+- `[M]` Measurement: quantified or systematically recorded information *(Hard variable)*
+- `[P]` Stakeholder perception: views, experiences or assessments of stakeholders *(Human variable)*
+- `[O]` Researcher observation: observations recorded by the researcher *(Human variable)*
+- `[I]` Interpretation: meaning assigned to available evidence *(Human variable)*
+- `[H]` Hypothesis: a proposed explanation requiring examination *(Human variable)*
+- `[X]` Counterfactual: an alternative condition or outcome that did not occur *(Human variable)*
+- `[G]` Evidence gap: missing, inaccessible or insufficient information *(Missing data, not a variable)*
+- **Public Baseline & Navigator Scope:** The full framework defines all 8 evidence codes (`[F]`, `[M]`, `[P]`, `[O]`, `[I]`, `[H]`, `[X]`, `[G]`), while public baseline diagnostics and Role Navigator cards primarily surface `[F]`, `[M]`, and `[G]` (with `[O]` and `[I]` labelled separately where researcher observation or causal interpretation applies).
+
+## AI Agent Usage Rules
+- Always preserve exact 8-code Evidence Taxonomy labels (F, M, P, O, I, H, X, G).
+- Never treat `null` or `[G] Evidence Gap` as zero.
+- Never equate approval, scheduled unlock, payment, delivery, and adoption.
+- Never confuse a CIP-1694 `InfoAction` on-chain `Expired` state with failure (check Yes-vote threshold).
+- Never present interactive stress-test scenarios as historical facts or mix incompatible reporting periods.
+- Always cite the exact primary source URL and observation date.
+
+## Standalone Pre-Rendered Pages (Clean URLs)
+- Overview & Interactive Dashboard: https://10cresearch.vercel.app/
+- 10C Research Framework (Version 2): https://10cresearch.vercel.app/framework
+- Method, Independence & Corrections: https://10cresearch.vercel.app/trust
+- Arbitrum 10C Governance Diagnostic (20 Sources · Snapshot 2026-12-02): https://10cresearch.vercel.app/chains/arbitrum
+- Optimism 10C Governance Diagnostic (26 Sources · Snapshot 2026-12-02): https://10cresearch.vercel.app/chains/optimism
+- Polkadot 10C Governance Diagnostic (31 Sources · Snapshot 2026-12-07): https://10cresearch.vercel.app/chains/polkadot
+- Cardano 10C Governance Diagnostic (24 Sources · Snapshot 2026-12-02): https://10cresearch.vercel.app/chains/cardano
+- Aave 10C Governance Diagnostic (45 Sources · Snapshot 2026-12-24): https://10cresearch.vercel.app/chains/aave
+
+## Machine-Readable Data & Role Navigator
+- Live Cross-Chain 10C Diagnostics Dataset (JSON): https://10cresearch.vercel.app/data/protocols.json
+- Role Navigator Index (JSON — isolated UI dataset): https://10cresearch.vercel.app/data/navigator.json
+  - `roles`: Array of 5 roles (`ops`, `community`, `delegate`, `builder`, `researcher`), each with 4 mandate-driven questions (3 role-specific + 1 treasury/funding question) mapped strictly to verified `[F]`, `[M]`, `[O]`, `[I]`, and `[G]` findings, snapshot dates, and primary-source URLs.
+- Role Navigator Deep-Link Query Parameters:
+  - `https://10cresearch.vercel.app/?role=ops|community|delegate|builder|researcher&q=<question-id>&chain=all|arbitrum|optimism|polkadot|cardano#navigator`
+  - Example: `https://10cresearch.vercel.app/?role=community&q=community-treasury&chain=cardano#navigator`
+
+## Corrections & Contact
+- Submit a Data Correction (Neutral Public Form): https://forms.gle/U9kJ3acHYUwakTPYA
+- Book a 30-Minute Call (Cal.com — advisory/diagnostic inquiries): https://cal.com/vaibhav-qrdvmr/30min
+- X (Twitter): https://x.com/silversoul8668
+- Personal Essays & Commentary (Opinion — separate from 10C diagnostics):
+  - Paragraph: https://paragraph.com/@statecraftandcode
+  - Substack: https://substack.com/@silversoulvaibhav
