@@ -47,6 +47,30 @@
 
   bindFirstGesture();
 
+  function bindLifecyclePause() {
+    if (typeof document !== 'undefined' && document.addEventListener) {
+      document.addEventListener('visibilitychange', function () {
+        if (!ctx) return;
+        if (document.hidden) {
+          if (ctx.state === 'running') {
+            ctx.suspend().catch(function () {});
+          }
+        } else if (!muted) {
+          ctx.resume().catch(function () {});
+        }
+      });
+    }
+    if (global && global.addEventListener) {
+      global.addEventListener('pagehide', function () {
+        if (ctx && ctx.state === 'running') {
+          ctx.suspend().catch(function () {});
+        }
+      });
+    }
+  }
+
+  bindLifecyclePause();
+
   function playTone(freq, endFreq, duration, type, volume, delay) {
     if (muted) return;
     var audio = ensureContext();

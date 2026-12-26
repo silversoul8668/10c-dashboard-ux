@@ -46,6 +46,7 @@ for (const rel of [
   path.join('js', 'export-card.js'),
   path.join('js', 'proposal-terminal.js'),
   path.join('js', 'minigames.js'),
+  path.join('js', 'era2-engine.js'),
   path.join('js', 'agent-api.js')
 ]) {
   const src = fs.readFileSync(path.join(ROOT, rel), 'utf8');
@@ -360,3 +361,53 @@ for (const strat of strategies) {
 }
 
 console.log('\nALL CITADEL STEP 2 CHECKS PASSED.');
+
+// 7. Era 2 (2031-2037): Sovereign Governance & Futarchy Lab assertions
+const era2 = sandbox.window.CitadelEra2;
+assert(era2 && typeof era2.simulate === 'function', 'CitadelEra2.simulate must be loaded');
+assert(typeof sandbox.window.CitadelExport.download11YearPng === 'function', 'CitadelExport.download11YearPng must be a function');
+assert(typeof agentApi.runEra2 === 'function', 'CitadelAgentAPI.runEra2 must be a function');
+
+for (const preset of data.presets) {
+  const baseVerdict = { presetId: preset.id, chainName: preset.name, roleId: 'holder', seedStr: 'era2-verify', vault: 68, builders: 62, overhead: 40, trust: 64 };
+
+  const comm = era2.simulate({
+    era1Verdict: baseVerdict,
+    presetId: preset.id,
+    era2Config: { futarchyMode: 'commercial_only', identityMode: 'token_weighted', highCourtMode: 'off', honorsProtestMode: 'off' },
+    serviceTariffPct: 12
+  });
+  assert.strictEqual(comm.years.length, 7, `${preset.id} Era 2 must simulate 7 years (2031-2037)`);
+  assert.strictEqual(comm.years[0].year, 2031, 'Era 2 must start at 2031');
+  assert.strictEqual(comm.years[6].year, 2037, 'Era 2 must end at 2037');
+
+  const allProp = era2.simulate({
+    era1Verdict: baseVerdict,
+    presetId: preset.id,
+    era2Config: { futarchyMode: 'all_proposals', identityMode: 'token_weighted', highCourtMode: 'off', honorsProtestMode: 'off' },
+    serviceTariffPct: 12
+  });
+  assert(allProp.warnings.goodhartLaw, `${preset.id} all_proposals must trigger Goodhart's Law warning`);
+  assert(allProp.summary.avgPublicGoodsSharePct < comm.summary.avgPublicGoodsSharePct, `${preset.id} all_proposals must lower public-goods share vs commercial_only`);
+  assert(allProp.summary.endBuilders < comm.summary.endBuilders, `${preset.id} all_proposals must lower 2037 builders vs commercial_only`);
+
+  const sbt = era2.simulate({
+    era1Verdict: baseVerdict,
+    presetId: preset.id,
+    era2Config: { futarchyMode: 'commercial_only', identityMode: 'soulbound_citizen', highCourtMode: 'off', honorsProtestMode: 'off' },
+    serviceTariffPct: 12
+  });
+  const tok2032 = comm.years.find((y) => y.year === 2032);
+  const sbt2032 = sbt.years.find((y) => y.year === 2032);
+  assert(sbt2032.vault > tok2032.vault && sbt2032.trust > tok2032.trust, `${preset.id} soulbound_citizen must reduce 2032 Whale Capture damage vs token_weighted`);
+}
+
+const agentEra2 = agentApi.runEra2({
+  presetId: 'generic-dao',
+  era1Verdict: { presetId: 'generic-dao', chainName: 'Generic DAO', roleId: 'holder', seedStr: 'agent-e2', vault: 70, builders: 65, overhead: 38, trust: 66 },
+  era2Config: { futarchyMode: 'commercial_only', identityMode: 'soulbound_citizen', highCourtMode: 'dual_bench_court', honorsProtestMode: 'sbt_honors_protest' },
+  serviceTariffPct: 22
+});
+assert.strictEqual(agentEra2.years.length, 7, 'CitadelAgentAPI.runEra2 must return 7 annual records');
+assert.strictEqual(agentEra2.warnings.builderFlight, true, 'Service tariff > 18% must trigger builderFlight warning');
+console.log('[PASS] Era 2 (2031-2037) 6 presets, Goodhart Law, Soulbound 2032 Whale shield, Builder Flight, and AgentAPI.runEra2 verified.');

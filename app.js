@@ -498,7 +498,7 @@ function syncAppliedWorkVisibility() {
   });
 }
 
-function switchTab(target) {
+function switchTab(target, { updateUrl = false } = {}) {
   if (target === 'applied' && !SHOW_APPLIED_WORK) {
     target = 'overview';
   }
@@ -515,6 +515,25 @@ function switchTab(target) {
     p.classList.toggle('active', isMatch);
     p.hidden = !isMatch;
   });
+
+  if (updateUrl && window.history && window.history.replaceState) {
+    const url = new URL(window.location.href);
+    if (target === 'overview') {
+      if (url.hash && url.hash !== '#navigator') url.hash = '';
+      if (!url.searchParams.has('role') && !url.searchParams.has('q')) {
+        url.searchParams.delete('chain');
+      }
+    } else if (target === 'framework') {
+      if (url.hash !== '#framework-map') url.hash = '#framework';
+    } else if (target === 'diagnostics') {
+      const slug = activeProtocol && activeProtocol.protocol
+        ? activeProtocol.protocol.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+        : '';
+      url.hash = slug ? `#diagnostics-${slug}` : '#diagnostics';
+    }
+    window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+  }
+
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
@@ -523,10 +542,17 @@ function initTabs() {
   const buttons = document.querySelectorAll('.tab-btn');
   buttons.forEach((btn) => {
     if (btn.dataset.tab === 'applied' && !SHOW_APPLIED_WORK) return;
-    btn.addEventListener('click', () => {
-      switchTab(btn.dataset.tab);
+    btn.addEventListener('click', (e) => {
+      switchTab(btn.dataset.tab, { updateUrl: Boolean(e.isTrusted) });
     });
   });
+
+  const exploreBtn = document.getElementById('hero-explore-diagnostics-btn');
+  if (exploreBtn) {
+    exploreBtn.addEventListener('click', () => {
+      switchTab('diagnostics', { updateUrl: true });
+    });
+  }
 
   const methodBtn = document.getElementById('hero-method-btn');
   if (methodBtn) {
@@ -561,79 +587,104 @@ function initDimensionFilter() {
 }
 
 function renderLiveHighlights(protocols) {
-  const grid = document.getElementById('live-highlights-grid');
-  if (!grid || !Array.isArray(protocols)) return;
+  const tbody = document.getElementById('live-highlights-grid');
+  if (!tbody || !Array.isArray(protocols)) return;
 
-  grid.innerHTML = protocols
+  const totalSources = protocols.reduce(
+    (sum, p) => sum + (Array.isArray(p.primary_sources) ? p.primary_sources.length : 0),
+    0
+  );
+  let treasurySum = 0;
+  let pricedCount = 0;
+  let fragmentedCount = 0;
+
+  const sorted = [...protocols].sort((a, b) =>
+    String(b.last_updated || '').localeCompare(String(a.last_updated || ''))
+  );
+
+  tbody.innerHTML = sorted
     .map((p) => {
-      const topBottleneck = Array.isArray(p.bottlenecks) && p.bottlenecks.length ? p.bottlenecks[0] : null;
-      const tag = p.homepage_highlight_tag || (topBottleneck ? inferEvidenceTag(topBottleneck) : 'G');
-      let problemText =
-        p.homepage_highlight ||
-        (topBottleneck && topBottleneck.problem) ||
-        'Primary-source 10C diagnostic baseline available.';
-      if ((p.protocol || '').toLowerCase() === 'optimism') {
-        problemText = problemText.replace(
-          'Votable OP supply fell to 56.80M OP',
-          'Delegated OP fell to 56.80M OP (~55.13M OP votable)'
-        );
-      } else if ((p.protocol || '').toLowerCase() === 'cardano') {
-        problemText = problemText.replace(
-          '~7.2-year static runway',
-          'Net-of-Inflow Runway ~7.2 yrs; Gross Static Runway ~3.1 yrs / 37.6 mo'
-        );
-      }
+      const bm = p.baseline_metrics || {};
       const slug = (p.protocol || '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-      const sourceUrl =
-        (topBottleneck && topBottleneck.source_url) ||
-        (topBottleneck && pickMatchingSource(topBottleneck.c_code, p.primary_sources || [])) ||
-        (Array.isArray(p.primary_sources) && p.primary_sources[0]) ||
-        '';
-      const sourceHost = sourceUrl ? sourceUrl.replace(/^https?:\/\//, '').split('/')[0] : 'Primary Sources';
-      const sourceCount = Array.isArray(p.primary_sources) ? p.primary_sources.length : 0;
+      const hasUsd = bm.treasury_usd_value != null && Number.isFinite(Number(bm.treasury_usd_value)) && Number(bm.treasury_usd_value) > 0;
+      const hasNative = bm.treasury_native_amount != null && Number.isFinite(Number(bm.treasury_native_amount)) && Number(bm.treasury_native_amount) > 0;
+
+      let treasuryCell = '';
+      if (hasUsd) {
+        const usdVal = Number(bm.treasury_usd_value);
+        treasurySum += usdVal;
+        pricedCount += 1;
+        treasuryCell = `<code>${escapeHtml(formatUsdCompact(usdVal))}</code>`;
+      } else if (hasNative) {
+        const nativeStr = formatTokenCompact(bm.treasury_native_amount, bm.native_token_symbol);
+        const key = COINGECKO_KEY_BY_PROTOCOL[(p.protocol || '').toLowerCase()];
+        const coin = key && livePrices[key] ? livePrices[key] : null;
+        if (priceFeedLive && coin && coin.price != null) {
+          const liveUsd = Number(bm.treasury_native_amount) * Number(coin.price) + Number(bm.treasury_stablecoins_usd || 0);
+          treasurySum += liveUsd;
+          pricedCount += 1;
+          treasuryCell = `<code>${escapeHtml(nativeStr)}</code> <span class="proof-subtext">(~${escapeHtml(formatUsdCompact(liveUsd))})</span>`;
+        } else {
+          treasuryCell = `<code>${escapeHtml(nativeStr)}</code>`;
+        }
+      } else {
+        fragmentedCount += 1;
+        treasuryCell = `<span class="is-unverified" title="~19.3K ETH + OP pools">Fragmented [G]</span> <span class="proof-subtext">(~19.3K ETH + OP pools)</span>`;
+      }
 
       return `
-        <article class="panel-card highlight-card" data-protocol="${escapeHtml(p.protocol)}" tabindex="0" role="button" aria-label="Inspect ${escapeHtml(p.protocol)} 10C diagnostics">
-          <div>
-            <div class="highlight-card-head">
-              <h3 class="highlight-protocol">${escapeHtml(p.protocol)}</h3>
-              ${renderEvidenceBadge(tag, `[${tag}] ${(EVIDENCE_TAXONOMY[tag] && EVIDENCE_TAXONOMY[tag].label) || 'Evidence'}`)}
+        <tr>
+          <td><strong>${escapeHtml(p.protocol)}</strong></td>
+          <td>${treasuryCell}</td>
+          <td><time datetime="${escapeHtml(p.last_updated || '')}">${escapeHtml(p.last_updated || '—')}</time></td>
+          <td class="coverage-actions">
+            <div class="coverage-actions-row">
+              <a class="highlight-chain-link" href="/chains/${escapeHtml(slug)}">Open Report</a>
+              <button type="button" class="coverage-interactive-btn" data-protocol="${escapeHtml(p.protocol)}">Interactive</button>
             </div>
-            <p class="highlight-finding">${escapeHtml(problemText)}</p>
-            ${
-              sourceUrl
-                ? `<p class="highlight-source-line">Primary Source (<time datetime="${escapeHtml(p.last_updated || '')}">${escapeHtml(p.last_updated || '—')}</time>): <a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceHost)}</a></p>`
-                : ''
-            }
-          </div>
-          <div class="highlight-footer">
-            <span>Snapshot ${escapeHtml(p.last_updated || '—')} · ${sourceCount} Sources</span>
-            <a class="highlight-chain-link" href="/chains/${escapeHtml(slug)}">Read Full Chain Diagnostic &rarr;</a>
-          </div>
-        </article>
+          </td>
+        </tr>
       `;
     })
     .join('');
 
-  grid.querySelectorAll('.highlight-card').forEach((card) => {
-    const openProtocol = (e) => {
-      if (e.target && (e.target.closest('.taxonomy-badge') || e.target.closest('a'))) return;
-      const name = card.dataset.protocol;
+  const countEl = document.getElementById('proof-ecosystems-count');
+  if (countEl) countEl.textContent = String(protocols.length);
+
+  const treasuryEl = document.getElementById('proof-treasury-sum');
+  if (treasuryEl) {
+    treasuryEl.textContent = treasurySum > 0 ? `${formatUsdCompact(treasurySum)}+` : '—';
+  }
+
+  const treasuryNoteEl = document.getElementById('proof-treasury-note');
+  if (treasuryNoteEl) {
+    const parts = [`${pricedCount} chains priced`];
+    if (fragmentedCount > 0) parts.push('OP fragmented [G]');
+    treasuryNoteEl.textContent = parts.join(' · ');
+  }
+
+  const eyebrowEl = document.getElementById('highlights-eyebrow');
+  if (eyebrowEl) {
+    eyebrowEl.textContent = `Empirical Snapshots · Public Evidence (${totalSources} Sources Across ${protocols.length} Chains)`;
+  }
+  const subtitleEl = document.getElementById('highlights-subtitle');
+  if (subtitleEl) {
+    subtitleEl.textContent = `Verified baselines and primary-source reports across ${protocols.length} covered ecosystems.`;
+  }
+
+  tbody.querySelectorAll('.coverage-interactive-btn[data-protocol]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.protocol;
       if (!name) return;
       const select = document.getElementById('protocol-select');
       if (select) select.value = name;
       selectProtocol(name, { updateUrl: true });
-      switchTab('diagnostics');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-    card.addEventListener('click', openProtocol);
-    card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openProtocol(e);
-      }
+      switchTab('diagnostics', { updateUrl: true });
     });
   });
+
+  const oldToggle = document.getElementById('highlights-toggle-wrap');
+  if (oldToggle) oldToggle.remove();
 }
 
 function renderTenCExplorer(protocol) {
@@ -822,6 +873,9 @@ async function fetchLivePrices() {
     if (json && json.coins) {
       livePrices = json.coins;
       priceFeedLive = true;
+      if (protocolsData.length > 0) {
+        renderLiveHighlights(protocolsData);
+      }
       if (activeProtocol) {
         renderBaselineMetrics(activeProtocol.baseline_metrics || {});
         initStressTest(activeProtocol);

@@ -15,14 +15,45 @@
     G: { label: 'Evidence gap', def: 'missing, inaccessible or insufficient information', group: 'Missing data, not a variable' }
   };
 
-  const VALID_CHAINS = ['all', 'arbitrum', 'optimism', 'polkadot', 'cardano'];
   let navRoles = [];
+  let allChains = [];
+  let defaultChainId = 'all';
   const state = {
     role: 'ops',
     question: 'stalled-delivery',
     chain: 'all'
   };
   let feedbackTimer = null;
+
+  function toSlug(name) {
+    return String(name || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+  }
+
+  function buildChainDirectory(roles, protocols) {
+    const map = new Map();
+    if (Array.isArray(protocols)) {
+      protocols.forEach((p) => {
+        const label = p && p.protocol ? String(p.protocol).trim() : '';
+        const id = toSlug(label);
+        if (id && !map.has(id)) map.set(id, { id, label });
+      });
+    }
+    if (Array.isArray(roles)) {
+      roles.forEach((r) => {
+        (r.questions || []).forEach((q) => {
+          (q.items || []).forEach((item) => {
+            const id = toSlug(item.chain_slug || item.chain);
+            const label = item.chain || id;
+            if (id && !map.has(id)) map.set(id, { id, label });
+          });
+        });
+      });
+    }
+    return Array.from(map.values());
+  }
 
   function escapeHtml(str) {
     return String(str == null ? '' : str)
@@ -71,7 +102,8 @@
       state.question = matchedQ ? matchedQ.id : qs[0] ? qs[0].id : '';
     }
 
-    state.chain = VALID_CHAINS.includes(chainParam) ? chainParam : 'all';
+    const validIds = ['all', ...allChains.map((c) => c.id)];
+    state.chain = validIds.includes(chainParam) ? chainParam : defaultChainId;
   }
 
   function buildShareSearchAndHash() {
@@ -125,16 +157,13 @@
       .join('');
 
     const chainChoices = [
-      { id: 'all', label: 'All Ecosystems' },
-      { id: 'arbitrum', label: 'Arbitrum' },
-      { id: 'optimism', label: 'Optimism' },
-      { id: 'polkadot', label: 'Polkadot' },
-      { id: 'cardano', label: 'Cardano' }
+      { id: 'all', label: `All Ecosystems (${allChains.length})` },
+      ...allChains
     ];
-    const chainButtons = chainChoices
+    const chainOptions = chainChoices
       .map((c) => {
-        const active = c.id === state.chain;
-        return `<button type="button" class="nav-chain-btn${active ? ' active' : ''}" data-chain="${c.id}" aria-pressed="${String(active)}">${escapeHtml(c.label)}</button>`;
+        const selected = c.id === state.chain ? ' selected' : '';
+        return `<option value="${escapeHtml(c.id)}"${selected}>${escapeHtml(c.label)}</option>`;
       })
       .join('');
 
@@ -142,9 +171,25 @@
       .map((lens) => `<span class="meta-pill">${escapeHtml(lens)}</span>`)
       .join('');
 
+    const selectedChainObj = allChains.find((c) => c.id === state.chain);
+    const emptyFallbackHtml =
+      state.chain !== 'all' && selectedChainObj
+        ? `<div class="nav-result-card">
+            <div>
+              <div class="nav-result-head">
+                <h4 class="nav-result-chain">${escapeHtml(selectedChainObj.label)}</h4>
+              </div>
+              <p class="nav-result-finding">No custom role-navigator summary for this question yet. Inspect the full verified ${escapeHtml(selectedChainObj.label)} 10C diagnostics directly.</p>
+            </div>
+            <div class="nav-result-meta">
+              <a class="highlight-chain-link" href="?chain=${escapeHtml(selectedChainObj.id)}#diagnostics-${escapeHtml(selectedChainObj.id)}">Open ${escapeHtml(selectedChainObj.label)} Interactive Diagnostics &rarr;</a>
+            </div>
+          </div>`
+        : '<div class="timeline-empty">No matching ecosystem entries for this filter [G].</div>';
+
     const cardsHtml =
       ctx.visibleItems.length === 0
-        ? '<div class="timeline-empty">No matching ecosystem entries for this filter [G].</div>'
+        ? emptyFallbackHtml
         : ctx.visibleItems
             .map((item) => {
               const pageLabel =
@@ -175,13 +220,13 @@
     mount.innerHTML = `
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Role-Based Diagnostic Explorer &middot; Public Primary Evidence</span>
+          <span class="section-eyebrow">Role-Based Diagnostic Explorer &middot; Public Evidence</span>
           <h2 id="navigator-heading" class="section-title">Find What You Need by Role</h2>
           <p class="section-subtitle">
             Select your mandate and question to inspect verified [F], [M], and [G] findings across blockchains and ecosystems—with primary-source citations and zero arbitrary scores.
           </p>
         </div>
-        <a class="meta-pill" href="/framework">10C Lenses Reference &rarr;</a>
+        <a class="btn-link-tertiary" href="/framework">10C Lenses Reference &rarr;</a>
       </div>
 
       <div class="panel-card navigator-card">
@@ -197,8 +242,10 @@
           </div>
 
           <div class="nav-step-block nav-step-chains">
-            <span class="nav-step-label">Ecosystem Filter</span>
-            <div id="navigator-chain-bar" class="nav-chain-bar" role="group" aria-label="Filter by Blockchain Ecosystem">${chainButtons}</div>
+            <label for="navigator-chain-select" class="nav-step-label">Ecosystem Filter</label>
+            <div class="select-wrap">
+              <select id="navigator-chain-select" class="protocol-select" aria-label="Filter by Blockchain Ecosystem">${chainOptions}</select>
+            </div>
           </div>
         </div>
 
@@ -211,7 +258,7 @@
             <p id="navigator-active-summary" class="navigator-active-summary">${escapeHtml(ctx.qObj.summary || '')}</p>
           </div>
 
-          <div id="navigator-cards-grid" class="navigator-cards-grid">${cardsHtml}</div>
+          <div id="navigator-cards-grid" class="navigator-cards-grid${ctx.visibleItems.length <= 1 ? ' is-single' : ''}">${cardsHtml}</div>
 
           <div class="navigator-actions">
             <div class="navigator-action-buttons">
@@ -266,6 +313,14 @@
   }
 
   function bindEvents(mount) {
+    mount.addEventListener('change', (e) => {
+      if (e.target && e.target.id === 'navigator-chain-select') {
+        state.chain = e.target.value || 'all';
+        render(mount);
+        syncUrl();
+      }
+    });
+
     mount.addEventListener('click', (e) => {
       const roleBtn = e.target.closest('.nav-role-btn[data-role]');
       if (roleBtn) {
@@ -332,7 +387,7 @@
         if (!ctx) return;
         const scopeLabel =
           state.chain === 'all'
-            ? 'Arbitrum, Optimism, Polkadot, and Cardano'
+            ? allChains.map((c) => c.label).join(', ')
             : (ctx.visibleItems[0] && ctx.visibleItems[0].chain) || state.chain;
         const promptText = [
           `I am acting in the role of "${ctx.roleObj.label}" and researching "${ctx.qObj.label}" across ${scopeLabel} (10C Lenses: ${(ctx.qObj.lenses || []).join(', ')}).`,
@@ -402,13 +457,35 @@
     preserveOverviewTabForNavigatorDeepLink();
 
     try {
-      const res = await fetch('./data/navigator.json', { cache: 'no-store' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const json = await res.json();
+      const [navRes, protoRes] = await Promise.all([
+        fetch('./data/navigator.json', { cache: 'no-store' }),
+        fetch('./data/protocols.json', { cache: 'no-store' }).catch(() => null)
+      ]);
+      if (!navRes.ok) throw new Error(`HTTP ${navRes.status}`);
+      const json = await navRes.json();
       if (!json || !Array.isArray(json.roles) || json.roles.length === 0) {
         throw new Error('navigator.json missing roles array');
       }
+      let protocols = [];
+      if (protoRes && protoRes.ok) {
+        try {
+          const parsedProto = await protoRes.json();
+          if (Array.isArray(parsedProto)) protocols = parsedProto;
+        } catch (_e) {
+          protocols = [];
+        }
+      }
       navRoles = json.roles;
+      allChains = buildChainDirectory(navRoles, protocols);
+      if (protocols.length > 0) {
+        const latest = [...protocols].sort((a, b) =>
+          String(b.last_updated || '').localeCompare(String(a.last_updated || ''))
+        )[0];
+        const latestId = toSlug(latest && latest.protocol);
+        defaultChainId = latestId || (allChains[0] ? allChains[0].id : 'all');
+      } else {
+        defaultChainId = allChains[0] ? allChains[0].id : 'all';
+      }
       applyParamsFromUrl(new URLSearchParams(window.location.search));
       render(mount);
       bindEvents(mount);

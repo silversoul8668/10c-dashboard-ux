@@ -13,6 +13,7 @@
   var Exporter = global.CitadelExport;
   var Leaderboard = global.CitadelLeaderboard;
   var CardStudio = global.CitadelCardStudio;
+  var Era2 = global.CitadelEra2;
   var AgentAPI = global.CitadelAgentAPI;
 
   if (!DATA || !DATA.presets || !DATA.presets.length || !SimCore) return;
@@ -410,6 +411,9 @@
       shareLink.target = '_blank';
       shareLink.rel = 'noopener noreferrer';
       shareLink.textContent = 'Share on X';
+      shareLink.addEventListener('click', function () {
+        Exporter.copyOrDownloadPng(verdict, showToast);
+      });
       actions.appendChild(shareLink);
     }
 
@@ -431,6 +435,15 @@
       actions.appendChild(studioBtn);
     }
 
+    if (Era2) {
+      var era2Btn = document.createElement('button');
+      era2Btn.type = 'button';
+      era2Btn.className = 'btn-era2';
+      era2Btn.textContent = 'Continue to Era 2 (2031\u20132037): Sovereign & Futarchy Lab \u2192';
+      era2Btn.addEventListener('click', function () { openEra2Lab(verdict); });
+      actions.appendChild(era2Btn);
+    }
+
     var replayBtn = document.createElement('button');
     replayBtn.type = 'button';
     replayBtn.className = 'btn-launch';
@@ -441,6 +454,310 @@
     box.appendChild(actions);
     els.verdictOverlay.appendChild(box);
     els.verdictOverlay.classList.add('is-open');
+  }
+
+  function buildEra2SvgChart(years) {
+    var w = 760;
+    var h = 210;
+    var padL = 38;
+    var padR = 18;
+    var padT = 16;
+    var padB = 28;
+    var plotW = w - padL - padR;
+    var plotH = h - padT - padB;
+    var n = years.length;
+
+    function xPos(idx) {
+      return padL + Math.round((idx / Math.max(1, n - 1)) * plotW);
+    }
+    function yPos(val) {
+      var clamped = Math.max(0, Math.min(100, val));
+      return padT + Math.round(plotH - (clamped / 100) * plotH);
+    }
+    function poly(key, scale) {
+      return years.map(function (yr, idx) {
+        return xPos(idx) + ',' + yPos((yr[key] || 0) * scale);
+      }).join(' ');
+    }
+
+    var gridLines = [0, 25, 50, 75, 100].map(function (v) {
+      var y = yPos(v);
+      return '<line x1="' + padL + '" y1="' + y + '" x2="' + (w - padR) + '" y2="' + y + '" stroke="rgba(148,163,184,0.16)" stroke-dasharray="3 3" />' +
+        '<text x="' + (padL - 6) + '" y="' + (y + 4) + '" fill="#64748b" font-size="10" font-family="monospace" text-anchor="end">' + v + '</text>';
+    }).join('');
+
+    var yearLabels = years.map(function (yr, idx) {
+      return '<text x="' + xPos(idx) + '" y="' + (h - 8) + '" fill="#94a3b8" font-size="11" font-family="monospace" text-anchor="middle">' + yr.year + '</text>';
+    }).join('');
+
+    var vaultDots = years.map(function (yr, idx) {
+      return '<circle cx="' + xPos(idx) + '" cy="' + yPos(yr.vault) + '" r="3.5" fill="#00f5ff" />';
+    }).join('');
+    var emisDots = years.map(function (yr, idx) {
+      return '<circle cx="' + xPos(idx) + '" cy="' + yPos(yr.emissionInflow * 2) + '" r="3" fill="#fbbf24" />';
+    }).join('');
+    var revDots = years.map(function (yr, idx) {
+      return '<circle cx="' + xPos(idx) + '" cy="' + yPos(yr.earnedRevenue * 2) + '" r="3" fill="#34d399" />';
+    }).join('');
+
+    return '<svg viewBox="0 0 ' + w + ' ' + h + '" width="100%" height="190" role="img" aria-label="Era 2 Treasury, Emission Inflow, and Earned Service Revenue Chart">' +
+      gridLines + yearLabels +
+      '<polyline fill="none" stroke="#00f5ff" stroke-width="2.5" points="' + poly('vault', 1) + '" />' +
+      '<polyline fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 3" points="' + poly('emissionInflow', 2) + '" />' +
+      '<polyline fill="none" stroke="#34d399" stroke-width="2.5" points="' + poly('earnedRevenue', 2) + '" />' +
+      vaultDots + emisDots + revDots +
+      '</svg>';
+  }
+
+  function openEra2Lab(verdict) {
+    if (!Era2 || !els.era2Modal) return;
+    var state = {
+      futarchyMode: 'commercial_only',
+      identityMode: 'token_weighted',
+      highCourtMode: 'off',
+      honorsProtestMode: 'off',
+      serviceTariffPct: 12
+    };
+    var latestSim = null;
+
+    function runSim() {
+      latestSim = Era2.simulate({
+        era1Verdict: verdict,
+        presetId: verdict.presetId,
+        roleId: verdict.roleId,
+        seedStr: verdict.seedStr,
+        era2Config: {
+          futarchyMode: state.futarchyMode,
+          identityMode: state.identityMode,
+          highCourtMode: state.highCourtMode,
+          honorsProtestMode: state.honorsProtestMode
+        },
+        serviceTariffPct: state.serviceTariffPct
+      });
+      return latestSim;
+    }
+
+    els.era2Modal.innerHTML = '';
+    var card = document.createElement('div');
+    card.className = 'era2-card';
+
+    var head = document.createElement('div');
+    head.className = 'era2-head';
+    var headLeft = document.createElement('div');
+    var kicker = document.createElement('div');
+    kicker.className = 'era2-kicker';
+    kicker.textContent = 'ERA 2 (2031\u20132037) \u2022 SOVEREIGN GOVERNANCE & FUTARCHY LAB';
+    var h2 = document.createElement('h2');
+    h2.textContent = (verdict.chainName || 'Generic DAO') + ' \u2022 Post-Emission Transition';
+    var sub = document.createElement('div');
+    sub.className = 'era2-sub';
+    headLeft.appendChild(kicker);
+    headLeft.appendChild(h2);
+    headLeft.appendChild(sub);
+
+    var statusPill = document.createElement('div');
+    statusPill.className = 'era2-status-pill';
+    head.appendChild(headLeft);
+    head.appendChild(statusPill);
+    card.appendChild(head);
+
+    var controls = document.createElement('div');
+    controls.className = 'era2-controls';
+
+    function makeSelect(labelText, key, options) {
+      var wrap = document.createElement('div');
+      wrap.className = 'era2-field';
+      var lbl = document.createElement('label');
+      lbl.textContent = labelText;
+      var sel = document.createElement('select');
+      options.forEach(function (opt) {
+        var o = document.createElement('option');
+        o.value = opt.value;
+        o.textContent = opt.label;
+        if (state[key] === opt.value) o.selected = true;
+        sel.appendChild(o);
+      });
+      sel.addEventListener('change', function () {
+        state[key] = sel.value;
+        updateView();
+      });
+      wrap.appendChild(lbl);
+      wrap.appendChild(sel);
+      controls.appendChild(wrap);
+    }
+
+    makeSelect('Futarchy Market Scope', 'futarchyMode', [
+      { value: 'off', label: 'Off (Standard Governance)' },
+      { value: 'commercial_only', label: 'Commercial Only (Protects Public Goods)' },
+      { value: 'all_proposals', label: "All Proposals (Goodhart's Law Risk)" }
+    ]);
+    makeSelect('Civic Identity Layer', 'identityMode', [
+      { value: 'token_weighted', label: 'Token-Weighted Voting' },
+      { value: 'soulbound_citizen', label: 'Soulbound Citizen (25m + 90d Penalty)' }
+    ]);
+    makeSelect('Redressal & High Court', 'highCourtMode', [
+      { value: 'off', label: 'Off (No Redressal Cool-Down)' },
+      { value: 'dual_bench_court', label: 'Dual-Bench Court (60d Exit, 7d 85% Recov)' }
+    ]);
+    makeSelect('Civilian Honors & Protest', 'honorsProtestMode', [
+      { value: 'off', label: 'Off (Baseline Protest)' },
+      { value: 'sbt_honors_protest', label: 'Honors SBTs + Sacrifice-Based Protest' }
+    ]);
+    card.appendChild(controls);
+
+    var tariffRow = document.createElement('div');
+    tariffRow.className = 'era2-tariff-row';
+    var tariffHead = document.createElement('div');
+    tariffHead.className = 'era2-tariff-head';
+    var tariffLbl = document.createElement('span');
+    tariffLbl.textContent = 'Post-Emission Service Revenue Tariff (0%\u201330%) \u2022 Recycled Capital != Earned Revenue';
+    var tariffVal = document.createElement('strong');
+    tariffHead.appendChild(tariffLbl);
+    tariffHead.appendChild(tariffVal);
+    var tariffInput = document.createElement('input');
+    tariffInput.type = 'range';
+    tariffInput.min = '0';
+    tariffInput.max = '30';
+    tariffInput.step = '1';
+    tariffInput.value = String(state.serviceTariffPct);
+    tariffInput.setAttribute('aria-label', 'Service Revenue Tariff Percentage');
+    tariffInput.addEventListener('input', function () {
+      state.serviceTariffPct = Number(tariffInput.value);
+      updateView();
+    });
+    tariffRow.appendChild(tariffHead);
+    tariffRow.appendChild(tariffInput);
+    card.appendChild(tariffRow);
+
+    var warningsEl = document.createElement('div');
+    warningsEl.className = 'era2-warnings';
+    card.appendChild(warningsEl);
+
+    var chartWrap = document.createElement('div');
+    chartWrap.className = 'era2-chart-wrap';
+    var chartHead = document.createElement('div');
+    chartHead.className = 'era2-chart-head';
+    chartHead.innerHTML = '<span>2031\u20132037 RUNWAY &amp; REVENUE TRAJECTORY (Recycled Capital != Earned Revenue)</span>' +
+      '<div class="era2-legend">' +
+      '<span><i class="era2-dot" style="background:#00f5ff"></i>Treasury / Vault</span>' +
+      '<span><i class="era2-dot" style="background:#fbbf24"></i>Emission Inflow (x2)</span>' +
+      '<span><i class="era2-dot" style="background:#34d399"></i>Earned Service Revenue (x2)</span>' +
+      '</div>';
+    var chartBody = document.createElement('div');
+    chartWrap.appendChild(chartHead);
+    chartWrap.appendChild(chartBody);
+    card.appendChild(chartWrap);
+
+    var metricsEl = document.createElement('div');
+    metricsEl.className = 'era2-metrics';
+    card.appendChild(metricsEl);
+
+    var shocksEl = document.createElement('div');
+    shocksEl.className = 'era2-shocks';
+    card.appendChild(shocksEl);
+
+    var actions = document.createElement('div');
+    actions.className = 'verdict-actions';
+
+    if (Exporter && Exporter.download11YearPng) {
+      var png11Btn = document.createElement('button');
+      png11Btn.type = 'button';
+      png11Btn.className = 'btn-era2';
+      png11Btn.textContent = 'Download 11-Year PNG';
+      png11Btn.addEventListener('click', function () {
+        Exporter.download11YearPng(verdict, latestSim);
+      });
+      actions.appendChild(png11Btn);
+
+      var share11Link = document.createElement('a');
+      share11Link.className = 'btn-ghost';
+      share11Link.href = Exporter.getXIntentUrl(verdict, global.location.href, latestSim);
+      share11Link.target = '_blank';
+      share11Link.rel = 'noopener noreferrer';
+      share11Link.textContent = 'Share 11-Year on X';
+      share11Link.addEventListener('click', function () {
+        Exporter.copyOrDownload11YearPng(verdict, latestSim, showToast);
+      });
+      actions.appendChild(share11Link);
+    }
+
+    var closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'btn-launch';
+    closeBtn.textContent = 'Back to 2030 Verdict';
+    closeBtn.addEventListener('click', function () {
+      els.era2Modal.classList.remove('is-open');
+    });
+    actions.appendChild(closeBtn);
+    card.appendChild(actions);
+
+    function updateView() {
+      var res = runSim();
+      if (share11Link && Exporter) {
+        share11Link.href = Exporter.getXIntentUrl(verdict, global.location.href, res);
+      }
+      tariffVal.textContent = state.serviceTariffPct + '%';
+      sub.textContent = '2037 Archetype: ' + res.summary.archetype2037 + ' \u2022 ' + res.summary.causalSummary;
+
+      statusPill.textContent = res.summary.finalStatus.toUpperCase();
+      statusPill.className = 'era2-status-pill' +
+        (res.summary.finalStatus === 'Critical' ? ' is-critical' : '') +
+        (res.summary.finalStatus === 'Collapsed' ? ' is-collapsed' : '');
+
+      warningsEl.innerHTML = '';
+      if (res.warnings.builderFlight) {
+        var bw = document.createElement('div');
+        bw.className = 'era2-warning-banner is-danger';
+        bw.textContent = 'BUILDER FLIGHT WARNING: Service Tariff (' + state.serviceTariffPct + '%) exceeds 18% threshold \u2014 builders are migrating off-protocol.';
+        warningsEl.appendChild(bw);
+      }
+      if (res.warnings.goodhartLaw) {
+        var gw = document.createElement('div');
+        gw.className = 'era2-warning-banner';
+        gw.textContent = "GOODHART'S LAW ACTIVE: All-proposals Futarchy crowds out public-goods/builders share and exposes Thin-Liquidity Spoofing.";
+        warningsEl.appendChild(gw);
+      }
+
+      chartBody.innerHTML = buildEra2SvgChart(res.years);
+
+      metricsEl.innerHTML = '';
+      [
+        ['2037 Vault', res.summary.endVault + '%'],
+        ['2037 Builders', res.summary.endBuilders + '%'],
+        ['2037 Trust', res.summary.endTrust + '%'],
+        ['Public-Goods Share', res.summary.avgPublicGoodsSharePct + '%'],
+        ['7-Yr Earned Revenue', res.summary.totalEarnedRevenue + ' idx'],
+        ['7-Yr Emissions', res.summary.totalEmissionInflow + ' idx']
+      ].forEach(function (pair) {
+        var box = document.createElement('div');
+        box.className = 'era2-metric-box';
+        var sp = document.createElement('span');
+        sp.textContent = pair[0];
+        var st = document.createElement('strong');
+        st.textContent = pair[1];
+        box.appendChild(sp);
+        box.appendChild(st);
+        metricsEl.appendChild(box);
+      });
+
+      shocksEl.innerHTML = '';
+      res.shocks.forEach(function (sh) {
+        var badge = document.createElement('div');
+        badge.className = 'era2-shock-badge' + (sh.mitigated ? ' is-mitigated' : '');
+        var shHead = document.createElement('div');
+        shHead.className = 'era2-shock-badge__head';
+        shHead.textContent = sh.year + ' \u2022 ' + sh.name + (sh.mitigated ? ' [SHIELDED]' : ' [HIT]');
+        var shBody = document.createElement('div');
+        shBody.textContent = sh.summary;
+        badge.appendChild(shHead);
+        badge.appendChild(shBody);
+        shocksEl.appendChild(badge);
+      });
+    }
+
+    updateView();
+    els.era2Modal.appendChild(card);
+    els.era2Modal.classList.add('is-open');
   }
 
   function openHallOfFame() {
@@ -734,7 +1051,18 @@
       shareLink.target = '_blank';
       shareLink.rel = 'noopener noreferrer';
       shareLink.textContent = 'Share on X';
+      shareLink.addEventListener('click', function () {
+        Exporter.copyOrDownloadPng(v, showToast);
+      });
       actions.appendChild(shareLink);
+    }
+    if (Era2) {
+      var era2DailyBtn = document.createElement('button');
+      era2DailyBtn.type = 'button';
+      era2DailyBtn.className = 'btn-era2';
+      era2DailyBtn.textContent = 'Continue to Era 2 (2031\u20132037): Sovereign & Futarchy Lab \u2192';
+      era2DailyBtn.addEventListener('click', function () { openEra2Lab(v); });
+      actions.appendChild(era2DailyBtn);
     }
     var backBtn = document.createElement('button');
     backBtn.type = 'button';
@@ -795,6 +1123,10 @@
       els.terminalModal.classList.remove('is-open');
       els.terminalModal.innerHTML = '';
     }
+    if (els.era2Modal) {
+      els.era2Modal.classList.remove('is-open');
+      els.era2Modal.innerHTML = '';
+    }
     setupState.launched = false;
     run = null;
     els.verdictOverlay.classList.remove('is-open');
@@ -844,6 +1176,7 @@
       restartBtn: document.getElementById('restart-btn'),
       cardHost: document.getElementById('card-host'),
       terminalModal: document.getElementById('terminal-modal'),
+      era2Modal: document.getElementById('era2-modal'),
       verdictOverlay: document.getElementById('verdict-overlay')
     };
 

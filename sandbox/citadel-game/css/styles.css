@@ -1680,3 +1680,280 @@ body {
   letter-spacing: 2px;
   margin-bottom: 10px;
 }
+
+
+/* Era 2 (2031-2037): Sovereign Governance & Futarchy Lab */
+.era2-modal.is-open {
+  z-index: 65;
+}
+
+.era2-card {
+  width: min(960px, 95vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: rgba(6, 10, 24, 0.96);
+  border: 1px solid rgba(0, 245, 255, 0.5);
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 0 40px rgba(0, 245, 255, 0.16);
+  color: #e2e8f0;
+}
+
+.era2-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.era2-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--neon-cyan);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.era2-head h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.era2-sub {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.era2-status-pill {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--neon-emerald);
+  color: var(--neon-emerald);
+  background: rgba(52, 211, 153, 0.1);
+}
+
+.era2-status-pill.is-critical {
+  border-color: var(--neon-amber);
+  color: var(--neon-amber);
+  background: rgba(251, 191, 36, 0.1);
+}
+
+.era2-status-pill.is-collapsed {
+  border-color: #fb7185;
+  color: #fb7185;
+  background: rgba(251, 113, 133, 0.1);
+}
+
+.era2-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.era2-field {
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.era2-field label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #cbd5e1;
+  text-transform: uppercase;
+}
+
+.era2-field select {
+  background: #091128;
+  color: #f8fafc;
+  border: 1px solid rgba(0, 245, 255, 0.35);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.era2-tariff-row {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.era2-tariff-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.era2-tariff-head strong {
+  color: var(--neon-cyan);
+}
+
+.era2-tariff-row input[type="range"] {
+  width: 100%;
+  accent-color: #00f5ff;
+  cursor: pointer;
+}
+
+.era2-warnings {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.era2-warning-banner {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border-left: 3px solid var(--neon-amber);
+  background: rgba(251, 191, 36, 0.12);
+  color: #fde68a;
+}
+
+.era2-warning-banner.is-danger {
+  border-left-color: #fb7185;
+  background: rgba(251, 113, 133, 0.14);
+  color: #fecdd3;
+}
+
+.era2-chart-wrap {
+  background: rgba(4, 8, 20, 0.9);
+  border: 1px solid rgba(0, 245, 255, 0.25);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.era2-chart-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.era2-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.era2-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.era2-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.era2-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.era2-metric-box {
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.era2-metric-box span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.era2-metric-box strong {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.era2-shocks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.era2-shock-badge {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(251, 113, 133, 0.45);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.era2-shock-badge.is-mitigated {
+  border-color: rgba(52, 211, 153, 0.5);
+}
+
+.era2-shock-badge__head {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: #f8fafc;
+  margin-bottom: 4px;
+}
+
+.era2-shock-badge.is-mitigated .era2-shock-badge__head {
+  color: var(--neon-emerald);
+}
+
+.era2-shock-badge:not(.is-mitigated) .era2-shock-badge__head {
+  color: #fda4af;
+}
+
+.btn-era2 {
+  background: linear-gradient(135deg, rgba(0, 245, 255, 0.18), rgba(192, 132, 252, 0.22));
+  border: 1px solid var(--neon-cyan);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-era2:hover {
+  box-shadow: 0 0 16px rgba(0, 245, 255, 0.35);
+}

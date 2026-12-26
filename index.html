@@ -68,7 +68,7 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
+      <a class="brand brand-link" href="/">
         <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <rect width="64" height="64" rx="14" fill="#0F172A" />
           <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
@@ -79,7 +79,7 @@
           <span class="brand-title">10C Research</span>
           <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
         </div>
-      </div>
+      </a>
 
       <div class="header-controls">
         <nav class="top-tabs" role="tablist" aria-label="Primary Views">
@@ -92,7 +92,7 @@
             data-tab="overview"
             type="button"
           >
-            Why 10C &amp; Who It Serves
+            Overview
           </button>
           <button
             id="tab-btn-framework"
@@ -103,7 +103,7 @@
             data-tab="framework"
             type="button"
           >
-            The 10C Framework
+            10C Framework
           </button>
           <button
             id="tab-btn-diagnostics"
@@ -114,7 +114,7 @@
             data-tab="diagnostics"
             type="button"
           >
-            Chain Diagnostics &amp; Timelines
+            Chain Diagnostics
           </button>
           <button
             id="tab-btn-applied"
@@ -158,158 +158,171 @@
       role="tabpanel"
       aria-labelledby="tab-btn-overview"
     >
-      <!-- Hero Section (5-Second Value First, Chain-Agnostic) -->
+      <!-- 1. Hero + Live Proof Bar (Above the Fold on 1280px) -->
       <div class="panel-card hero-card">
         <div class="hero-content">
-          <span class="meta-pill">Chain-Agnostic Research Architecture · Version 2</span>
-          <h1 class="hero-title">See how a blockchain ecosystem really works—beyond code and price.</h1>
+          <span class="meta-pill">10C Research Architecture · v2</span>
+          <h1 class="hero-title">Governance and treasury diagnostics—beyond code and price.</h1>
           <p class="hero-lead">
-            Independent, public-evidence diagnostics across 10 dimensions—mapping who gets to participate, how funding and competition work, how teams collaborate, where treasuries deliver, and what records are missing, with zero arbitrary scores.
+            Independent, public-evidence diagnostics across 10 governance, treasury, and delivery dimensions—zero arbitrary scores.
           </p>
           <div class="hero-actions">
-            <a class="btn-primary" href="/chains/cardano">
-              Read a Sample Diagnostic
-            </a>
-            <a class="btn-secondary" href="/framework">
-              Read the 10C Framework &rarr;
-            </a>
-            <a id="hero-method-btn" class="btn-link-tertiary" href="#framework-map">
-              Explore Interactive Map &rarr;
+            <button id="hero-explore-diagnostics-btn" class="btn-primary" type="button">
+              Explore Live Diagnostics
+            </button>
+            <a class="btn-secondary" href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">
+              Book 30-Min Scoping Call
             </a>
           </div>
-          <div class="ten-seconds-strip" aria-label="In 10 Seconds">
-            <div class="ten-sec-item">
-              <span class="ten-sec-label">What this is</span>
-              <p class="ten-sec-text">Independent, public-evidence reports across major blockchain ecosystems.</p>
+          <div class="proof-strip" aria-label="Live Research Proof">
+            <div class="proof-item">
+              <span class="proof-label">Ecosystems Covered</span>
+              <strong id="proof-ecosystems-count" class="proof-value">—</strong>
             </div>
-            <div class="ten-sec-item">
-              <span class="ten-sec-label">Who it's for</span>
-              <p class="ten-sec-text">Foundations, communities, grant committees, delegates, and researchers who want verified facts over hype.</p>
+            <div class="proof-item">
+              <span class="proof-label">Treasury Tracked (USD)</span>
+              <strong id="proof-treasury-sum" class="proof-value">—</strong>
+              <span id="proof-treasury-note" class="proof-sublabel"></span>
             </div>
-            <div class="ten-sec-item">
-              <span class="ten-sec-label">What you can do</span>
-              <p class="ten-sec-text">Click any chain below to inspect its ecosystem across all 10 Cs—or book a custom diagnostic.</p>
+            <div class="proof-item">
+              <span class="proof-label">Diagnostic Dimensions</span>
+              <strong class="proof-value">10</strong>
+            </div>
+            <div class="proof-item">
+              <span class="proof-label">Arbitrary Scores</span>
+              <strong class="proof-value">0 · Public Evidence Only</strong>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- 2. "Have You Heard These?" Blind-Spot Strip -->
+      <section class="section-block" aria-label="Common Governance Blind Spots">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Diagnostic Triggers</span>
+            <h2 class="section-title">Have You Heard These?</h2>
+          </div>
+        </div>
+        <div class="panel-card">
+          <div class="blindspot-grid">
+            <div class="blindspot-item">
+              <p class="blindspot-quote">“Our treasury has years of runway.”</p>
+              <p class="blindspot-reality">Gross vs. net runway and unmodeled burn shocks.</p>
+            </div>
+            <div class="blindspot-item">
+              <p class="blindspot-quote">“Everything is transparent on-chain.”</p>
+              <p class="blindspot-reality">Missing milestone proofs and unverified public records (<span class="taxonomy-badge tag-g">[G]</span>).</p>
+            </div>
+            <div class="blindspot-item">
+              <p class="blindspot-quote">“We already fund grants and committees.”</p>
+              <p class="blindspot-reality">Decision-to-delivery stalls between vote and outcome.</p>
+            </div>
+            <div class="blindspot-item">
+              <p class="blindspot-quote">“Our governance forum is active.”</p>
+              <p class="blindspot-reality">Hidden delegate concentration and low votable-supply turnout.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 4-Step 10C Operating Loop -->
+      <section class="section-block" aria-label="10C Operating Loop">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">How It Works</span>
+            <h2 class="section-title">The 10C Operating Loop</h2>
+          </div>
+          <a class="btn-link-tertiary" href="/framework">Full Framework Reference &rarr;</a>
+        </div>
+        <div class="panel-card">
+          <div class="loop-grid">
+            <div class="loop-step">
+              <span class="loop-num">01</span>
+              <strong class="loop-title">Primary Records</strong>
+              <p class="loop-desc"><span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-m">[M]</span> On-chain logs, budgets, and treasuries.</p>
+            </div>
+            <div class="loop-step">
+              <span class="loop-num">02</span>
+              <strong class="loop-title">10C Diagnostic</strong>
+              <p class="loop-desc">Chain-agnostic 10-dimension institutional diagnostic.</p>
+            </div>
+            <div class="loop-step">
+              <span class="loop-num">03</span>
+              <strong class="loop-title">Bottleneck &amp; Gap Map</strong>
+              <p class="loop-desc">Stalls, voting concentration, and missing proofs.</p>
+            </div>
+            <div class="loop-step">
+              <span class="loop-num">04</span>
+              <strong class="loop-title">System Redesign</strong>
+              <p class="loop-desc">Tailored governance &amp; treasury architecture.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Anti-Bloat Dynamic Ecosystem Coverage Table -->
+      <section class="section-block" aria-label="Ecosystem Coverage">
+        <div class="section-header">
+          <div>
+            <span id="highlights-eyebrow" class="section-eyebrow">Empirical Snapshots · Public Evidence</span>
+            <h2 class="section-title">Ecosystem Coverage</h2>
+            <p id="highlights-subtitle" class="section-subtitle">
+              Verified baselines and primary-source reports across covered ecosystems.
+            </p>
+          </div>
+          <a class="btn-link-tertiary" href="/trust">Method, Independence &amp; Corrections &rarr;</a>
+        </div>
+        <div class="panel-card">
+          <div class="table-scroll">
+            <table class="data-table coverage-table">
+              <thead>
+                <tr>
+                  <th>Ecosystem</th>
+                  <th>Treasury</th>
+                  <th>Snapshot</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="live-highlights-grid">
+                <tr>
+                  <td><strong>Aave</strong></td>
+                  <td><code>$188.04M</code></td>
+                  <td><time datetime="2026-12-24">2026-12-24</time></td>
+                  <td class="coverage-actions"><a href="/chains/aave">Open Report</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Polkadot</strong></td>
+                  <td><code>$20.90M</code></td>
+                  <td><time datetime="2026-12-07">2026-12-07</time></td>
+                  <td class="coverage-actions"><a href="/chains/polkadot">Open Report</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Arbitrum</strong></td>
+                  <td><code>$94.87M</code></td>
+                  <td><time datetime="2026-12-02">2026-12-02</time></td>
+                  <td class="coverage-actions"><a href="/chains/arbitrum">Open Report</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Optimism</strong></td>
+                  <td><code>Not established [G]</code></td>
+                  <td><time datetime="2026-12-02">2026-12-02</time></td>
+                  <td class="coverage-actions"><a href="/chains/optimism">Open Report</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Cardano</strong></td>
+                  <td><code>1.43B ADA</code></td>
+                  <td><time datetime="2026-12-02">2026-12-02</time></td>
+                  <td class="coverage-actions"><a href="/chains/cardano">Open Report</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
 
       <!-- Role-Based Diagnostic Explorer (Isolated Mount) -->
       <section id="navigator" class="section-block navigator-section" aria-label="Find What You Need by Role"></section>
-
-      <!-- Live Ecosystem Highlights Strip (Pre-rendered in static HTML + live-updated by app.js) -->
-      <div class="section-block">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">Empirical Snapshots · Public Primary Sources (156 Total Across 5 Chains)</span>
-            <h2 class="section-title">Live Ecosystem Highlights</h2>
-            <p class="section-subtitle">
-              Open any standalone chain diagnostic page or inspect interactive baselines, public-evidence governance and treasury diagnostics, and historical timelines.
-            </p>
-          </div>
-          <a class="meta-pill" href="/trust">Method, Independence &amp; Corrections &rarr;</a>
-        </div>
-        <div id="live-highlights-grid" class="highlights-grid">
-          <article class="panel-card highlight-card" data-protocol="Arbitrum" tabindex="0">
-            <div>
-              <div class="highlight-card-head">
-                <h3 class="highlight-protocol">Arbitrum</h3>
-                <span class="taxonomy-badge tag-m">[M] Measurement</span>
-              </div>
-              <p class="highlight-finding">
-                Only 299.71M ARB (2.997% of 10B supply) is delegated; top 5 delegates hold 90.25M ARB and just 11 top delegates suffice for Constitutional quorum (150M ARB floor), alongside $94.87M ATMC non-ARB AUM.
-              </p>
-              <p class="highlight-source-line">
-                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
-                <a href="https://arbdata.com/governance/delegates" target="_blank" rel="noopener noreferrer">arbdata.com/governance/delegates</a>
-              </p>
-            </div>
-            <div class="highlight-footer">
-              <span>Snapshot 2026-12-02 · 20 Sources</span>
-              <a class="highlight-chain-link" href="/chains/arbitrum">Read Full Chain Diagnostic &rarr;</a>
-            </div>
-          </article>
-
-          <article class="panel-card highlight-card" data-protocol="Optimism" tabindex="0">
-            <div>
-              <div class="highlight-card-head">
-                <h3 class="highlight-protocol">Optimism</h3>
-                <span class="taxonomy-badge tag-m">[M] Measurement</span>
-              </div>
-              <p class="highlight-finding">
-                56.80M OP (1.32% of 4.295B supply) is delegated on Agora, while 30% of active votable supply (~55.13M OP) sets quorum at 16,540,389 OP (down 43.1% from Aug 2025); Top 10 hold 32.86M OP (57.85% of 56.80M OP delegated; ~59.6% of ~55.13M OP active votable supply; 198.7% of quorum).
-              </p>
-              <p class="highlight-source-line">
-                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
-                <a href="https://vote.optimism.io/delegates" target="_blank" rel="noopener noreferrer">vote.optimism.io/delegates</a>
-              </p>
-            </div>
-            <div class="highlight-footer">
-              <span>Snapshot 2026-12-02 · 26 Sources</span>
-              <a class="highlight-chain-link" href="/chains/optimism">Read Full Chain Diagnostic &rarr;</a>
-            </div>
-          </article>
-
-          <article class="panel-card highlight-card" data-protocol="Polkadot" tabindex="0">
-            <div>
-              <div class="highlight-card-head">
-                <h3 class="highlight-protocol">Polkadot</h3>
-                <span class="taxonomy-badge tag-g">[G] Evidence gap</span>
-              </div>
-              <p class="highlight-finding">
-                Zero DAO-wide quarterly treasury reports located under the Polkadot Forum treasury tag as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026 following $70.60M 2025 spend on OpenGov.Watch basis, -51.3% vs 2024; bounty-level reports exist separately), while live Subsquare (2026-12-07) shows ~$20.90M USD Treasury (24.47M DOT [~$12.75M] + ~$8.15M stablecoins) and ~$5.32M 2026 YTD direct spends.
-              </p>
-              <p class="highlight-source-line">
-                Primary Source (<time datetime="2026-12-07">2026-12-07</time>):
-                <a href="https://forum.polkadot.network/tag/treasury" target="_blank" rel="noopener noreferrer">forum.polkadot.network/tag/treasury</a>
-              </p>
-            </div>
-            <div class="highlight-footer">
-              <span>Snapshot 2026-12-07 · 31 Sources</span>
-              <a class="highlight-chain-link" href="/chains/polkadot">Read Full Chain Diagnostic &rarr;</a>
-            </div>
-          </article>
-
-          <article class="panel-card highlight-card" data-protocol="Cardano" tabindex="0">
-            <div>
-              <div class="highlight-card-head">
-                <h3 class="highlight-protocol">Cardano</h3>
-                <span class="taxonomy-badge tag-m">[M] Measurement</span>
-              </div>
-              <p class="highlight-finding">
-                457.40M ADA enacted in 2026 (+31.8% YoY vs. 2025 spend of 347.03M ADA; 78.0% above ~256.9M ADA/yr inflow) on a 1.434B ADA Treasury (Net-of-Inflow Runway ~7.2 yrs; Gross Static Runway ~3.1 yrs / 37.6 mo); Sundae Contracts 1 flags 73 missing evidence items and 790 of 1,046 DReps (75.5%) are Inactive.
-              </p>
-              <p class="highlight-source-line">
-                Primary Source (<time datetime="2026-12-02">2026-12-02</time>):
-                <a href="https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619" target="_blank" rel="noopener noreferrer">treasury.sundae.fi/budgets</a>
-              </p>
-            </div>
-            <div class="highlight-footer">
-              <span>Snapshot 2026-12-02 · 19 Sources</span>
-              <a class="highlight-chain-link" href="/chains/cardano">Read Full Chain Diagnostic &rarr;</a>
-            </div>
-          </article>
-          <article class="panel-card highlight-card" data-protocol="Aave" tabindex="0">
-            <div>
-              <div class="highlight-card-head">
-                <h3 class="highlight-protocol">Aave</h3>
-                <span class="taxonomy-badge tag-m">[M] Measurement</span>
-              </div>
-              <p class="highlight-finding">
-                $188.04M DAO treasury and $110.7M YTD earned revenue (1.53x OpEx coverage) absorbing &lt;=39,639 ETH (~$53M) rsETH deficit via AIP #565; post-exit consolidation leaves 4 core SPs and 12 voters passed AIP #562 while global delegate portals return 404/NXDOMAIN.
-              </p>
-              <p class="highlight-source-line">
-                Primary Source (<time datetime="2026-12-24">2026-12-24</time>):
-                <a href="https://aave.com/docs/ecosystem/governance.md" target="_blank" rel="noopener noreferrer">aave.com/docs/ecosystem/governance.md</a>
-              </p>
-            </div>
-            <div class="highlight-footer">
-              <span>Snapshot 2026-12-24 · 45 Sources</span>
-              <a class="highlight-chain-link" href="/chains/aave">Read Full Chain Diagnostic &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
 
       <!-- Progressive Disclosure Accordions Below the Fold -->
       <div class="section-block accordion-stack">

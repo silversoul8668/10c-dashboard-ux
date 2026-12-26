@@ -165,6 +165,29 @@
         });
       }
       return verdict;
+    },
+
+    runEra2: function (opts) {
+      var Era2 = global.CitadelEra2;
+      if (!Era2 || typeof Era2.simulate !== 'function') {
+        throw new Error('CitadelEra2 engine is not loaded');
+      }
+      var cfg = opts || {};
+      var era1Verdict = cfg.era1Verdict;
+      if (!era1Verdict) {
+        era1Verdict = this.runStrategy(function (st) {
+          if (st.phase === 'card') return st.currentCard && st.currentCard.choices ? 1 : 'right';
+          return { title: '1.5% LMS Core Stewardship Budget', size: 'medium', structure: 'escrow', guardrails: 'rti-clawback' };
+        }, { chainId: cfg.presetId || 'generic-dao', roleId: cfg.roleId || 'holder', seedStr: cfg.seedStr || 'ERA2-AGENT' });
+      }
+      return Era2.simulate({
+        era1Verdict: era1Verdict,
+        presetId: cfg.presetId || era1Verdict.presetId,
+        roleId: cfg.roleId || era1Verdict.roleId,
+        seedStr: cfg.seedStr || era1Verdict.seedStr,
+        era2Config: cfg.era2Config,
+        serviceTariffPct: cfg.serviceTariffPct
+      });
     }
   };
 

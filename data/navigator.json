@@ -49,6 +49,16 @@
               "source_label": "treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
               "source_url": "https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[G]",
+              "finding": "Standard ARFC-to-stream activation takes ~13–14d (~5d Direct-to-AIP). Aave Labs' $17.5M growth grants use milestone gates ($5M App M1 paid Nov 2026 #26312), whereas base SP retainers use upfront + linear streams, proposed Cayman Aave Foundation (#2d6af) lacks an AIP, and DAO-wide milestone verification % is Not established [G].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
+              "source_url": "https://governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -97,6 +107,16 @@
               "source_label": "cardanofoundation.org/blog/2025-activity-financial-report",
               "source_url": "https://cardanofoundation.org/blog/2025-activity-financial-report",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Following Mar–Apr 2026 exits (BGD, ACI AIP #454, Chaos), 4 core SPs cover $50.98M annualized SP spend ($30.20M + 36.32K AAVE YTD across 9 rows, led by Aave Labs AIP #469 at $21.34M + 13.47K AAVE YTD), while general delegates and all 3 Guardian/V4 SC multisigs (4-of-7, 5-of-9, 5-of-8) receive zero DAO stipends [F].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/expenses",
+              "source_url": "https://aave.tokenlogic.xyz/financials/expenses",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -145,6 +165,16 @@
               "source_label": "treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
               "source_url": "https://treasury.sundae.fi/budgets/9e65e4ed7d6fd86fc4827d2b45da6d2c601fb920e8bfd794b8ecc619",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[G]",
+              "finding": "Global delegate registry and total delegation volume are Not established [G] (vote.onaave.com fails DNS, app.aave.com/governance/delegates returns 404, boardroom.io/aave errors, Snapshot leaderboard hangs), while #23995 Mandatory COI Disclosures was rejected on Snapshot Feb 13, 2026 (603.6K YAE vs. 688.6K NAY).",
+              "snapshot_date": "2026-12-24",
+              "source_label": "snapshot.org/#/s:aavedao.eth/proposal/0xc115a21b8762ede9a4af7421cb66e23fc73982b686706e8c5d858c0b21c53470",
+              "source_url": "https://snapshot.org/#/s:aavedao.eth/proposal/0xc115a21b8762ede9a4af7421cb66e23fc73982b686706e8c5d858c0b21c53470",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -193,6 +223,16 @@
               "source_label": "treasury.sundae.fi/budgets",
               "source_url": "https://treasury.sundae.fi/budgets",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Aave Labs' $17.5M growth grants use milestone gates ($5M App M1 paid Nov 2026 #26312) and SP contracts rely on linear streams with 30d cancellation notice (Certora #562; ACI #454 120d wind-down); DAO-wide milestone verification % is Not established [G].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
+              "source_url": "https://governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
+              "page_url": "/chains/aave"
             }
           ]
         }
@@ -247,6 +287,16 @@
               "source_label": "gov.tools/drep_directory",
               "source_url": "https://gov.tools/drep_directory",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "185.3K AAVE holder addresses ($107.61M Umbrella stakers, 158K Snapshot followers) can vote gaslessly on Snapshot via Governance V3 storage proofs (Polygon/Avalanche) or on-chain AIPs (>=80K AAVE to propose), while global delegate discovery is broken [G] and Aligned Delegates (#24357) stalled May 15.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/aave-token",
+              "source_url": "https://aave.tokenlogic.xyz/financials/aave-token",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -295,6 +345,16 @@
               "source_label": "projectcatalyst.io/funds",
               "source_url": "https://projectcatalyst.io/funds",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "No open micro-grant RFP portal; 4 core SPs (Aave Labs, TokenLogic, LlamaRisk, Certora) hold retainers ($30.20M + 36.32K AAVE YTD) and Merit sunset Nov 2026 for sGHO/Plasma, while general delegates and all 3 Guardian/SC multisigs receive zero DAO stipends [F].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "governance.aave.com/t/arfc-governance-framework-v2/25348",
+              "source_url": "https://governance.aave.com/t/arfc-governance-framework-v2/25348",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -343,6 +403,16 @@
               "source_label": "gov.tools/governance_actions",
               "source_url": "https://gov.tools/governance_actions",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "Track governance across governance.aave.com (4d ARFC), snapshot.org/#/s:aavedao.eth (3d Snapshot), app.aave.com/governance (3d Level 1 AIP + 1d timelock), github.com/aave-dao, and aave.tokenlogic.xyz; Direct-to-AIP skips Snapshot (~5d) and delegate portals return 404/NXDOMAIN [G].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.com/docs/ecosystem/governance.md",
+              "source_url": "https://aave.com/docs/ecosystem/governance.md",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -391,6 +461,16 @@
               "source_label": "gov.tools/api/network/metrics",
               "source_url": "https://gov.tools/api/network/metrics",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Live DAO treasury holds $188.04M (Dec 24, 2026: $81.52M AAVE, $61.79M ETH-correlated, $38.90M stablecoins) alongside $110.7M YTD revenue (1.53x OpEx coverage; $77.62M annualized OpEx), absorbing <=39,639 ETH (~$53M) rsETH deficit in AIP #565 after pausing $50M/yr buybacks Apr 19.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/treasury",
+              "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
+              "page_url": "/chains/aave"
             }
           ]
         }
@@ -445,6 +525,16 @@
               "source_label": "docs.cardano.org/about-cardano/governance-overview",
               "source_url": "https://docs.cardano.org/about-cardano/governance-overview",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "Note Governance V3 AIPs offer only binary YAE/NAY (no Abstain), confirm Level 1 (320K AAVE quorum, 3d vote) vs. Level 2 (1,040K YES, 10d vote) thresholds, and flag that Mandatory COI Disclosures (#23995) was rejected on Snapshot in Feb 2026.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.com/docs/ecosystem/governance.md",
+              "source_url": "https://aave.com/docs/ecosystem/governance.md",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -493,6 +583,16 @@
               "source_label": "gov.tools/api/network/metrics",
               "source_url": "https://gov.tools/api/network/metrics",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Global delegation volume is Not established [G], but on executed AIP #562 (Dec 23, 2026) just 12 voters cast 396.88K AAVE (2.48% of 16M supply) and Top 5 voters held 351.15K AAVE (88.48% of vote weight), clearing the 320,000 AAVE Level 1 quorum alone.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "app.aave.com/governance/v3/proposal/?proposalId=562",
+              "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=562",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -541,6 +641,16 @@
               "source_label": "treasury.sundae.fi/budgets",
               "source_url": "https://treasury.sundae.fi/budgets",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Ask: Are deliverables milestone-gated like Aave Labs' $17.5M growth grants rather than upfront + linear retainers, why use Direct-to-AIP skipping Snapshot, and are related-party voting blocks disclosed despite #23995 COI rejection?",
+              "snapshot_date": "2026-12-24",
+              "source_label": "app.aave.com/governance/v3/proposal/?proposalId=469",
+              "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=469",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -589,6 +699,16 @@
               "source_label": "treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e",
               "source_url": "https://treasury.sundae.fi/budgets/51486a2f1496d4d3a688a9b111971aa9b731ed045d900b601345ca4e",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "$188.04M treasury ($81.52M AAVE at $92.283 snapshot) and $110.7M YTD revenue (1.53x OpEx coverage) precede pending AIP #565 (<=39,639 ETH / ~$53M rsETH closure); TokenLogic reconciles $77.62M annualized OpEx vs. $111.76M Q1–Q4 gross expenses, while DAO-wide verification % is Not established [G].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/statements",
+              "source_url": "https://aave.tokenlogic.xyz/financials/statements",
+              "page_url": "/chains/aave"
             }
           ]
         }
@@ -643,6 +763,16 @@
               "source_label": "treasury.sundae.fi/budgets",
               "source_url": "https://treasury.sundae.fi/budgets",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "Governance Framework v2 (#25348, passed Snapshot Aug 10, 2026) sets >=13d Standard Process (4d ARFC + 1d delay + 3d Snapshot + 1d delay + 3d Level 1 AIP + 1d timelock), ~5d SP Direct-to-AIP, and 10d vote + 7d timelock for Level 2; 4-of-7 / 5-of-9 Guardians handle 0-day emergencies.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "snapshot.org/#/s:aavedao.eth/proposal/0x3e91a954f13f3b65cd4b87b4aaf56ba4f8dc91bfac9f9f1ce03fd619e9ea38f5",
+              "source_url": "https://snapshot.org/#/s:aavedao.eth/proposal/0x3e91a954f13f3b65cd4b87b4aaf56ba4f8dc91bfac9f9f1ce03fd619e9ea38f5",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -691,6 +821,16 @@
               "source_label": "projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026",
               "source_url": "https://projectcatalyst.io/blog/meet-the-12-teams-selected-for-the-catalyst-pilot-2026",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "SP contracts require >=80K AAVE (or 3 whitelisted authors) Snapshot + AIP ($150 asset listing deposit); Direct-to-AIP is SP-only, base SPs use linear streams with 30d cancellation notice, and Aave Labs' $17.5M growth grants use milestone gates ($5M App M1 paid Nov 2026).",
+              "snapshot_date": "2026-12-24",
+              "source_label": "governance.aave.com/t/arfc-governance-framework-v2/25348",
+              "source_url": "https://governance.aave.com/t/arfc-governance-framework-v2/25348",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -739,6 +879,16 @@
               "source_label": "projectcatalyst.io/blog/update-from-the-catalyst-team",
               "source_url": "https://projectcatalyst.io/blog/update-from-the-catalyst-team",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "80K AAVE (~$7.41M) proposal floor and SP-only Direct-to-AIP concentrate governance among 4 core SPs (Aave Labs absorbed ~40 functions via AIP #469; $21.34M + 13.47K AAVE YTD), while BGD/ACI/Chaos exits and dead delegate portals [G] narrowed outside participation.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "app.aave.com/governance/v3/proposal/?proposalId=469",
+              "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=469",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -787,6 +937,16 @@
               "source_label": "treasury.sundae.fi/budgets",
               "source_url": "https://treasury.sundae.fi/budgets",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "$188.04M DAO treasury and $110.7M YTD revenue fund 6m/12m SP linear streams ($30.20M + 36.32K AAVE YTD) and Aave Labs' $17.5M milestone grants ($5M App M1 paid Nov 2026), while $50M/yr buybacks paused Apr 19 to absorb <=39,639 ETH rsETH deficit.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/treasury",
+              "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
+              "page_url": "/chains/aave"
             }
           ]
         }
@@ -841,6 +1001,16 @@
               "source_label": "docs.cardano.org/about-cardano/governance-overview",
               "source_url": "https://docs.cardano.org/about-cardano/governance-overview",
               "page_url": "/framework"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "C4 reconciles $77.62M annualized OpEx separately from $111.76M Q1–Q4 gross expenses (Q2 $62.20M rsETH spike) and marks treasury AAVE at $92.283 snapshot vs. spot, while separating binary YAE/NAY AIP tallies from ACI's #24055 counterfactual [X].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/statements",
+              "source_url": "https://aave.tokenlogic.xyz/financials/statements",
+              "page_url": "/framework"
             }
           ]
         },
@@ -889,6 +1059,16 @@
               "source_label": "treasury.sundae.fi/budgets",
               "source_url": "https://treasury.sundae.fi/budgets",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 24, 2026): global delegate registry & delegation volume (vote.onaave.com DNS fail, /delegates 404, boardroom.io error, Snapshot leaderboard stuck), DAO-wide milestone verification %, systemic feedback-closure %, and Cayman Foundation director pay.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/",
+              "source_url": "https://aave.tokenlogic.xyz/",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -937,6 +1117,16 @@
               "source_label": "10cresearch.vercel.app/llms.txt",
               "source_url": "https://10cresearch.vercel.app/llms.txt",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[F]",
+              "finding": "All 45 verified Aave primary sources (aave.com/docs, app.aave.com/governance, snapshot.org, github.com/aave-dao, aave.tokenlogic.xyz, and governance.aave.com as of 2026-12-24) plus time-series & bottlenecks are structured in /data/protocols.json and /chains/aave.",
+              "snapshot_date": "2026-12-24",
+              "source_label": "10cresearch.vercel.app/data/protocols.json",
+              "source_url": "https://10cresearch.vercel.app/data/protocols.json",
+              "page_url": "/chains/aave"
             }
           ]
         },
@@ -985,6 +1175,16 @@
               "source_label": "gov.tools/api/network/metrics",
               "source_url": "https://gov.tools/api/network/metrics",
               "page_url": "/chains/cardano"
+            },
+            {
+              "chain": "Aave",
+              "chain_slug": "aave",
+              "evidence_code": "[M]",
+              "finding": "Live DAO treasury = $188.04M ($81.52M AAVE at $92.283 snapshot, $61.79M ETH-correlated, $38.90M stablecoins); 2026 YTD revenue = $110.7M (1.53x OpEx vs. $77.62M annualized OpEx; $111.76M Q1–Q4 gross expenses) funding <=39,639 ETH rsETH deficit (AIP #565), while DAO-wide verification % is Not established [G].",
+              "snapshot_date": "2026-12-24",
+              "source_label": "aave.tokenlogic.xyz/financials/treasury",
+              "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
+              "page_url": "/chains/aave"
             }
           ]
         }
