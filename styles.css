@@ -1070,6 +1070,12 @@ a:hover {
   }
 }
 
+@media (max-width: 768px) {
+  .header-controls a[href="/sandbox/citadel-game/"] {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
   .container {
     padding: 0 16px;
@@ -2489,6 +2495,150 @@ button.taxonomy-badge {
   .proof-strip,
   .blindspot-grid,
   .loop-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Services / Build Your Scope */
+.firewall-note {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.scope-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.scope-col {
+  min-width: 0;
+}
+
+.scope-checklist {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+.scope-check-item {
+  border-top: 1px solid var(--border);
+}
+
+.scope-check-item label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.scope-check-item label:hover {
+  color: var(--ink);
+}
+
+.scope-checkbox {
+  margin-top: 3px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.scope-submit-section {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.scope-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.scope-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scope-field-wide {
+  grid-column: 1 / -1;
+}
+
+.scope-input,
+.scope-textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+}
+
+.scope-input:focus,
+.scope-textarea:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.scope-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.scope-status {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.scope-status.is-ok {
+  color: var(--ok);
+}
+
+.scope-status.is-error {
+  color: var(--risk);
+}
+
+.scope-mailto-fallback {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.closing-callout {
+  padding: 14px 20px;
+}
+
+.closing-callout-text {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 820px) {
+  .scope-columns,
+  .scope-form-grid {
     grid-template-columns: 1fr;
   }
 }
