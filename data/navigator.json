@@ -59,6 +59,16 @@
               "source_label": "governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
               "source_url": "https://governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[G]",
+              "finding": "Standard GovernorBravo proposals run 16–23d (7d RFC + 5–7d Snapshot + 2d delay + 7d vote + 2d timelock). Uniswap Unleashed (#82) uses Aera 2-week vaults, whereas DUNI (#90) disbursed $16.5M upfront without milestone escrows and DAO-wide milestone verification % is Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "tally.xyz/gov/uniswap/proposal/90",
+              "source_url": "https://www.tally.xyz/gov/uniswap/proposal/90",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -117,6 +127,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/expenses",
               "source_url": "https://aave.tokenlogic.xyz/financials/expenses",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "Three-pillar split: Uniswap Labs (VC-funded developer/Unichain), Uniswap Foundation (501(c)(4) grantmaker, DUNI Ministerial Agent), and DUNI/UAC (Cowrie $75k compliance admin, 5 UAC members at $200/hr, DIP $94k/mo via StableLab); general delegators remain unpaid [F].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/executed-proposal-90-governance-proposal-establish-uniswap-governance-as-duni-a-wyoming-duna/25770",
+              "source_url": "https://gov.uniswap.org/t/executed-proposal-90-governance-proposal-establish-uniswap-governance-as-duni-a-wyoming-duna/25770",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -175,6 +195,16 @@
               "source_label": "snapshot.org/#/s:aavedao.eth/proposal/0xc115a21b8762ede9a4af7421cb66e23fc73982b686706e8c5d858c0b21c53470",
               "source_url": "https://snapshot.org/#/s:aavedao.eth/proposal/0xc115a21b8762ede9a4af7421cb66e23fc73982b686706e8c5d858c0b21c53470",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[G]",
+              "finding": "Three-pillar split (Labs, Foundation, DUNI/UAC) leaves institutional venture delegates (a16z 15M+ votes, Paradigm) without mandatory binding COI disclosures outside the 5-member UAC charter (#25807), while DAO-wide milestone verification % is Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/uniswap-accountability-committee-charter/25807",
+              "source_url": "https://gov.uniswap.org/t/uniswap-accountability-committee-charter/25807",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -233,6 +263,16 @@
               "source_label": "governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
               "source_url": "https://governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "Uniswap Unleashed (#82) routes liquidity incentives through Aera non-custodial vaults with 2-week tranches and delegate recall hooks, whereas DUNI (#90) transferred $16.5M UNI upfront without milestone escrows and DAO-wide verification % is Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "tally.xyz/gov/uniswap/proposal/90",
+              "source_url": "https://www.tally.xyz/gov/uniswap/proposal/90",
+              "page_url": "/chains/uniswap"
             }
           ]
         }
@@ -297,6 +337,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/aave-token",
               "source_url": "https://aave.tokenlogic.xyz/financials/aave-token",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "407,710 UNI holders and 52,030 registered delegates (~13.5% circulating delegated), yet active on-chain turnout averages 150–350 addresses and 2.5M UNI (~$11.3M) proposal threshold blocks grassroots proposers; unique-human counts are Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "tally.xyz/gov/uniswap/proposals",
+              "source_url": "https://www.tally.xyz/gov/uniswap/proposals",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -355,6 +405,16 @@
               "source_label": "governance.aave.com/t/arfc-governance-framework-v2/25348",
               "source_url": "https://governance.aave.com/t/arfc-governance-framework-v2/25348",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "Uniswap Foundation runs open grants ($14.8M in 2024, $12.4M in Q1 2025), DIP pays $94k/mo across qualified delegates (StableLab), and UAC Season 4 pays $200/hr (40 hrs/mo cap); general retail delegators, forum reviewers, and hackathon hook builders remain unpaid [F].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/uac-season-4-application/25580",
+              "source_url": "https://gov.uniswap.org/t/uac-season-4-application/25580",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -413,6 +473,16 @@
               "source_label": "aave.com/docs/ecosystem/governance.md",
               "source_url": "https://aave.com/docs/ecosystem/governance.md",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "Track governance across gov.uniswap.org (7d RFC), snapshot.org/#/s:uniswapgov.eth (5–7d Temp Check, 10M UNI), tally.xyz/gov/uniswap (2d delay + 7d GovernorBravo vote + 2d timelock), github.com/Uniswap, and EAS contract attestations for DUNI (#90).",
+              "snapshot_date": "2026-12-28",
+              "source_label": "docs.uniswap.org/contracts/v3/guides/governance/overview",
+              "source_url": "https://docs.uniswap.org/contracts/v3/guides/governance/overview",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -471,6 +541,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/treasury",
               "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "DAO Timelock holds 262,272,107 UNI ($1.19B at $4.53 spot, >99.8% native UNI) alongside $60M–$90M/yr protocol fee-switch revenue (#93, #100, #102) covering ~$48M/yr burn; DUNI (#90) holds $16.5M upfront legal/tax reserve without milestone escrows.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "source_url": "https://etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "page_url": "/chains/uniswap"
             }
           ]
         }
@@ -535,6 +615,16 @@
               "source_label": "aave.com/docs/ecosystem/governance.md",
               "source_url": "https://aave.com/docs/ecosystem/governance.md",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "Verify 7d Discourse RFC & 5–7d Snapshot Temperature Check (10M UNI), check whether 40M UNI quorum relies on 15M UNI Treasury Delegations (#25355), and note commercial VC delegates lack mandatory COI disclosures outside the 5-member UAC charter (#25807).",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/uniswap-accountability-committee-charter/25807",
+              "source_url": "https://gov.uniswap.org/t/uniswap-accountability-committee-charter/25807",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -593,6 +683,16 @@
               "source_label": "app.aave.com/governance/v3/proposal/?proposalId=562",
               "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=562",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "Fixed 40,000,000 UNI quorum (~6.66% of circulating supply) and 2.5M UNI proposal threshold concentrate power: Top 10 delegates hold 51.2% of active voting weight (led by a16z with 15M+ votes), while victory margins compressed from 79.4% (2021) to 11.8% (2025).",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/rfc-governance-logistics-improvements/25737",
+              "source_url": "https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -651,6 +751,16 @@
               "source_label": "app.aave.com/governance/v3/proposal/?proposalId=469",
               "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=469",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "Ask: Why rely on 15M UNI temporary Treasury Delegations (#25355) instead of lowering the rigid 40M UNI quorum, are DUNI $16.5M reserve disbursements (#90) tied to public milestones, and will commercial VC delegates adopt binding COI disclosures like the 5-member UAC?",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355",
+              "source_url": "https://gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -709,6 +819,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/statements",
               "source_url": "https://aave.tokenlogic.xyz/financials/statements",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "262,272,107 UNI ($1.19B at $4.53 spot, >99.8% native UNI) in Timelock + $15.81M/30d fee-switch revenue ($60M–$90M/yr) covering ~$48M/yr burn; Aera vaults (#82) support recall hooks, while $16.5M DUNI (#90) disbursed upfront and DAO-wide verification % is Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "source_url": "https://etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "page_url": "/chains/uniswap"
             }
           ]
         }
@@ -773,6 +893,16 @@
               "source_label": "snapshot.org/#/s:aavedao.eth/proposal/0x3e91a954f13f3b65cd4b87b4aaf56ba4f8dc91bfac9f9f1ce03fd619e9ea38f5",
               "source_url": "https://snapshot.org/#/s:aavedao.eth/proposal/0x3e91a954f13f3b65cd4b87b4aaf56ba4f8dc91bfac9f9f1ce03fd619e9ea38f5",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "Standard GovernorBravo proposals span 16–23 days end-to-end: 7d Discourse RFC + 5–7d Snapshot Temperature Check (10M UNI) + 2d voting delay + 7d on-chain vote + 2d timelock execution delay; expedited governance applies to v4 fee parameter additions (#102).",
+              "snapshot_date": "2026-12-28",
+              "source_label": "docs.uniswap.org/contracts/v3/guides/governance/overview",
+              "source_url": "https://docs.uniswap.org/contracts/v3/guides/governance/overview",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -831,6 +961,16 @@
               "source_label": "governance.aave.com/t/arfc-governance-framework-v2/25348",
               "source_url": "https://governance.aave.com/t/arfc-governance-framework-v2/25348",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "Uniswap Unleashed (#82) uses Aera non-custodial vaults with 2-week tranches and delegate recall hooks, whereas Proposal #90 transferred $16.5M UNI upfront to DUNI without programmatic milestone escrows (using EAS contract hashes); UF grants include contractual clawbacks.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "tally.xyz/gov/uniswap/proposal/90",
+              "source_url": "https://www.tally.xyz/gov/uniswap/proposal/90",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -889,6 +1029,16 @@
               "source_label": "app.aave.com/governance/v3/proposal/?proposalId=469",
               "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=469",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "2,500,000 UNI (~$11.3M) on-chain proposal threshold and 10M UNI Snapshot hurdle block independent builders from direct DAO mandates, concentrating core contracts among 5 repeat vendors (Gauntlet, ScopeLift, StableLab, Cowrie, Oku) while routing builders to UF grant rounds.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "tally.xyz/gov/uniswap/proposals",
+              "source_url": "https://www.tally.xyz/gov/uniswap/proposals",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -947,6 +1097,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/treasury",
               "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "$1.19B Timelock treasury (262.27M UNI) and $60M–$90M/yr fee-switch revenue fund ~$48M/yr ecosystem spend across UF grants ($14.8M in 2024; $12.4M in Q1 2025), Aera 2-week liquidity vaults (#82), DIP ($94k/mo), and $16.5M DUNI legal/tax reserve (#90).",
+              "snapshot_date": "2026-12-28",
+              "source_label": "uniswapfoundation.org/",
+              "source_url": "https://uniswapfoundation.org/",
+              "page_url": "/chains/uniswap"
             }
           ]
         }
@@ -1011,6 +1171,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/statements",
               "source_url": "https://aave.tokenlogic.xyz/financials/statements",
               "page_url": "/framework"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "C4 normalizes Uniswap's fixed 40M UNI quorum (~6.66% of circulating supply vs. 4.03% Arbitrum and 4.25% Aave), exposes >99.8% native UNI treasury reflexivity ($1.19B), and isolates 15M UNI Treasury Delegations as an artificial quorum subsidy masking 79.4%->11.8% margin decay.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/t/rfc-governance-logistics-improvements/25737",
+              "source_url": "https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737",
+              "page_url": "/framework"
             }
           ]
         },
@@ -1069,6 +1239,16 @@
               "source_label": "aave.tokenlogic.xyz/",
               "source_url": "https://aave.tokenlogic.xyz/",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[G]",
+              "finding": "Documented [G] gaps (checked Dec 28, 2026): centralized DAO/UF milestone verification % registry, deduplicated unique-human count across 52K delegate addresses, systemic delegate feedback-closure %, external cross-chain governance benchmarks, and binding commercial VC delegate COI rules.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "gov.uniswap.org/",
+              "source_url": "https://gov.uniswap.org/",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -1127,6 +1307,16 @@
               "source_label": "10cresearch.vercel.app/data/protocols.json",
               "source_url": "https://10cresearch.vercel.app/data/protocols.json",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[F]",
+              "finding": "All 17 verified Uniswap primary sources (docs.uniswap.org, tally.xyz/gov/uniswap, snapshot.org, gov.uniswap.org, uniswapfoundation.org, github.com/Uniswap, and Etherscan Timelock as of 2026-12-28) plus time-series & bottlenecks are structured in /data/protocols.json and /chains/uniswap.",
+              "snapshot_date": "2026-12-28",
+              "source_label": "10cresearch.vercel.app/data/protocols.json",
+              "source_url": "https://10cresearch.vercel.app/data/protocols.json",
+              "page_url": "/chains/uniswap"
             }
           ]
         },
@@ -1185,6 +1375,16 @@
               "source_label": "aave.tokenlogic.xyz/financials/treasury",
               "source_url": "https://aave.tokenlogic.xyz/financials/treasury",
               "page_url": "/chains/aave"
+            },
+            {
+              "chain": "Uniswap",
+              "chain_slug": "uniswap",
+              "evidence_code": "[M]",
+              "finding": "DAO Timelock holds 262,272,107 UNI ($1.19B at $4.53 spot, >99.8% native UNI); UNIfication (#93) & #100/#102 17% fee switch generates $15.81M/30d ($60M–$90M/yr) covering ~$48M/yr burn, while $16.5M DUNI reserve lacks milestone escrows and DAO-wide verification % is Not established [G].",
+              "snapshot_date": "2026-12-28",
+              "source_label": "etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "source_url": "https://etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc",
+              "page_url": "/chains/uniswap"
             }
           ]
         }

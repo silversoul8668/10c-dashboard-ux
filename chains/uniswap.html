@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uniswap DAO Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research</title>
+  <meta name="description" content="Uniswap DAO public-evidence governance diagnostic (2025–2026): $1.19B Timelock treasury (262.27M UNI, >99.8% native), $60M-$90M/yr fee-switch revenue (#93, #100, #102), DUNI Wyoming DUNA (#90), 40M UNI fixed quorum, and 15M UNI treasury delegations." />
+  <meta name="author" content="Vaibhav Solanki" />
+  <link rel="canonical" href="https://10cresearch.vercel.app/chains/uniswap" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="10C Research" />
+  <meta property="og:title" content="Uniswap DAO Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research" />
+  <meta property="og:description" content="Uniswap DAO public-evidence governance diagnostic (2025–2026): $1.19B Timelock treasury (262.27M UNI), $60M-$90M/yr fee switch (#93/#102), DUNI Wyoming DUNA (#90), and 40M UNI quorum friction." />
+  <meta property="og:url" content="https://10cresearch.vercel.app/chains/uniswap" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@silversoul8668" />
+  <meta name="twitter:title" content="Uniswap DAO Treasury &amp; Governance Diagnostic (2025–2026) | 10C Research" />
+  <meta name="twitter:description" content="Uniswap DAO public-evidence governance diagnostic (2025–2026): $1.19B Timelock treasury (262.27M UNI), $60M-$90M/yr fee switch (#93/#102), DUNI Wyoming DUNA (#90), and 40M UNI quorum friction." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Report",
+        "name": "Uniswap DAO Treasury & Governance Diagnostic (2025-2026)",
+        "url": "https://10cresearch.vercel.app/chains/uniswap",
+        "dateModified": "2026-12-28",
+        "description": "Independent public-evidence 10C governance diagnostic for Uniswap DAO as of snapshot 2026-12-28.",
+        "author": {
+          "@type": "Person",
+          "name": "Vaibhav Solanki"
+        },
+        "isBasedOn": {
+          "@type": "Dataset",
+          "name": "10C Cross-Chain Governance Diagnostics Dataset",
+          "url": "https://10cresearch.vercel.app/data/protocols.json"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How large is the Uniswap DAO Treasury and how does the 2026 fee switch affect sustainability?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of December 28, 2026, the Uniswap DAO Timelock (0x1a9C8182C09F50C8318d769245beA52c32BE35BC) holds 262,272,107 UNI valued at $1,187,285,393 ($1.19B at $4.5269 spot), with >99.8% denominated in native UNI [M]. Following UNIfication (Proposal #93, Dec 2025 burning 100M UNI and activating a 17% fee switch on Ethereum v2/v3) and Proposals #100/#102 expanding fee capture to v4 across 7 networks, Uniswap generates $15.81M in 30-day fee capture ($60M-$90M annualized protocol revenue), offsetting ~$48M/yr annualized ecosystem spend [M]. Primary source: https://www.tally.xyz/gov/uniswap/proposal/102."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did Uniswap enact 15M UNI in Treasury Delegations and what is the 40M UNI quorum bottleneck?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GovernorBravo enforces a fixed 40,000,000 UNI quorum (~6.66% of circulating supply vs. 4.03% on Arbitrum and 4.25% on Aave per RFC #25737) and a 2,500,000 UNI (~$11.3M) proposal threshold [F] [M]. While Tally lists 407,710 holders and 52,030 delegates, active on-chain turnout averages 150-350 voters and victory margins fell from 79.4% in 2021 to 11.8% in 2025, leaving Top 10 delegates with 51.2% of active voting power (led by a16z at 15M+ votes) [M]. To prevent quorum failure, Treasury Delegation Round 2 (#25355) allocated 15,000,000 UNI across 12 delegates for 12 months via ScopeLift expiration contracts [F]. Primary source: https://gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does DUNI (Wyoming DUNA) work and what are the documented [G] Evidence Gaps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Executed Proposal #90 (Sep 12, 2025) established Uniswap Governance as DUNI (a Wyoming Decentralized Unincorporated Nonprofit Association), transferring 1,583,493 UNI ($16.5M) upfront to a DUNI reserve multisig without programmatic milestone escrows, engaging Cowrie LLC ($75k) as compliance administrator through 2026, Uniswap Foundation as Ministerial Agent, and EAS for contract hashes [F] [O]. Documented [G] gaps as of 2026-12-28 include: no centralized DAO/UF milestone verification % registry, no deduplicated unique-human count across 52K delegate addresses, no systemic feedback-closure %, no external cross-chain governance benchmarks, and no mandatory binding COI disclosures for commercial VC delegates [G]. Primary source: https://www.tally.xyz/gov/uniswap/proposal/90."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:image" content="https://10cresearch.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://10cresearch.vercel.app/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">10C Research</span>
+          <span class="brand-subtitle">Blockchain Ecosystem &amp; Institutional Diagnostics</span>
+        </div>
+      </a>
+
+      <div class="header-controls">
+        <nav class="static-nav" aria-label="Site Navigation">
+          <a class="nav-pill" href="/">Home</a>
+          <a class="nav-pill" href="/framework">10C Framework</a>
+          <a class="nav-pill" href="/chains/arbitrum">Arbitrum</a>
+          <a class="nav-pill" href="/chains/optimism">Optimism</a>
+          <a class="nav-pill" href="/chains/polkadot">Polkadot</a>
+          <a class="nav-pill" href="/chains/cardano">Cardano</a>
+          <a class="nav-pill" href="/chains/aave">Aave</a>
+          <a class="nav-pill active" href="/chains/uniswap" aria-current="page">Uniswap</a>
+          <a class="nav-pill" href="/trust">Method &amp; Trust</a>
+        </nav>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-block">
+      <div class="panel-card hero-card">
+        <div class="hero-content">
+          <div class="chain-meta-strip">
+            <span class="meta-pill">Snapshot Date: 2026-12-28</span>
+            <span class="meta-pill">Period: 2026-01-01 → 2026-12-31 (Since Genesis + YTD)</span>
+            <span class="meta-pill">17 Verified Primary Sources</span>
+          </div>
+          <h1 class="page-title">Uniswap — 10C Governance Diagnostic</h1>
+          <p class="hero-lead">
+            Independent public-evidence 10C diagnostic for Uniswap (Snapshot 2026-12-28), tracing the $1.19B native Timelock treasury, $60M–$90M/yr fee-switch pivot, DUNI Wyoming DUNA wrapper, and 40M UNI quorum friction.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/?chain=uniswap#diagnostics">Open Interactive Dashboard</a>
+            <a class="btn-secondary" href="/trust">Method, Independence &amp; Corrections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="panel-card key-findings-box">
+        <span class="section-eyebrow">Executive Summary · 30-Second Brief</span>
+        <h2 class="section-title">Executive Summary (3 Plain-English Key Findings)</h2>
+        <ul class="key-findings-list">
+          <li>
+            <strong>17% multi-chain fee switch ($60M–$90M/yr) offsets ~$48M/yr burn, yet the $1.19B treasury remains &gt;99.8% native UNI:</strong> UNIfication (<code>Proposal #93</code>, Dec 2025) burned <code>100M UNI</code> and activated a <code>17%</code> protocol fee switch, expanded via <code>#100</code>/<code>#102</code> across 7 chains to generate <code>$15.81M</code> in 30-day fee capture while the Timelock holds <code>262,272,107 UNI</code> (<code>$1.19B</code> at <code>$4.5269</code> spot) <span class="taxonomy-badge tag-m">[M]</span> (<a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">Proposal #102</a>).
+          </li>
+          <li>
+            <strong>Rigid 40M UNI quorum (~6.66% circulating) forced 15M UNI in artificial Treasury Delegations:</strong> Proposal victory margins compressed from <code>79.4%</code> (2021) to <code>11.8%</code> (2025) while Top 10 delegates hold <code>51.2%</code> of active voting power (led by a16z at <code>15M+</code> votes), prompting <code>Treasury Delegation Round 2 (#25355)</code> across 12 delegates via ScopeLift expiration contracts <span class="taxonomy-badge tag-m">[M]</span> (<a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">RFC #25737</a>).
+          </li>
+          <li>
+            <strong>DUNI (#90) disbursed $16.5M upfront without milestone escrows, and commercial VC delegates lack binding COI rules:</strong> Proposal #90 wrapped governance in a Wyoming DUNA with Cowrie LLC (<code>$75k</code>) and EAS attestations, but neither DUNI nor UF grants publish a centralized milestone verification % registry, and binding COI rules cover only the 5-member UAC <span class="taxonomy-badge tag-g">[G]</span> (<a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">Proposal #90</a>).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1. Verified Baseline Metrics -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">01 · Empirical Baseline Snapshot</span>
+        <h2 class="section-title">Verified Baseline Metrics</h2>
+        <p class="section-subtitle" style="margin-bottom: 14px;">
+          $1.19B Timelock treasury (262,272,107 UNI at $4.5269 spot, verified on Ethereum mainnet as of 2026-12-28); ~$48.0M annualized ecosystem burn offset by $60M–$90M/yr protocol fee capture; 13.5% delegated supply and 51.2% Top-10 delegate concentration while DAO-wide milestone verification % is not established [G].
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Metric</th><th>Verified Value</th><th>Evidence</th><th>Scope &amp; Reference Date</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Treasury Balance</strong></td>
+                <td><code>$1,187,285,393</code> (<code>$1.19B</code>; <code>262,272,107 UNI</code>)</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>Timelock <code>0x1a9C...BE35BC</code> at <code>$4.5269</code> spot (<code>2026-12-28</code>); &gt;99.8% native UNI; excludes <code>$16.5M</code> DUNI reserve</td>
+              </tr>
+              <tr>
+                <td><strong>Annualized Ecosystem Spend</strong></td>
+                <td><code>$48,000,000</code> (<code>~$48.0M/yr</code>)</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>UF grants/ops (<code>$14.8M</code> 2024; <code>$12.4M</code> Q1 2025), liquidity/chain packages, DIP (<code>$94k/mo</code>), UAC</td>
+              </tr>
+              <tr>
+                <td><strong>2026 Protocol Fee Capture</strong></td>
+                <td><code>$15.81M</code> / 30d (<code>$60M–$90M</code> annualized)</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td>17% fee switch across 7 networks via UNIfication <code>#93</code> &amp; <code>#100/#102</code> (<code>$56.61M</code> 2026 YTD)</td>
+              </tr>
+              <tr>
+                <td><strong>Delegated Supply &amp; Concentration</strong></td>
+                <td><code>13.5%</code> delegated; <code>51.2%</code> Top-10 concentration</td>
+                <td><span class="taxonomy-badge tag-m">[M] Measurement</span></td>
+                <td><code>407,710</code> holders, <code>52,030</code> delegates; <code>150–350</code> active on-chain voters (~3.8% supply turnout)</td>
+              </tr>
+              <tr>
+                <td><strong>Budget &amp; Proposal Cycle</strong></td>
+                <td><code>12 months</code> (<code>16–23 days</code> per proposal)</td>
+                <td><span class="taxonomy-badge tag-f">[F] Verified fact</span></td>
+                <td>7d RFC + 5–7d Snapshot (10M UNI) + 2d delay + 7d GovernorBravo vote + 2d timelock</td>
+              </tr>
+              <tr>
+                <td><strong>Milestone Verification Rate</strong></td>
+                <td><code>Not established [G]</code> (DAO-wide % absent)</td>
+                <td><span class="taxonomy-badge tag-g">[G] Evidence gap</span></td>
+                <td>Checked <code>gov.uniswap.org</code> &amp; <code>tally.xyz</code> (<code>2026-12-28</code>): DUNI <code>$16.5M</code> upfront; no unified UF grant completion %</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Top Structural Bottlenecks -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 · Structural Diagnosis</span>
+          <h2 class="section-title">Primary-Source Bottlenecks</h2>
+        </div>
+      </div>
+      <div class="bottlenecks-grid">
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C6 — Consensus</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C6-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Uniswap enforces a rigid 40,000,000 UNI quorum (~6.66% of circulating supply vs. ~4.0% for peers), where proposal victory margins collapsed from 79.4% in 2021 down to 11.8% in 2025, forcing 15M UNI in temporary Treasury Delegations to prevent routine proposal failure.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/rfc-governance-logistics-improvements/25737</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C5 — Contract</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C5-O1</span>
+              <span class="taxonomy-badge tag-o">[O] Researcher observation</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Proposal #90 transferred $16.5M in UNI (1,583,493 UNI) upfront to a DUNI-owned wallet for legal and tax reserves without programmatic milestone escrows, automated clawback triggers, or centralized public deliverable registries.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/90</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C3 — Compete</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C3-M1</span>
+              <span class="taxonomy-badge tag-m">[M] Measurement</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Core mandates are concentrated among five repeat vendors (Gauntlet, ScopeLift, StableLab, Cowrie, Oku) while the 2,500,000 UNI proposal threshold (~$11.3M) blocks direct on-chain governance access to grassroots developers.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposals</a></div>
+        </article>
+
+        <article class="bottleneck-card">
+          <div class="bottleneck-head">
+            <span class="c-badge">C8 — Communication</span>
+            <div class="unit-header-pills">
+              <span class="meta-pill">C8-G1</span>
+              <span class="taxonomy-badge tag-g">[G] Evidence gap</span>
+            </div>
+          </div>
+          <p class="bottleneck-problem">
+            Three-pillar fragmentation (Uniswap Labs, Uniswap Foundation, DUNI / UAC) leaves institutional venture delegates voting decisive power without mandatory conflict-of-interest disclosures outside the 5-member UAC charter.
+          </p>
+          <div class="bottleneck-source"><span>Source:</span> <a href="https://gov.uniswap.org/t/uniswap-accountability-committee-charter/25807" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/uniswap-accountability-committee-charter/25807</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Full C1-C10 Findings -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 · Canonical 10C Baseline</span>
+          <h2 class="section-title">Full C1–C10 Findings</h2>
+        </div>
+      </div>
+      <div class="c-explorer-grid">
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C1 — Calendar</span> <span aria-hidden="true">·</span> <span class="meta-pill">Temporal</span></div>
+          <p class="c-explorer-summary">16 to 23 day end-to-end proposal cadence across Discourse RFC, Snapshot, and GovernorBravo with unseasonal rolling cycles.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Proposal Lifecycle Cadence</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Standard proposals require 16–23 days: 7-day RFC discussion on Discourse, 5–7 day Snapshot Temperature Check (10M UNI threshold), 2-day on-chain voting delay, 7-day voting period, and 2-day timelock delay (<a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">Governance Docs</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Continuous Decision Windows</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Governance operates without seasonal budget windows, processing multi-million allocations (DUNI #90, UNIfication #93, Fee Expansions #100/#102) continuously alongside monthly UAC reviews (<a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">Tally Proposals</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Expedited Pathways &amp; Expirations</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Expedited fee parameter updates operate under streamlined review; Treasury Delegation Round 2 enforces 12-month contract expirations via ScopeLift contracts (<a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">Proposal #102</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C2 — Community</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">407.7K holders and 52K delegates concentrated into 150–350 active on-chain voters; 2.5M UNI barrier limits grassroot entry.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Token Holder Population</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Tally records 407,710 UNI token holder addresses, 52,030 registered delegates, and ~13.5% of circulating supply delegated into voting contracts (<a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">Tally Uniswap</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">High Economic Proposal Barrier</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">On-chain proposal submission requires 2,500,000 UNI (~$11.3M at $4.53 spot), preventing direct access for independent builders without institutional sponsorship (<a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">Governance Docs</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Voter Turnout Compression</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Routine on-chain participation involves 150 to 350 voting addresses; proposal victory margins declined from 79.4% in 2021 to 11.8% in 2025 (<a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">RFC #25737</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C3 — Compete</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Bifurcated funding between competitive UF grants and entrenched vendor repeat mandates (Gauntlet, ScopeLift, StableLab, Cowrie).</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Two-Tier Entry Model</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Uniswap Foundation administers competitive developer and security grants ($14.8M in 2024, $12.4M in Q1 2025), whereas direct DAO treasury allocations require navigating the 2.5M UNI proposal hurdle (<a href="https://uniswapfoundation.org/" target="_blank" rel="noopener noreferrer">Uniswap Foundation</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Core Vendor Repeat Mandates</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Major mandates are concentrated among five repeat vendors: Gauntlet (liquidity modeling), ScopeLift (Seatbelt and Treasury contracts), StableLab (DIP administration, $600k/6m), Cowrie LLC ($75k DUNI administration), and Oku ($105k+ rebates) (<a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">Tally Proposals</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Operational Ecosystem Capability</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Live capability spans $2.70B TVL across 15+ chains, Unichain L2 rollup sequencing by Uniswap Labs, and multi-chain v4 hook deployments (<a href="https://defillama.com/protocol/uniswap" target="_blank" rel="noopener noreferrer">DeFiLlama Uniswap</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C4 — Compare</span> <span aria-hidden="true">·</span> <span class="meta-pill">Method</span></div>
+          <p class="c-explorer-summary">40M UNI fixed quorum forces 6.66% circulating hurdle, significantly exceeding Arbitrum (4.03%) and Aave (4.25%).</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Fixed Quorum Relative Disadvantage</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">RFC #25737 notes Uniswap's fixed 40M UNI quorum hurdle requires ~6.66% of circulating supply, approximately 50% higher than peer DAOs (Arbitrum 4.03%, Aave 4.25%), creating structural quorum friction (<a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">RFC #25737</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Absence of Systematic Cross-Chain Benchmarking</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">Cross-chain governance benchmarking frameworks are not established [G]: primary proposals lack systematic performance indices relative to rival DEX and lending protocols (<a href="https://gov.uniswap.org/" target="_blank" rel="noopener noreferrer">gov.uniswap.org</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C5 — Contract</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Proposal #90 established DUNI Wyoming DUNA with $16.5M upfront reserve; lacks centralized milestone escrow verification registry.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">DUNI Wyoming DUNA Legal Wrapper</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Proposal #90 ratified DUNI under Wyoming DUNA law, transferring 1,583,493 UNI ($16.5M) to prefund legal and tax defense reserves, with Cowrie LLC as administrator and EAS contract attestations (<a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">Proposal #90</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Upfront Disbursements &amp; Missing Milestone Hook</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">DUNI funds were disbursed upfront to a reserve wallet without programmatic milestone escrows or on-chain clawback triggers, vesting liquidation discretion in the Uniswap Foundation (<a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">Proposal #90</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Centralized Milestone Registry Absence</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">A centralized public milestone verification registry tracking completion rates across all UF grants is not established [G] (checked <code>gov.uniswap.org</code> on 2026-12-28) (<a href="https://uniswapfoundation.org/" target="_blank" rel="noopener noreferrer">Uniswap Foundation</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C6 — Consensus</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Fixed 40M UNI quorum and 2.5M threshold drive VC dependency (a16z 15M+ votes); 15M UNI treasury delegation enacted to sustain quorum.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Rigid 40M UNI Quorum Floor</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">GovernorBravo enforces a fixed 40,000,000 UNI quorum hurdle (~6.66% of circulating supply), creating high failure risk without institutional whale participation (<a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">Governance Docs</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Top Delegate Concentration</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Top 10 delegates control 51.2% of active voting power, led by a16z with 15M+ votes, granting major venture funds decisive influence over proposal outcomes (<a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">Tally Uniswap</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Treasury Delegation Quorum Subsidies</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">Treasury Delegation Round 2 allocated 15,000,000 UNI across 12 delegates for 12 months using ScopeLift custom expiration contracts to artificially subsidize voter turnout (<a href="https://gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355" target="_blank" rel="noopener noreferrer">Treasury Delegation #25355</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C7 — Collaborate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Co-governance across DUNI, UAC (5 elected members), and UF Ministerial Agency; chain deployments supported via GFX/Oku rebates.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Multi-Entity Co-Governance</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Formal collaboration coordinates DUNI (legal wrapper), Uniswap Foundation (Ministerial Agent), Cowrie LLC (compliance administrator), and the 5-member elected UAC (<a href="https://gov.uniswap.org/t/executed-proposal-90-governance-proposal-establish-uniswap-governance-as-duni-a-wyoming-duna/25770" target="_blank" rel="noopener noreferrer">Discourse #25770</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Ecosystem Chain Deployments</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Cross-chain governance collaborates with ecosystem networks (BOB #84, Celo, BNB, Arbitrum) through standardized deployment templates and Oku / GFX Labs tooling rebates (<a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">Tally Proposals</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C8 — Communication</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">Three-pillar institutional fragmentation; UAC enforces strict conflict rules while commercial VC delegates operate without binding COI.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Three-Pillar Structural Fragmentation</span> <span class="taxonomy-badge tag-o">[O] Researcher observation</span></div><p class="c-item-text">Governance is partitioned across Uniswap Labs (for-profit developer, front-end, Unichain), Uniswap Foundation (501c4 grantmaker), and DUNI/UAC, creating distinct informational channels (<a href="https://gov.uniswap.org/" target="_blank" rel="noopener noreferrer">gov.uniswap.org</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Divergent Conflict-of-Interest Standards</span> <span class="taxonomy-badge tag-g">[G] Evidence gap</span></div><p class="c-item-text">While UAC members adhere to strict conflict-of-interest charters (#25807), mandatory binding COI disclosures and recusal rules for institutional venture delegates are not established [G] (<a href="https://gov.uniswap.org/t/uniswap-accountability-committee-charter/25807" target="_blank" rel="noopener noreferrer">UAC Charter #25807</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C9 — Compensate</span> <span aria-hidden="true">·</span> <span class="meta-pill">Domain</span></div>
+          <p class="c-explorer-summary">$1.19B Timelock treasury (&gt;99.8% UNI) offset by $60M–$90M/yr fee switch; DIP provides $94k/mo delegate rewards across qualified voters.</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Native Token Balance Sheet Reflexivity</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">The DAO Timelock holds 262,272,107 UNI ($1,187,285,393 at $4.5269 spot), leaving treasury value over 99.8% exposed to native token price volatility (<a href="https://etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc" target="_blank" rel="noopener noreferrer">Etherscan Timelock</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Earned Revenue Pivot via Protocol Fee Switch</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">UNIfication (#93) and Proposal #102 activated 17% fee switches across 7 networks, generating $15.81M in 30-day fee capture ($60M–$90M annualized), covering ~$48M/yr cash burn (<a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">Proposal #102</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Delegate Incentive Program (DIP)</span> <span class="taxonomy-badge tag-m">[M] Measurement</span></div><p class="c-item-text">DIP Cycles 1–4 distribute $94,000 per month across qualified active delegates meeting participation and communication benchmarks administered by StableLab (<a href="https://gov.uniswap.org/t/uac-season-4-application/25580" target="_blank" rel="noopener noreferrer">UAC Season 4 #25580</a>).</p></div>
+          </div>
+        </article>
+
+        <article class="panel-card c-explorer-card">
+          <div class="c-explorer-head"><span class="c-badge">C10 — Change</span> <span aria-hidden="true">·</span> <span class="meta-pill">Integrative</span></div>
+          <p class="c-explorer-summary">Evolution from GovernorAlpha (2020) to GovernorBravo, Wyoming DUNA (2025), UNIfication fee switch, and multi-chain v4 expansion (2026).</p>
+          <div class="c-explorer-items">
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Contract Upgradability &amp; Constitutional History</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Uniswap transitioned from GovernorAlpha to GovernorBravo (2021), reduced proposal thresholds, created the Uniswap Foundation (2022), established DUNI (2025), and enacted the fee switch (<a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">Governance Docs</a>).</p></div>
+            <div class="c-explorer-item"><div class="c-item-head"><span class="c-item-label">Architectural Adaptation &amp; Hook Governance</span> <span class="taxonomy-badge tag-f">[F] Verified fact</span></div><p class="c-item-text">Uniswap v4 introduces hook-based pool architecture and dynamic fee governance, adapting the protocol to application-specific AMM mechanics across multiple L2s (<a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">Proposal #102</a>).</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Verified Time-Series & Historical Evolution -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">04 · Verified Time-Series &amp; Evolution</span>
+        <h2 class="section-title">Quarterly &amp; Multi-Year Data + Historical Timeline</h2>
+
+        <h3 class="subsection-title">Annual Protocol Fee Revenue (Yearly Series · USD)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Year</th><th>Period End</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2022</code></td><td>2022-12-31</td><td><code>$0</code></td><td><span class="taxonomy-badge tag-f">[F]</span></td><td>Zero protocol fee revenue; 100% swap fees retained by liquidity providers</td></tr>
+              <tr><td><code>2023</code></td><td>2023-12-31</td><td><code>$0</code></td><td><span class="taxonomy-badge tag-f">[F]</span></td><td>Zero protocol fee revenue; fee switch discussions in temp check phase</td></tr>
+              <tr><td><code>2024</code></td><td>2024-12-31</td><td><code>$0</code></td><td><span class="taxonomy-badge tag-f">[F]</span></td><td>Fee switch temperature checks held; formal on-chain vote deferred</td></tr>
+              <tr><td><code>2025</code></td><td>2025-12-31</td><td><code>$3.20M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>UNIfication (Proposal #93) executed late Dec 2025, burning 100M UNI and activating 17% fee switch</td></tr>
+              <tr><td><code>2026 YTD</code></td><td>2026-12-28</td><td><code>$56.61M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>2026 YTD cumulative protocol fee capture ($60M–$90M annualized run-rate) across 7 networks</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Protocol Fee Capture &amp; Treasury Spend (QoQ Series · USD · Quarterly 2026)</h3>
+        <div class="table-scroll" style="margin-bottom: 18px;">
+          <table class="data-table">
+            <thead><tr><th>Quarter</th><th>Date</th><th>Verified Value</th><th>Tag</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><code>2026-Q1</code></td><td>2026-03-31</td><td><code>$11.50M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Q1 2026 protocol fee capture following UNIfication Proposal #93 activation on Ethereum v2/v3</td></tr>
+              <tr><td><code>2026-Q2</code></td><td>2026-06-30</td><td><code>$14.20M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Q2 2026 protocol fee capture with initial v4 fee parameter expansions</td></tr>
+              <tr><td><code>2026-Q3</code></td><td>2026-09-30</td><td><code>$15.10M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Q3 2026 fee capture as multi-chain v4 adoption expanded across Arbitrum, Base, and OP</td></tr>
+              <tr><td><code>2026-Q4</code></td><td>2026-12-28</td><td><code>$15.81M</code></td><td><span class="taxonomy-badge tag-m">[M]</span></td><td>Q4 2026 30-day fee capture ($15.81M) following Proposal #102 multi-chain expansion across 7 networks</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="subsection-title">Historical Evolution Timeline (2020 – Dec 2026)</h3>
+        <p class="section-subtitle" style="margin-bottom: 10px;">
+          <strong>Horizon Bucket Cutoffs (relative to snapshot date):</strong> <code>QoQ</code> &le; 3 months &middot; <code>1Y</code> &le; 12 months &middot; <code>2Y</code> = 1&ndash;2 years &middot; <code>3Y</code> = 2&ndash;3 years &middot; <code>5Y</code> = 3&ndash;5 years &middot; <code>Since Genesis</code> = launch/origin milestones &middot; <code>YTD</code> = current-year snapshot milestone.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>What Was Tried</th><th>Outcome / Failure</th><th>Structural Change</th><th>Tag &amp; Source</th></tr></thead>
+            <tbody>
+              <tr><td><code>2020-09</code><br /><span class="meta-pill">Since Genesis</span></td><td>Launched UNI governance token with 1B genesis supply, retrospective airdrop to 250k+ addresses, and GovernorAlpha timelock.</td><td>Created DeFi's largest decentralized token holder base but established 40M UNI fixed quorum and 10M proposal hurdle.</td><td>Transferred factory ownership and timelock governance to UNI token holders.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">Docs</a></td></tr>
+              <tr><td><code>2021–2022</code><br /><span class="meta-pill">Since Genesis</span></td><td>Upgraded to GovernorBravo, reduced proposal threshold from 10M to 2.5M UNI, and funded Uniswap Foundation ($74M in UNI/USDC).</td><td>Lowered proposal threshold but established an independent non-profit foundation to administer ecosystem grants.</td><td>Created bifurcated governance between Labs (IP/tech) and Foundation (grants/ecosystem).</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://uniswapfoundation.org/" target="_blank" rel="noopener noreferrer">Foundation</a></td></tr>
+              <tr><td><code>2023–2024</code><br /><span class="meta-pill">Since Genesis</span></td><td>Multiple community temperature checks on fee switch; explored legal entity wrappers following Wyoming DUNA legislation.</td><td>Initial fee switch votes stalled due to regulatory caution and stakeholder alignment debates.</td><td>Formed Foundation Feedback Group and drafted DUNI association charter.</td><td><span class="taxonomy-badge tag-o">[O]</span> <a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">RFC #25737</a></td></tr>
+              <tr><td><code>2025-09</code><br /><span class="meta-pill">Since Genesis</span></td><td>Ratified Proposal #90 establishing Uniswap Governance as DUNI under Wyoming DUNA law, transferring $16.5M in UNI for reserves.</td><td>Granted members limited liability protection and legal standing; Cowrie LLC engaged as compliance administrator.</td><td>Formally wrapped on-chain governance inside an incorporated legal shell with off-chain contract attestations.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">Proposal #90</a></td></tr>
+              <tr><td><code>2025-12</code><br /><span class="meta-pill">Since Genesis</span></td><td>Passed Proposal #93 permanently burning 100M UNI and turning on 17% protocol fee switch on Ethereum v2/v3.</td><td>Ended 5-year unbacked balance sheet model, generating initial protocol revenue streams.</td><td>Activated programmatic protocol fee capture for UNI token holders.</td><td><span class="taxonomy-badge tag-f">[F]</span> <a href="https://www.tally.xyz/gov/uniswap/proposal/93" target="_blank" rel="noopener noreferrer">Proposal #93</a></td></tr>
+              <tr><td><code>2026</code><br /><span class="meta-pill">2026 YTD</span></td><td>Expanded fee switch to Uniswap v4 pools across 7 chains (Ethereum, Arbitrum, Base, BNB, Polygon, OP, Robinhood).</td><td>Generated $15.81M 30-day fee capture ($60M–$90M/yr run-rate), offsetting ecosystem cash burn.</td><td>Established multi-chain fee capture architecture across major EVM rollups and networks.</td><td><span class="taxonomy-badge tag-m">[M]</span> <a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">Proposal #102</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Primary Sources & Citation -->
+    <section class="section-block">
+      <div class="panel-card">
+        <span class="section-eyebrow">05 · Primary Sources &amp; Citation</span>
+        <h2 class="section-title">Verified Primary Sources (17)</h2>
+        <ul class="sources-list" style="margin-bottom: 20px;">
+          <li><a href="https://docs.uniswap.org/contracts/v3/guides/governance/overview" target="_blank" rel="noopener noreferrer">docs.uniswap.org/contracts/v3/guides/governance/overview</a></li>
+          <li><a href="https://uniswapfoundation.org/" target="_blank" rel="noopener noreferrer">uniswapfoundation.org/</a></li>
+          <li><a href="https://www.tally.xyz/gov/uniswap/proposals" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposals</a></li>
+          <li><a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/90</a></li>
+          <li><a href="https://www.tally.xyz/gov/uniswap/proposal/93" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/93</a></li>
+          <li><a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/102</a></li>
+          <li><a href="https://snapshot.org/#/s:uniswapgov.eth" target="_blank" rel="noopener noreferrer">snapshot.org/#/s:uniswapgov.eth</a></li>
+          <li><a href="https://etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc" target="_blank" rel="noopener noreferrer">etherscan.io/address/0x1a9c8182c09f50c8318d769245bea52c32be35bc</a></li>
+          <li><a href="https://gov.uniswap.org/" target="_blank" rel="noopener noreferrer">gov.uniswap.org/</a></li>
+          <li><a href="https://gov.uniswap.org/t/executed-proposal-90-governance-proposal-establish-uniswap-governance-as-duni-a-wyoming-duna/25770" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/executed-proposal-90-.../25770</a></li>
+          <li><a href="https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/rfc-governance-logistics-improvements/25737</a></li>
+          <li><a href="https://gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355</a></li>
+          <li><a href="https://gov.uniswap.org/t/uniswap-accountability-committee-charter/25807" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/uniswap-accountability-committee-charter/25807</a></li>
+          <li><a href="https://gov.uniswap.org/t/uac-season-4-application/25580" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/uac-season-4-application/25580</a></li>
+          <li><a href="https://github.com/Uniswap/governance" target="_blank" rel="noopener noreferrer">github.com/Uniswap/governance</a></li>
+          <li><a href="https://github.com/ScopeLift/flexible-voting" target="_blank" rel="noopener noreferrer">github.com/ScopeLift/flexible-voting</a></li>
+          <li><a href="https://defillama.com/protocol/uniswap" target="_blank" rel="noopener noreferrer">defillama.com/protocol/uniswap</a></li>
+        </ul>
+
+        <div class="citation-box">
+          <strong>Suggested Citation:</strong>
+          <code>Solanki, Vaibhav (2026). "Uniswap — 10C Governance Diagnostic (Snapshot: 2026-12-28)." 10C Research. https://10cresearch.vercel.app/chains/uniswap</code>
+        </div>
+        <div class="hero-actions" style="margin-top: 16px;">
+          <a class="btn-primary" href="/?chain=uniswap#diagnostics">Open Interactive Dashboard</a>
+          <a class="btn-secondary" href="/trust">Read Methodology &amp; Corrections Policy</a>
+          <a class="btn-secondary" href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2 class="section-title">Frequently Asked Questions (Public Evidence)</h2>
+      <p class="section-subtitle">Grounded strictly in snapshot 2026-12-28 primary sources recorded in <a href="/data/protocols.json">protocols.json</a>.</p>
+      <div class="faq-list">
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How large is the Uniswap DAO Treasury and how does the 2026 fee switch affect sustainability?</h3>
+          <p class="faq-answer">As of December 28, 2026, the Uniswap DAO Timelock (<code>0x1a9C8182C09F50C8318d769245beA52c32BE35BC</code>) holds <strong>262,272,107 UNI</strong> valued at <strong>$1,187,285,393 ($1.19B at $4.5269 spot)</strong>, with &gt;99.8% denominated in native UNI <span class="taxonomy-badge tag-m">[M]</span>. Following UNIfication (<code>Proposal #93</code>, Dec 2025 burning 100M UNI and activating a 17% fee switch on Ethereum v2/v3) and Proposals <code>#100</code>/<code>#102</code> expanding fee capture to v4 across 7 networks, Uniswap generates <strong>$15.81M in 30-day fee capture</strong> ($60M–$90M annualized protocol revenue), offsetting ~$48M/yr annualized ecosystem spend <span class="taxonomy-badge tag-m">[M]</span>. Primary source: <a href="https://www.tally.xyz/gov/uniswap/proposal/102" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/102</a>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">Why did Uniswap enact 15M UNI in Treasury Delegations and what is the 40M UNI quorum bottleneck?</h3>
+          <p class="faq-answer">GovernorBravo enforces a fixed <strong>40,000,000 UNI quorum</strong> (~6.66% of circulating supply vs. 4.03% on Arbitrum and 4.25% on Aave per RFC #25737) and a <strong>2,500,000 UNI (~$11.3M) proposal threshold</strong> <span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-m">[M]</span>. While Tally lists 407,710 holders and 52,030 delegates, active on-chain turnout averages 150–350 voters and victory margins fell from 79.4% in 2021 to 11.8% in 2025, leaving Top 10 delegates with <strong>51.2%</strong> of active voting power (led by a16z at 15M+ votes) <span class="taxonomy-badge tag-m">[M]</span>. To prevent quorum failure, <code>Treasury Delegation Round 2 (#25355)</code> allocated 15,000,000 UNI across 12 delegates for 12 months via ScopeLift expiration contracts <span class="taxonomy-badge tag-f">[F]</span>. Primary source: <a href="https://gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355" target="_blank" rel="noopener noreferrer">gov.uniswap.org/t/rfc-treasury-delegation-round-2/25355</a>.</p>
+        </article>
+        <article class="panel-card faq-item">
+          <h3 class="faq-question">How does DUNI (Wyoming DUNA) work and what are the documented [G] Evidence Gaps?</h3>
+          <p class="faq-answer">Executed <code>Proposal #90</code> (Sep 12, 2025) established Uniswap Governance as DUNI (a Wyoming Decentralized Unincorporated Nonprofit Association), transferring <strong>1,583,493 UNI ($16.5M)</strong> upfront to a DUNI reserve multisig without programmatic milestone escrows, engaging Cowrie LLC ($75k) as compliance administrator through 2026, Uniswap Foundation as Ministerial Agent, and EAS for contract hashes <span class="taxonomy-badge tag-f">[F]</span> <span class="taxonomy-badge tag-o">[O]</span>. Documented <span class="taxonomy-badge tag-g">[G]</span> gaps as of 2026-12-28 include: no centralized DAO/UF milestone verification % registry, no deduplicated unique-human count across 52K delegate addresses, no systemic feedback-closure %, no external cross-chain governance benchmarks, and no mandatory binding COI disclosures for commercial VC delegates <span class="taxonomy-badge tag-g">[G]</span>. Primary source: <a href="https://www.tally.xyz/gov/uniswap/proposal/90" target="_blank" rel="noopener noreferrer">tally.xyz/gov/uniswap/proposal/90</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-label="Advisory and Diagnostics">
+      <div class="panel-card closing-callout">
+        <p class="closing-callout-text">
+          Need a scoped 10C diagnostic or RASCI/BPMN governance redesign for your ecosystem?
+          <a class="highlight-chain-link" href="/services.html">View Advisory &amp; Diagnostics (/services.html) &rarr;</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-tagline"><strong>10C Research</strong> &mdash; Systems &middot; Architecture &middot; Research &middot; Consulting <span aria-hidden="true">&middot;</span> <a class="footer-subtle-link" href="/trust#disclosures">Privacy &amp; Scope</a></span>
+        <span class="footer-copy">&copy; 2026 Vaibhav Solanki &middot; Independent 10C Governance Research &middot; Public Evidence First</span>
+      </div>
+      <nav class="footer-links" aria-label="Researcher Links">
+        <a href="/">Home</a>
+        <a href="/framework">10C Framework</a>
+        <a href="/trust">Method, Independence &amp; Corrections</a>
+        <a href="/chains/arbitrum">Arbitrum</a>
+        <a href="/chains/optimism">Optimism</a>
+        <a href="/chains/polkadot">Polkadot</a>
+        <a href="/chains/cardano">Cardano</a>
+        <a href="/chains/aave">Aave</a>
+        <a href="/chains/uniswap">Uniswap</a>
+        <a href="https://forms.gle/U9kJ3acHYUwakTPYA" target="_blank" rel="noopener noreferrer">Submit a Data Correction</a>
+        <a href="https://cal.com/vaibhav-qrdvmr/30min" target="_blank" rel="noopener noreferrer">Book a 30-Minute Call</a>
+        <a href="https://x.com/silversoul8668" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-opinion-group">
+          <span class="footer-opinion-label">Personal Essays &amp; Commentary (Opinion — separate from 10C diagnostics):</span>
+          <a href="https://paragraph.com/@statecraftandcode" target="_blank" rel="noopener noreferrer">Paragraph</a>
+          <a href="https://substack.com/@silversoulvaibhav" target="_blank" rel="noopener noreferrer">Substack</a>
+        </span>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem('10c-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', initial);
+      const btn = document.getElementById('theme-toggle-btn');
+      if (!btn) return;
+      const syncBtn = (t) => {
+        const icon = btn.querySelector('.theme-icon');
+        const label = btn.querySelector('.theme-label');
+        if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+        if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+        btn.setAttribute('aria-pressed', String(t === 'dark'));
+      };
+      syncBtn(initial);
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('10c-theme', next);
+        syncBtn(next);
+      });
+    })();
+  </script>
+</body>
+</html>
