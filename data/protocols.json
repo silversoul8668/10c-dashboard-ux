@@ -1,7 +1,7 @@
 [
   {
     "protocol": "Arbitrum",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "period_start": "2026-01-01",
     "period_end": "2026-12-02",
     "horizon_type": "Since Genesis + YTD",
@@ -39,7 +39,7 @@
       "treasury_native_amount": null,
       "treasury_usd_value": 94870000,
       "treasury_size_usd": 94870000,
-      "valuation_date": "2026-12-27",
+      "valuation_date": "2026-12-28",
       "treasury_scope_note": "ATMC active non-ARB portfolio AUM ($94.87M on arbdata.com as of Dec 2, 2026; $4.87M cumulative interest, 3.64% 30D MA APY); combined DAO ARB+non-ARB headline USD total not established [G] (checked arbdata.com/portfolio-overview and dashboard.arbitrum-opco.com/atmc on 2026-12-02 after legacy Dune deprecation; ATMC IPS marks ARB to zero)",
       "annual_burn_native": null,
       "annual_burn_usd": null,
@@ -513,7 +513,7 @@
   },
   {
     "protocol": "Optimism",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "period_start": "2026-01-01",
     "period_end": "2026-12-02",
     "horizon_type": "Since Genesis + YTD",
@@ -556,7 +556,7 @@
       "treasury_native_amount": null,
       "treasury_usd_value": null,
       "treasury_size_usd": null,
-      "valuation_date": "2026-12-27",
+      "valuation_date": "2026-12-28",
       "treasury_scope_note": "Unified live USD treasury total not established [G] (checked vote.optimism.io and gov.optimism.io on 2026-12-02; vote.optimism.io/info returned route error). Primary forum reports track ~19.3K ETH sequencer treasury, 14.39M OP bought back (755.265 ETH), 777.6M OP Retro Funding preserved, 105.4M OP Governance Fund available, and 546.9M OP Strategic Ecosystem Fund as of Aug 2026",
       "annual_burn_native": null,
       "annual_burn_usd": null,
@@ -884,7 +884,7 @@
       "C6": {
         "code": "C6",
         "name": "C6 — Consensus",
-        "summary": "Quorum shrank 43.1% to 16.54M OP (1.32% supply delegated), allowing just 3 active delegates (17.04M OP) to clear quorum while 7.85M OP of Top-10 power sits inactive, causing 2 SC quorum failures.",
+        "summary": "Quorum shrank 43.1% to 16.54M OP (1.32% supply delegated), allowing just 3 active delegates (17.04M OP) to clear quorum while 7.85M OP of Top-10 power sits inactive, causing 2 Security Council quorum failures.",
         "items": [
           {
             "label": "Formal Authority & Quorum Rules",
@@ -1012,7 +1012,7 @@
             "label": "Institutional Memory & Unresolved Bottlenecks",
             "tag": "I",
             "source_url": "https://vote.optimism.io/delegates",
-            "text": "Agora archives DEFEATED proposals [F]. Unresolved: 43.1% quorum drop (29.05M -> 16.54M OP, 30% of ~55.13M active votable OP) accompanying 2 SC quorum failures [I], missing unified USD treasury/delivery tracker (not established [G]), and OP Enterprise revenues sitting outside buybacks [F]."
+            "text": "Agora archives DEFEATED proposals [F]. Unresolved: 43.1% quorum drop (29.05M -> 16.54M OP, 30% of ~55.13M active votable OP) accompanying 2 Security Council quorum failures [I], missing unified USD treasury/delivery tracker (not established [G]), and OP Enterprise revenues sitting outside buybacks [F]."
           }
         ]
       }
@@ -1020,7 +1020,7 @@
   },
   {
     "protocol": "Polkadot",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "period_start": "2026-01-01",
     "period_end": "2026-12-07",
     "horizon_type": "Since Genesis + YTD",
@@ -1062,13 +1062,13 @@
     ],
     "baseline_metrics": {
       "native_token_symbol": "DOT",
-      "dot_price_usd": 0.540273,
+      "dot_price_usd": 0.517743,
       "dot_price_source": "Subsquare implied valuation ($0.5211/DOT across sub-accounts; UI does not attribute feed; DeFiLlama coins.llama.fi/prices/current/coingecko:polkadot spot = $0.5254 on 2026-12-07)",
       "treasury_native_amount": 24468168,
       "treasury_stablecoins_usd": 8153320,
-      "treasury_usd_value": 21372806.79,
-      "treasury_size_usd": 21372806.79,
-      "valuation_date": "2026-12-27",
+      "treasury_usd_value": 20821538.48,
+      "treasury_size_usd": 20821538.48,
+      "valuation_date": "2026-12-28",
       "treasury_scope_note": "Live Subsquare Treasury total $20,903,682 (~$20.90M USD) on a single 2026-12-07 snapshot, comprising 24,468,168 DOT (~24.47M DOT; ~$12.75M USD at Subsquare's implied ~$0.5211/DOT rate—spot price source not attributed on Subsquare UI) plus $8,153,320 stablecoins (~$8.15M: 3,148,700 USDC + 5,004,620 USDT; Multi-Asset Bounties hold an extra $229.24K outside the headline total). Balance fell from $57.84M at end-2025 (31.95M DOT + stablecoins/loans in Q4 2025 Report) primarily from DOT spot-price drawdown alongside -7.48M DOT net holdings decline and scope differences vs. ~$5.32M 2026 YTD Subsquare direct spends. Zero DAO-wide quarterly treasury reports located under the Polkadot Forum treasury tag (forum.polkadot.network/tag/treasury) as of 2026-12-07 (latest found: 2025-Q4 posted Jan 2026; bounty-level reports exist separately) [G]",
       "annual_burn_native": null,
       "annual_burn_usd": null,
@@ -2050,7 +2050,7 @@
     "period_end": "2026-12-24",
     "horizon_type": "Since Genesis + YTD",
     "homepage_highlight_tag": "M",
-    "homepage_highlight": "$188.04M DAO treasury and $110.7M YTD earned revenue (1.53x OpEx coverage) absorbing <=39,639 ETH (~$53M) rsETH deficit via AIP #565; post-exit consolidation leaves 4 core SPs and 12 voters passed AIP #562 while global delegate portals return 404/NXDOMAIN.",
+    "homepage_highlight": "$188.04M DAO treasury and $110.7M YTD earned revenue (1.43x vs. $77.62M annualized OpEx; 1.53x on $108.9M / $71.0M YTD in #26798) absorbing <=39,639 ETH (~$53M) rsETH deficit via AIP #565; post-exit consolidation leaves 4 core SPs and 12 voters passed AIP #562 while global delegate portals return 404/NXDOMAIN.",
     "primary_sources": [
       "https://aave.com/docs/ecosystem/governance.md",
       "https://aave.com/docs/ecosystem/aave.md",
@@ -2112,7 +2112,7 @@
       "delegate_turnout_note": "Global voting-power delegation % is not established [G]: vote.onaave.com fails DNS, app.aave.com/governance/delegates returns 404, boardroom.io/aave errors, and Snapshot leaderboard hangs indefinitely. Observed live on-chain turnout on executed AIP #562 (Dec 23, 2026) was 396.88K AAVE (2.48% of 16M fixed supply) across 12 voters.",
       "budget_cycle_months": 12,
       "milestone_verification_rate_pct": null,
-      "milestone_verification_note": "Not established [G]: checked governance.aave.com and aave.tokenlogic.xyz on 2026-12-24; Aave Labs' $17.5M product grants use milestone gates ($5M Aave App M1 paid Nov 2026), whereas base SP retainers use upfront + linear streams without a unified DAO-wide milestone verification % registry."
+      "milestone_verification_note": "Not established [G]: checked governance.aave.com and aave.tokenlogic.xyz on 2026-12-24; Aave Labs' $17.5M product grants use milestone gates ($5M Aave App M1 verified paid Nov 2026 #26312; remaining $12.5M milestone-gated/pending), whereas base SP retainers use upfront + linear streams without a unified DAO-wide milestone verification % registry."
     },
     "bottlenecks": [
       {
@@ -2267,7 +2267,7 @@
         "date_or_quarter": "2026-Q4 (Dec 24, 2026 Snapshot)",
         "horizon_bucket": "YTD",
         "what_was_tried": "Aave Foundation Phase 1 (#2d6af) passed Oct 10 Snapshot (572.7K For, AIP pending); Umbrella ($3.13M/yr max) & Certora ($2.1M AIP #562) renewed; Legacy V1–V3.7 sunset (#26823); AIP #565 (<=39,639 ETH) open Dec 24.",
-        "outcome_or_failure": "$188.04M treasury and $110.7M YTD revenue (1.53x OpEx coverage) funded $53M WETH deficit closure without AAVE sales; AIP #562 passed with 12 voters (Top 5 = 88.48%) while global delegate links return 404/NXDOMAIN.",
+        "outcome_or_failure": "$188.04M treasury and $110.7M YTD revenue (1.43x vs. $77.62M annualized OpEx; 1.53x on $108.9M / $71.0M YTD in #26798) funded $53M WETH deficit closure without AAVE sales; AIP #562 passed with 12 voters (Top 5 = 88.48%) while global delegate links return 404/NXDOMAIN.",
         "structural_change": "Demonstrated earned-revenue resilience alongside severe voting concentration and missing delegate discovery.",
         "evidence_code": "M",
         "source_url": "https://app.aave.com/governance/v3/proposal/?proposalId=565"
@@ -2475,7 +2475,7 @@
       "C9": {
         "code": "C9",
         "name": "C9 — Compensate",
-        "summary": "$110.7M YTD earned revenue (1.53x OpEx) sustains $77.62M annualized OpEx ($30.20M + 36.32K AAVE YTD SPs); stkAAVE cut to 150 AAVE/day (AIP #491), and delegates plus all 3 Guardian/SC multisigs receive zero DAO stipends.",
+        "summary": "$110.7M YTD earned revenue (1.43x vs. $77.62M annualized OpEx; 1.53x on $108.9M / $71.0M YTD in #26798) sustains $77.62M annualized OpEx ($30.20M + 36.32K AAVE YTD SPs); stkAAVE cut to 150 AAVE/day (AIP #491), and delegates plus all 3 Guardian/SC multisigs receive zero DAO stipends.",
         "items": [
           {
             "label": "Public Treasury-Funded",
@@ -2563,9 +2563,9 @@
     "baseline_metrics": {
       "native_token_symbol": "UNI",
       "treasury_native_amount": 262272107,
-      "treasury_usd_value": 1187285393,
-      "treasury_size_usd": 1187285393,
-      "uni_price_usd": 4.526922,
+      "treasury_usd_value": 1172667976.23,
+      "treasury_size_usd": 1172667976.23,
+      "uni_price_usd": 4.471188,
       "valuation_date": "2026-12-28",
       "treasury_scope_note": "$1.19B in DAO Timelock contract (0x1a9C8182C09F50C8318d769245beA52c32BE35BC) holding 262,272,107 UNI (verified via Ethereum mainnet eth_call balance query) valued at $4.5269 as of 2026-12-28 (>99.8% native UNI concentration); excludes $16.5M (1,583,493 UNI) transferred to DUNI legal reserve multisig.",
       "annual_burn_native": null,
@@ -2639,7 +2639,7 @@
           "date": "2026-12-28",
           "value": 15810000,
           "tag": "M",
-          "note": "Q4 2026 30-day fee capture ($15.81M) following Proposal #102 multi-chain expansion across 7 networks"
+          "note": "Q4 2026 30-day peak fee capture ($15.81M) following Proposal #102 multi-chain expansion across 7 networks (2026 YTD sum across Q1–Q4 = $56.61M)"
         }
       ]
     },
@@ -2680,7 +2680,7 @@
           "date": "2026-12-28",
           "value": 56610000,
           "tag": "M",
-          "note": "2026 YTD cumulative protocol fee capture ($60M-$90M annualized run-rate) across 7 networks"
+          "note": "2026 YTD cumulative protocol fee capture across Q1–Q4 ($56.61M; $60M-$90M/yr full-year/projected annualized run-rate, vs. Q4 30-day peak of $15.81M) across 7 networks"
         }
       ]
     },
@@ -2734,7 +2734,7 @@
         "date_or_quarter": "2026 (Proposals #100, #102: v4 Multi-Chain Expansion)",
         "horizon_bucket": "2026 YTD",
         "what_was_tried": "Expanded fee switch to Uniswap v4 pools across 7 chains (Ethereum, Arbitrum, Base, BNB, Polygon, OP, Robinhood).",
-        "outcome_or_failure": "Generated $15.81M 30-day fee capture ($60M-$90M/yr run-rate), offsetting ecosystem cash burn.",
+        "outcome_or_failure": "Generated $15.81M Q4 30-day peak fee capture ($56.61M 2026 YTD; $60M-$90M/yr full-year/projected run-rate), offsetting ecosystem cash burn.",
         "structural_change": "Established multi-chain fee capture architecture across major EVM rollups and networks.",
         "evidence_code": "M",
         "source_url": "https://www.tally.xyz/gov/uniswap/proposal/102"
@@ -2750,7 +2750,7 @@
             "label": "Proposal Lifecycle Cadence",
             "tag": "F",
             "source_url": "https://docs.uniswap.org/contracts/v3/guides/governance/overview",
-            "text": "Standard proposals require 16-23 days: 7-day RFC discussion on Discourse, 5-7 day Snapshot Temperature Check (10M UNI threshold), 2-day on-chain voting delay, 7-day voting period, and 2-day timelock delay."
+            "text": "Standard proposals require 23-25 days end-to-end: 7-day RFC discussion on Discourse, 5-7 day Snapshot Temperature Check (10M UNI threshold), 2-day on-chain voting delay, 7-day voting period, and 2-day timelock delay."
           },
           {
             "label": "Continuous Decision Windows",
@@ -2819,13 +2819,13 @@
       "C4": {
         "code": "C4",
         "name": "C4 — Compare",
-        "summary": "40M UNI fixed quorum forces 6.66% circulating hurdle, significantly exceeding Arbitrum (4.03%) and Aave (4.25%).",
+        "summary": "40M UNI fixed quorum forces 6.66% circulating hurdle, significantly exceeding Arbitrum (4.03%) and Aave (4.25% as cited in RFC #25737; Aave V3 uses 2.00% Level 1 / 6.50% Level 2).",
         "items": [
           {
             "label": "Fixed Quorum Relative Disadvantage",
             "tag": "M",
             "source_url": "https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737",
-            "text": "RFC #25737 notes Uniswap's fixed 40M UNI quorum hurdle requires ~6.66% of circulating supply, approximately 50% higher than peer DAOs (Arbitrum 4.03%, Aave 4.25%), creating structural quorum friction."
+            "text": "RFC #25737 notes Uniswap's fixed 40M UNI quorum hurdle requires ~6.66% of circulating supply, approximately 50% higher than peer DAOs (Arbitrum 4.03%, Aave 4.25% in RFC #25737's peer table; Aave Governance V3 itself sets 320K AAVE = 2.00% Level 1 and 1,040K AAVE = 6.50% Level 2), creating structural quorum friction."
           },
           {
             "label": "Absence of Systematic Cross-Chain Benchmarking",
@@ -2938,7 +2938,7 @@
             "label": "Earned Revenue Pivot via Protocol Fee Switch",
             "tag": "M",
             "source_url": "https://www.tally.xyz/gov/uniswap/proposal/102",
-            "text": "UNIfication (#93) and Proposal #102 activated 17% fee switches across 7 networks, generating $15.81M in 30-day fee capture ($60M-$90M annualized), covering ~$48M/yr cash burn."
+            "text": "UNIfication (#93) and Proposal #102 activated 17% fee switches across 7 networks, generating $15.81M in Q4 30-day peak fee capture ($56.61M 2026 YTD; $60M-$90M/yr full-year/projected run-rate), covering ~$48M/yr cash burn."
           },
           {
             "label": "Delegate Incentive Program (DIP)",
