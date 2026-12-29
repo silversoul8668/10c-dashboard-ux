@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask the public record | 10C Research</title>
+  <meta name="description" content="Say who you are, choose an ecosystem and ask about its votes, money and decisions. Sourced answers from 10C Research." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/ask.css" />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('10c-theme'); } catch (e) {}
+      var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : dark ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body class="ask-page">
+  <a class="ask-skip" href="#ask-main">Skip to the conversation</a>
+  <header class="site-header">
+    <div class="ask-header">
+      <a class="brand brand-link" href="/">
+        <svg class="brand-logo" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A" />
+          <line x1="11" y1="21.5" x2="11" y2="42.5" stroke="#F8FAFC" stroke-width="4.6" stroke-linecap="round" />
+          <ellipse cx="24.2" cy="32" rx="5.8" ry="10.5" stroke="#F8FAFC" stroke-width="4.6" />
+          <path d="M 54.2 24.6 A 9.5 10.5 0 1 0 54.2 39.4" stroke="#38BDF8" stroke-width="4.6" stroke-linecap="round" />
+        </svg>
+        <span class="brand-title">10C Research</span>
+      </a>
+      <div class="ask-header-links">
+        <a href="/">Browse everything</a>
+        <button id="ask-theme" class="ask-text-btn" type="button">Dark mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ask-main" class="ask-layout" tabindex="-1">
+    <div class="ask-column">
+      <section id="ask-intro" class="ask-intro">
+        <h1>Ask the public record.</h1>
+        <p>How six blockchain ecosystems vote, spend and deliver. Every answer names its source, and says so when the evidence is missing.</p>
+      </section>
+      <div id="ask-turns"></div>
+      <div id="ask-next"><p>Loading the questions…</p></div>
+      <noscript><p>This page needs JavaScript. You can read the same research on the <a href="/chains/cardano">chain pages</a>.</p></noscript>
+    </div>
+    <aside id="ask-trail" class="ask-trail" aria-label="Your questions so far" hidden></aside>
+  </main>
+
+  <footer class="ask-footer">
+    <p>Prototype. The findings are unchanged from the 10C dataset; the questions, follow-ups, illustrations and their captions are a draft for 10C Research to review.</p>
+    <p>Read about the <a href="/trust">method and corrections</a>.</p>
+  </footer>
+  <script src="/ask.js"></script>
+</body>
+</html>

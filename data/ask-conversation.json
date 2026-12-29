@@ -1,0 +1,411 @@
+{
+  "status": "draft",
+  "note": "Conversation wording for /ask. Findings are not stored here: they are read unchanged from navigator.json. 'ask' is the visitor's question, {chain} is replaced by the ecosystem name. 'next' lists follow-ups in the order they are offered.",
+  "roles": [
+    {
+      "id": "delegate",
+      "label": "A delegate or DRep",
+      "hint": "You vote on behalf of others.",
+      "prompt": "You vote on {chain}. What do you want to know?",
+      "as": "a delegate",
+      "questions": {
+        "pre-vote-check": {
+          "ask": "What should I check before I vote on {chain}?",
+          "short": "What to check first",
+          "next": [
+            {
+              "id": "accountability-questions",
+              "why": "Turn those checks into questions for the proposer."
+            },
+            {
+              "id": "power-quorum",
+              "why": "See how much your vote weighs against the largest holders."
+            },
+            {
+              "id": "delegate-treasury",
+              "why": "If the proposal spends money, look at what it draws from."
+            }
+          ]
+        },
+        "power-quorum": {
+          "ask": "Who holds the voting power on {chain}?",
+          "short": "Who holds the power",
+          "next": [
+            {
+              "id": "pre-vote-check",
+              "why": "Go through the voting rules before you cast yours."
+            },
+            {
+              "id": "accountability-questions",
+              "why": "Find out what to press a proposer on."
+            },
+            {
+              "id": "delegate-treasury",
+              "why": "See the treasury those votes control."
+            }
+          ]
+        },
+        "accountability-questions": {
+          "ask": "What should I ask a proposer on {chain}?",
+          "short": "What to ask the proposer",
+          "next": [
+            {
+              "id": "delegate-treasury",
+              "why": "Check the treasury figures behind their request."
+            },
+            {
+              "id": "pre-vote-check",
+              "why": "Go through the voting rules while you wait for a reply."
+            },
+            {
+              "id": "power-quorum",
+              "why": "See who else needs convincing."
+            }
+          ]
+        },
+        "delegate-treasury": {
+          "ask": "How big is the {chain} treasury, and what can’t we see?",
+          "short": "The treasury and its blind spots",
+          "next": [
+            {
+              "id": "accountability-questions",
+              "why": "Ask the proposer about those blind spots."
+            },
+            {
+              "id": "power-quorum",
+              "why": "See who decides how it is spent."
+            },
+            {
+              "id": "pre-vote-check",
+              "why": "Go through the voting rules before you decide."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "community",
+      "label": "A community member",
+      "hint": "You hold tokens, use the network or want to take part.",
+      "prompt": "You’re part of the {chain} community. What do you want to know?",
+      "as": "a community member",
+      "questions": {
+        "community-roles": {
+          "ask": "What can I do on {chain}?",
+          "short": "What you can do",
+          "next": [
+            {
+              "id": "work-compensation",
+              "why": "See which of those roles are paid."
+            },
+            {
+              "id": "follow-decisions",
+              "why": "Find where the conversation happens before you join it."
+            },
+            {
+              "id": "community-treasury",
+              "why": "See the money the community decides on."
+            }
+          ]
+        },
+        "work-compensation": {
+          "ask": "Where can I get paid for contributing to {chain}?",
+          "short": "Where the paid work is",
+          "next": [
+            {
+              "id": "community-roles",
+              "why": "See the other ways to take part, paid or not."
+            },
+            {
+              "id": "community-treasury",
+              "why": "See where that money comes from."
+            },
+            {
+              "id": "follow-decisions",
+              "why": "Know where new openings are discussed."
+            }
+          ]
+        },
+        "follow-decisions": {
+          "ask": "How do I follow decisions on {chain}?",
+          "short": "How to follow decisions",
+          "next": [
+            {
+              "id": "community-roles",
+              "why": "Go from following to taking part."
+            },
+            {
+              "id": "community-treasury",
+              "why": "See what most of the decisions are about: money."
+            },
+            {
+              "id": "work-compensation",
+              "why": "Find out if your time can be paid."
+            }
+          ]
+        },
+        "community-treasury": {
+          "ask": "How big is the {chain} treasury, and where does the money go?",
+          "short": "The treasury and where it goes",
+          "next": [
+            {
+              "id": "work-compensation",
+              "why": "See if some of it could pay for your work."
+            },
+            {
+              "id": "follow-decisions",
+              "why": "Follow the next spending decision as it happens."
+            },
+            {
+              "id": "community-roles",
+              "why": "Find your part in deciding."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "builder",
+      "label": "A builder or provider",
+      "hint": "You want funding for your work.",
+      "prompt": "You build on {chain}. What do you want to know?",
+      "as": "a builder",
+      "questions": {
+        "timelines": {
+          "ask": "How long does approval take on {chain}?",
+          "short": "How long approval takes",
+          "next": [
+            {
+              "id": "contracts-milestones",
+              "why": "See what you need before that clock starts."
+            },
+            {
+              "id": "governance-friction",
+              "why": "Find out what can slow you down."
+            },
+            {
+              "id": "builder-treasury",
+              "why": "See how payment works once you’re approved."
+            }
+          ]
+        },
+        "contracts-milestones": {
+          "ask": "What do I need to get a contract on {chain}?",
+          "short": "What a contract takes",
+          "next": [
+            {
+              "id": "builder-treasury",
+              "why": "See how much money there is, and how it is paid."
+            },
+            {
+              "id": "timelines",
+              "why": "Plan around the calendar."
+            },
+            {
+              "id": "governance-friction",
+              "why": "Know the obstacles before you apply."
+            }
+          ]
+        },
+        "governance-friction": {
+          "ask": "What gets in a builder’s way on {chain}?",
+          "short": "What gets in the way",
+          "next": [
+            {
+              "id": "contracts-milestones",
+              "why": "See which ways in are still open."
+            },
+            {
+              "id": "timelines",
+              "why": "Work out how much time to allow."
+            },
+            {
+              "id": "builder-treasury",
+              "why": "Check that the money is worth the effort."
+            }
+          ]
+        },
+        "builder-treasury": {
+          "ask": "How does {chain} fund and pay builders?",
+          "short": "How builders are paid",
+          "next": [
+            {
+              "id": "contracts-milestones",
+              "why": "See the terms that come with the money."
+            },
+            {
+              "id": "timelines",
+              "why": "Find out how long until the first payment."
+            },
+            {
+              "id": "governance-friction",
+              "why": "Know the obstacles before you apply."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ops",
+      "label": "Foundation or operations staff",
+      "hint": "You run programmes and look after the money.",
+      "prompt": "You help run {chain}. What do you want to know?",
+      "as": "operations staff",
+      "questions": {
+        "stalled-delivery": {
+          "ask": "Where do approved projects get stuck on {chain}?",
+          "short": "Where projects get stuck",
+          "next": [
+            {
+              "id": "ops-treasury",
+              "why": "See how the money is followed after approval."
+            },
+            {
+              "id": "blind-spots",
+              "why": "Look at what nobody is tracking."
+            },
+            {
+              "id": "ops-structure",
+              "why": "See who is paid to keep things moving."
+            }
+          ]
+        },
+        "ops-structure": {
+          "ask": "Who is paid to run {chain}, and who volunteers?",
+          "short": "Who is paid, who volunteers",
+          "next": [
+            {
+              "id": "blind-spots",
+              "why": "Check how open those organisations are."
+            },
+            {
+              "id": "stalled-delivery",
+              "why": "See whether the work gets delivered."
+            },
+            {
+              "id": "ops-treasury",
+              "why": "Follow the money they manage."
+            }
+          ]
+        },
+        "blind-spots": {
+          "ask": "What can’t we see on {chain}?",
+          "short": "What we can’t see",
+          "next": [
+            {
+              "id": "ops-treasury",
+              "why": "See which controls do exist."
+            },
+            {
+              "id": "stalled-delivery",
+              "why": "Look at what those gaps hide in practice."
+            },
+            {
+              "id": "ops-structure",
+              "why": "See who could close them."
+            }
+          ]
+        },
+        "ops-treasury": {
+          "ask": "How is approved money tracked on {chain}?",
+          "short": "How money is tracked",
+          "next": [
+            {
+              "id": "stalled-delivery",
+              "why": "See where projects stall all the same."
+            },
+            {
+              "id": "blind-spots",
+              "why": "Find out what the tracking misses."
+            },
+            {
+              "id": "ops-structure",
+              "why": "See who does the tracking."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "researcher",
+      "label": "A researcher",
+      "hint": "You want the evidence and how it was made.",
+      "prompt": "You’re researching {chain}. What do you want to know?",
+      "as": "a researcher",
+      "questions": {
+        "methodology": {
+          "ask": "How does 10C handle the evidence on {chain}?",
+          "short": "How the evidence is handled",
+          "next": [
+            {
+              "id": "researcher-treasury",
+              "why": "See the method applied to the treasury."
+            },
+            {
+              "id": "research-gaps",
+              "why": "Find what the method could not establish."
+            },
+            {
+              "id": "dataset-access",
+              "why": "Get the data and check it yourself."
+            }
+          ]
+        },
+        "research-gaps": {
+          "ask": "What is still unknown about {chain}?",
+          "short": "What is still unknown",
+          "next": [
+            {
+              "id": "dataset-access",
+              "why": "Start from the sources already checked."
+            },
+            {
+              "id": "researcher-treasury",
+              "why": "See what is known about the money."
+            },
+            {
+              "id": "methodology",
+              "why": "See how a gap is told apart from a zero."
+            }
+          ]
+        },
+        "dataset-access": {
+          "ask": "Where can I get the data on {chain}?",
+          "short": "Where the data is",
+          "next": [
+            {
+              "id": "methodology",
+              "why": "Read how to interpret it first."
+            },
+            {
+              "id": "research-gaps",
+              "why": "See what is missing from it."
+            },
+            {
+              "id": "researcher-treasury",
+              "why": "Try it on the treasury figures."
+            }
+          ]
+        },
+        "researcher-treasury": {
+          "ask": "What is verified about the {chain} treasury?",
+          "short": "The verified treasury figures",
+          "next": [
+            {
+              "id": "research-gaps",
+              "why": "See what else nobody has established."
+            },
+            {
+              "id": "methodology",
+              "why": "See how conflicting figures are kept apart."
+            },
+            {
+              "id": "dataset-access",
+              "why": "Get the figures and their sources."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
